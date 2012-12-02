@@ -4,4 +4,4 @@ Here you can find all useful information:
 * How customize
 * How to write additional components
 
-### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/Installation)
+### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)

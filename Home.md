@@ -6,3 +6,5 @@ Here you can find all useful information:
 
 ### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)
 * **[Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)**
+
+More information, coming soon...

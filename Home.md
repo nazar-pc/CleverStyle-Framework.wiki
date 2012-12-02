@@ -1,1 +1,7 @@
-Welcome to the CleverStyle-CMS wiki!
+### Welcome to the CleverStyle CMS wiki!
+Here you can find all useful information:
+* How to use
+* How customize
+* How to write additional components
+
+### [Installation](Installation)

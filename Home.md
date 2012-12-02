@@ -1,0 +1,1 @@
+Welcome to the CleverStyle-CMS wiki!

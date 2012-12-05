@@ -17,5 +17,8 @@ Here you can find all useful information:
 * **Themes**
 
 ### Components
+* **Blocks**
+* **Modules**
+* **Plugins**
 
 More information, coming soon...

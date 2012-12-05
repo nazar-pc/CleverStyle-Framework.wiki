@@ -14,6 +14,7 @@
   * **Storage**
   * **Text**
  * **languages** - multilingual user interface translation of core and System module
+  * **aliases** - additional aliases for languages
 * **includes** - css/js/images/fonts
  * **css**
  * **img**

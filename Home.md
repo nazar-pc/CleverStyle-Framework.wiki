@@ -10,7 +10,7 @@ Here you can find all useful information:
 ### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure)
 
 ### Core
-* **[Classes](Classes)**
+* **[Classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes)**
 * **Engines**
 * **Languages**
 * **Templates**

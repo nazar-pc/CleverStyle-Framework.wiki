@@ -7,4 +7,15 @@ Here you can find all useful information:
 ### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)
 * **[Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)**
 
+### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure)
+
+### Core
+* **[Classes](Classes)**
+* **Engines**
+* **Languages**
+* **Templates**
+* **Themes**
+
+### Components
+
 More information, coming soon...

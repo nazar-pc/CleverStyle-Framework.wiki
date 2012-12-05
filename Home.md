@@ -12,7 +12,7 @@ Here you can find all useful information:
 ### Core
 * **[Classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes)**
 * **[Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Engines)**
-* **Languages**
+* **[Languages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Languages)**
 * **Templates**
 * **Themes**
 

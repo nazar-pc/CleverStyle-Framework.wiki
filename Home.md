@@ -5,6 +5,7 @@ Here you can find all useful information:
 * How to write additional components
 
 ### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)
+* **[Download installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Download-installation-packages)**
 * **[Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)**
 
 ### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure)

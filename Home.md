@@ -20,6 +20,6 @@ Here you can find all useful information:
 ### Components
 * **[Blocks](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Blocks)**
 * **[Modules](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Modules)**
-* **Plugins**
+* **[Plugins](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Plugins)**
 
 More information, coming soon, stay tuned...

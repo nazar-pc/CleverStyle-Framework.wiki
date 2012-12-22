@@ -14,7 +14,7 @@ Here you can find all useful information:
 * **[Classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes)**
 * **[Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Engines)**
 * **[Languages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Languages)**
-* **Templates**
+* **[Templates](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Templates)**
 * **Themes**
 
 ### Components

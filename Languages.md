@@ -17,3 +17,5 @@ Example of PHP language file:
 		'one_more_phrase' => 'One more phrase',
 		'The last phrase' => 'The last phrase'
 	]);
+
+All core translations are stored in directory **core/languages**. Translations of components usually are located in **languages** directory of component location of server.

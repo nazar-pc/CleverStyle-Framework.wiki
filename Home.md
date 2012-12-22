@@ -18,7 +18,7 @@ Here you can find all useful information:
 * **[Themes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Themes)**
 
 ### Components
-* **Blocks**
+* **[Blocks](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Blocks)**
 * **Modules**
 * **Plugins**
 

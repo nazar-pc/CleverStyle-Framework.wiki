@@ -22,4 +22,9 @@ Here you can find all useful information:
 * **[Modules](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Modules)**
 * **[Plugins](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Plugins)**
 
+### Quick start [dev]:
+* **[Simplest module](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Simplest-module)**
+
+[dev] - means for developers, not for regular users
+
 More information, coming soon, stay tuned...

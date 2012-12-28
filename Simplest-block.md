@@ -9,4 +9,4 @@ Steps to create the simplest block:
 7. Block with content will appear on selected place of web-site
 8. That's it! You have created block for CleverStyle CMS
 
-[Short video tutorial](https://www.youtube.com/watch?v=l4zeJmofPtM)
+[Short video tutorial](https://www.youtube.com/watch?v=OSBF6QJvYRc)

@@ -16,4 +16,4 @@ Note: if you want to create module with php file, output should be done in next 
 
 Any other output will be ignored.
 
-[Short video tutorial](https://www.youtube.com/watch?v=Ik2domjS2JU)
+[Short video tutorial](https://www.youtube.com/watch?v=EOLLODLv-FQ)

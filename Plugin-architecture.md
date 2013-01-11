@@ -66,3 +66,13 @@ Specify plugins and/or modules, that conflicts with this plugin.
 Format:
 * `"Plugin_name=>1.1"` - means, that plugin conflicts with component *Plugin_name* with version => 1.1
 * `["Plugin_name=>1.1", "Some_module"]` - conflicts with *Plugin_name* with version => 1.1 and any version of *Some_module*
+* `[["Plugin_name", "=>", "1.1"], "Some_module"]` - the same as previous but name, version and condition of first component are specified separately
+
+##### require
+Specifies plugins and/or modules, that are needed for plugin workability. Format of parameter the same as for *conflict*.
+
+#### readme.html / readme.txt
+Readme file with extended description of plugin and some other additional information.
+
+#### trigger.php
+This file is included on every page, even when plugin is not enabled. It is used mainly for triggers registration, but also may be used for other purposes.

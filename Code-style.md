@@ -104,3 +104,5 @@ If several classes from other namespaces are used, get them by one `use` with al
 
 	use	\cs\modules\Blogs\Blogs,
 		\cs\modules\Test\Test;
+
+More details, coming soon, stay tuned...

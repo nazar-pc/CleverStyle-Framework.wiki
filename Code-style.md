@@ -41,6 +41,29 @@ Similarly for arrays:
 	];
 If assignment is not inside function parameter or as condition for *if* or *while*, then tab symbol should be before `=` and 1 space after.
 
+If number of function parameters is great, or parameters are not variables, but result of other functions, you can write parameters in several lines with alignment:
+
+	$str	= str_replace(
+		[
+			'a',
+			'b',
+			'd'
+		],
+		[
+			'e',
+			'f',
+			'g'
+		],
+		'adiabatic'
+	);
+
+Function (method) name on declaration is followed by space, but doesn't during calling:
+
+	function foo () {
+		//Code
+	}
+	foo();
+
 #### Braces
 Array braces should be in shorten form `$array = [];` instead of `$array = array();`, if it is not external third-party library.
 
@@ -52,4 +75,13 @@ Curly braces for *if*, *for*, *while*, etc. are written in the same line, as key
 		//Code
 	} else {
 		//Code
+	}
+
+#### Visibility and type
+Visibility may be omitted for method, if it is public, because it is public by default. Visibility is written before method type:
+
+	class Example {
+		protected static function processing () {
+			//Code
+		}
 	}

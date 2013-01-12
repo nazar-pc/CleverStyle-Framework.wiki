@@ -43,3 +43,13 @@ If assignment is not inside function parameter or as condition for *if* or *whil
 
 #### Braces
 Array braces should be in shorten form `$array = [];` instead of `$array = array();`, if it is not external third-party library.
+
+Curly braces for *if*, *for*, *while*, etc. are written in the same line, as keyword:
+
+	if (...) {
+		//Code
+	} elseif (...) {
+		//Code
+	} else {
+		//Code
+	}

@@ -5,7 +5,7 @@
 * Do not write `?>` at the end of php files, it is not required
 * Short tags `<?='Hello, my friend!'?>` are allowed in html, when it is necessary
 
-#### Identifiers
+#### Identifiers and case
 * Class_name
 * function_name
 * method_name

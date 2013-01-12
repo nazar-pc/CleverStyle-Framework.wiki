@@ -86,3 +86,21 @@ Visibility may be omitted for method, if it is public, because it is public by d
 			//Code
 		}
 	}
+
+#### Namespaces
+For components:
+
+	\cs\modules\Module_name
+	\cs\plugins\Plugin_name
+
+For engines, following namespaces are used (derivative from names of core classes):
+
+	\cs\Cache\Engine_name
+	\cs\DB\Engine_name
+	\cs\Storage\Engine_name
+	\cs\Text\Engine_name
+
+If several classes from other namespaces are used, get them by one `use` with alignment of each class on new line:
+
+	use	\cs\modules\Blogs\Blogs,
+		\cs\modules\Test\Test;

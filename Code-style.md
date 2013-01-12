@@ -3,6 +3,7 @@
 #### General
 * Always start php file with full `<?php`, not shorten `<?`
 * Do not write `?>` at the end of php files, it is not required
+* Short tags `<?='Hello, my friend!'?>` are allowed in html, when it is necessary
 
 #### Identifiers
 * Class_name

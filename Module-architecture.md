@@ -1,6 +1,6 @@
 Every described below element is optional, even empty directory in **components/modules** will be considered as module. You are free to use only features you need.
 
-### File system structure of plugin
+### File system structure of module
 * admin
 	* index.json
 	* index.php
@@ -83,6 +83,25 @@ Similarly:
 * System/components/modules
 
 Route may be accessed and readed/changed through `$Config->route`. This property contains array of route parts without module name and *admin/api* prefix.
+
+If parts are specified, system will try to find corresponding files for each part.
+For example, for route
+> System/admin/general/site_info
+
+system will try to find and include file *general.php* in the *admin* directory. Then system will try to find and include file *site_info.php* in the *admin/general*.
+
+Also *index.json* is used for creation of initial permission properties for every specified section, that allows to restrict access for different users. Anyway, if you want - you can delete that properties or add them manually.
+
+Both files are optional, and are included after *admin/index.php* file (see below).
+
+#### admin/index.php
+Index file may be used for simple administration pages. It is included after *prepare.php*.
+
+#### admin/index_simple.json
+CleverStyle CMS allows to use one of two administration modes. One is simple (by default), another is full. Simple mode is used in order to hide some advanced settings from not a very experienced administrator. If *index_simple.json* file is present - it will be used in simple administration mode instead of *index.json*. File syntax and usage is completely the same. It just allows to hide some menu entries.
+
+#### admin/prepare.php
+First file of module, which will be called on any administration page. Usually is used to make some preparation procedures.
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.

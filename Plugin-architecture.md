@@ -9,7 +9,7 @@ Every described below element is optional, even empty directory in **components/
 * trigger.php
 
 #### fs.json
-This file contains paths of all files of module. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
+This file contains paths of all files of plugin. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
 
 #### index.php
 This file is included on every page, if plugin is enabled. Actually, this is the main file of plugin, usually main work is done here.
@@ -46,7 +46,7 @@ Main description file of plugin. This file is required for plugin building, in o
 
 Some properties are not obvious:
 * provide - allows to specify a set of features, provided by this plugin. If other plugin with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
-* multilingual - just hint, which level of multilingual capabilities is supported by module. Just interface translations, or event multilingual content support.
+* multilingual - just hint, which level of multilingual capabilities is supported by plugin. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
 * package - package name

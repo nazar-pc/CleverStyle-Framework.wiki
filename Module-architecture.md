@@ -95,7 +95,7 @@ Both files are optional, and are included after *admin/save.php* file (see below
 Also *index.json* is used for creation of initial permission properties for every specified section, that allows to restrict access for different users. Anyway, if you want - you can delete that properties or add them manually.
 
 #### admin/index.php
-Usually is used for simple administration page. It is included after *prepare.php* (see below).
+Usually is used for simple administration page. It is included after *admin/prepare.php* (see below).
 
 Before including of this file, system checks index.json file and corrects current route if it is not complete
 > System/admin
@@ -111,6 +111,45 @@ First file of module, which will be called on any administration page. Usually i
 
 #### admin/save.php
 Usually, it is used to save some changes. This file is included after index.php. If you have changed some field in settings form and click "save", changes will be saved before next form generation, for example in file *general.php* (see *admin/index.json* section above).
+
+#### api/index.json
+Completely the same as for *admin/index.json*, but for API.
+
+#### api/index.php
+Usually is used for simple api. It is included after *api/prepare.php* (just like *admin/prepare.php*, see below).
+
+#### api/prepare.php
+First file of module, which will be called on any api request. Usually is used to make some preparation procedures. Similarly to *admin/prepare.php*.
+
+#### meta/install_db
+This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in *meta/db.json* file (see below). Files are called correspondingly to the names of database engines, supported by module with extension *.sql, for example:
+* meta/install_db/posts/MySQL.sql
+* meta/install_db/posts/MySQLi.sql
+
+Files, that corresponds to configured database type, will be called at module installation. It is useful when module works with database, just put SQL with queries, separated by `;` that will initialize tables structure, needed for module operation. It is enough in most cases.
+
+#### meta/uninstall_db
+By analogy to *meta/install_db*, but is used to delete database structure of module at its uninstallation.
+
+#### meta/db.json
+Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
+
+Format of file is simple:
+
+	[
+		"keys",
+		"users",
+		"texts"
+	]
+
+Index of configured database may be obtained from global object `$Config`. Example for module *System*:
+
+	global $Config, $db;
+	$users_db_id	= $Config->module('System')->db('users');
+	$result		= $db->$users_db_id->q(
+		"SELECT `login`
+		FROM `[prefix]users`"
+	);
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.

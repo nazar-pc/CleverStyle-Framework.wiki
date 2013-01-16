@@ -152,29 +152,31 @@ Index of configured database may be obtained from global object `$Config`. Examp
 	);
 
 #### fs.json
-This file contains paths of all files of module. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
+This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.
 
 #### index.php
-This file is included on every page, if plugin is enabled. Actually, this is the main file of plugin, usually main work is done here.
+Usually is used for simple pages. It is included after *prepare.php* (just like *admin/prepare.php*, see below).
 
 #### license.html / license.txt
 License file, may be of txt or html format.
 
 #### meta.json
-Main description file of plugin. This file is required for plugin building, in order to be able to build plugin package. Example of meta.json file for plugin:
+Main description file of module. A little bit extended in comparison with the same file for plugin. This file is required for module building, in order to be able to build module package. Example of meta.json file for module:
 
 	{
-		"package"		: "TinyMCE",
-		"category"		: "plugins",
-		"version"		: "3.5.8-cs1",
-		"description"	: "TinyMCE is a platform independent web based Javascript HTML WYSIWYG editor control released as Open Source under LGPL by Moxiecode Systems AB.",
-		"author"		: "Moxiecode Systems AB",
-		"website"		: "www.tinymce.com",
-		"license"		: "GNU Lesser General Public License 2.1",
+		"package"		: "System",
+		"category"		: "modules",
+		"version"		: "0.171",
+		"description"	: "Base system module of CleverStyle CMS",
+		"author"		: "Nazar Mokrynskyi",
+		"website"		: "cleverstyle.org/cms",
+		"license"		: "MIT License",
+		"db_support"	: [
+			"MySQL",
+			"MySQLi"
+		],
 		"provide"		: [
-			"editor",
-			"editorh",
-			"seditor"
+			"system"
 		],
 		"multilingual"	: [
 			"interface",
@@ -182,24 +184,23 @@ Main description file of plugin. This file is required for plugin building, in o
 		],
 		"languages"		: [
 			"English",
-			"Русский",
-			"Українська"
+			"Русский"
 		]
 	}
 
 Some properties are not obvious:
-* provide - allows to specify a set of features, provided by this plugin. If other plugin with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
+* provide - allows to specify a set of features, provided by this module. If other module with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
 * multilingual - just hint, which level of multilingual capabilities is supported by module. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
 * package - package name
-* category - always *plugins* for plugins
-* version - package version in order to distinguish different versions of the same plugin
-* description - short plugin description in few words
-* author - author of the plugin
-* license - license of plugin
+* category - always *modules* for modules
+* version - package version in order to distinguish different versions of the same module
+* description - short module description in few words
+* author - author of the module
+* license - license of module
 
-The most complex plugins may have more flexible interaction with other components than just providing of some functionality. In such cases two additional properties are used:
+The most complex modules may have more flexible interaction with other components than just providing of some functionality. In such cases two additional properties are used:
 * conflict
 * require
 
@@ -207,15 +208,15 @@ The most complex plugins may have more flexible interaction with other component
 Specify plugins and/or modules, that conflicts with this plugin.
 
 Format:
-* `"Plugin_name=>1.1"` - means, that plugin conflicts with component *Plugin_name* with version => 1.1
+* `"Plugin_name=>1.1"` - means, that module conflicts with component *Plugin_name* with version => 1.1
 * `["Plugin_name=>1.1", "Some_module"]` - conflicts with *Plugin_name* with version => 1.1 and any version of *Some_module*
 * `[["Plugin_name", "=>", "1.1"], "Some_module"]` - the same as previous but name, version and condition of first component are specified separately
 
 ##### require
-Specifies plugins and/or modules, that are needed for plugin workability. Format of parameter the same as for *conflict*.
+Specifies plugins and/or modules, that are needed for module workability. Format of parameter the same as for *conflict*.
 
 #### readme.html / readme.txt
-Readme file with extended description of plugin and some other additional information.
+Readme file with extended description of module and some other additional information.
 
 #### trigger.php
-This file is included on every page, even when plugin is not enabled. It is used mainly for triggers registration, but also may be used for other purposes.
+This file is included on every page, even when module is not installed or enabled. It is used mainly for triggers registration, but also may be used for other purposes.

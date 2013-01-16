@@ -28,6 +28,7 @@ Here you can find all useful information:
 * **[Simplest plugin](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Simplest-plugin)**
 * **[Code style](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Code-style)**
 * **[Plugin architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Plugin-architecture)**
+* **[Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture)**
 
 [dev] - means for developers, not for regular users
 

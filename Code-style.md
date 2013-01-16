@@ -18,6 +18,9 @@
 #### Maximum Line Length
 Up to 160 symbols. More and more people have displays with high resolution, and it should not be a problem to have such length of line.
 
+#### Line Termination
+Line termination follows the Unix text file convention. Lines must end with a single linefeed (LF) character. Linefeed characters are represented as ordinal 10, or hexadecimal 0x0A.
+
 #### Comments
 Comments with less importance may be one-line comments started with `//`, but it is better to use multi-line comments, because they get more attention from those, who will read the code:
 
@@ -104,5 +107,8 @@ If several classes from other namespaces are used, get them by one `use` with al
 
 	use	\cs\modules\Blogs\Blogs,
 		\cs\modules\Test\Test;
+
+#### Classes and functions vs. plain code
+Try to separate classes and functions declaration from other code, that use them. This is because classes and functions are relatively autonomous units, and such separation usually is a good practice.
 
 More details, coming soon, stay tuned...

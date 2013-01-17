@@ -11,6 +11,17 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * reload_themes
 * module
 
+And properties:
+* core
+* db
+* storage
+* components
+* replace
+* routing
+* admin_parts
+* server
+* can_be_admin
+
 #### string base_url()
 Method returns string with base url of current mirror. For example:
 * http://website.com
@@ -43,7 +54,7 @@ This class has next public methods:
 * db
 * storage
 
-#### bool|mixed|mixed[] Module_Properties::get($item : string|string[])
+#### bool|mixed|mixed[] get($item : string|string[])
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).
 
 Also there are simplified way to get single parameter - to get it as property of object:
@@ -55,7 +66,9 @@ Also there are simplified way to get single parameter - to get it as property of
 	// Next line makes the same as previous, but looks more natural
 	$posts_per_page	= $module_conf->posts_per_page;
 
-#### bool Module_Properties::set($item : array|string, $value = null : mixed|null)
+#### bool set($item : array|string, $value = null : mixed|null)
+Available only for administrators, for other user will have no effect!
+
 Opposite to *get* method, is used to store parameters. If *$item* is string - *$value* should contain value of specified parameter. Also, *$item* may be associative array, as it is returned by *get* method, in this case *$value* should be omitted. You are free to store strings, numbers and arrays:
 
 	global $Config;
@@ -88,3 +101,6 @@ Is used to get storage index by associated identifier, as it is described in *me
 	global $Config, $Storage;
 	$users_storage_id   = $Config->module('System')->storage('images');
 	$result             = $db->$users_storage_id->file_put_contents('test', 123);
+
+#### core
+Property with most general configuration properties.

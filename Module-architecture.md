@@ -147,7 +147,7 @@ Index of configured database may be obtained from global object `$Config`. Examp
 
 	global $Config, $db;
 	$users_db_id	= $Config->module('System')->db('users');
-	$result		= $db->$users_db_id->q(
+	$result			= $db->$users_db_id->q(
 		"SELECT `login`
 		FROM `[prefix]users`"
 	);

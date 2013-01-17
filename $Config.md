@@ -22,6 +22,12 @@ And properties:
 * server
 * can_be_admin
 
+Also defines global constants:
+* ADMIN
+* API
+* HOME
+* MODULE
+
 #### string base_url()
 Method returns string with base url of current mirror. For example:
 * http://website.com
@@ -150,13 +156,13 @@ Property with most general configuration properties. Example for newly installed
 	  "cookie_domain": "cs.test",
 	  "cookie_path": "\/",
 	  "mirrors_url": [
-		""
+		
 	  ],
 	  "mirrors_cookie_domain": [
-		""
+		
 	  ],
 	  "mirrors_cookie_path": [
-		""
+		
 	  ],
 	  "languages": [
 		"English",
@@ -191,11 +197,11 @@ Property with most general configuration properties. Example for newly installed
 	  "online_time": "300",
 	  "remember_user_ip": "0",
 	  "ip_black_list": [
-		""
+		
 	  ],
 	  "ip_admin_list_only": "0",
 	  "ip_admin_list": [
-		""
+		
 	  ],
 	  "on_error_globals_dump": "1",
 	  "simple_admin_mode": "1",
@@ -412,3 +418,55 @@ Property store routs replacing rules, they are applied to current rule on every 
 	}
 
 #### route
+Property contains array of current page url paths. For page *admin/System/general/system* (JSON only for presentation, property returns regular php array):
+
+	[
+	  "general",
+	  "system"
+	]
+Module name and prefix *admin/api* is not accounted.
+
+#### server
+Property contains array with information about type of protocol (http/https), host, url of page without modifications, referer, and some others (JSON only for presentation, property returns regular php array):
+
+	{
+	  "raw_relative_address": "cscms.org\/admin\/System\/general\/system",
+	  "host": "cscms.org",
+	  "corrected_full_address": "",
+	  "protocol": "http",
+	  "base_url": "http:\/\/cscms.org",
+	  "mirrors": {
+		"count": 1,
+		"http": [
+		  "cscms.org"
+		],
+		"https": [
+		  
+		]
+	  },
+	  "referer": {
+		"url": "",
+		"host": "",
+		"protocol": "",
+		"local": false
+	  },
+	  "ajax": false,
+	  "mirror_index": -1
+	}
+*ajax* - true, when page was opened through AJAX.
+*referer.local* - if page referer was from current web site mirrors.
+
+#### can_be_admin
+Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).
+
+#### ADMIN
+If constant is true - this is admin section.
+
+#### API
+If constant is true - this is api section.
+
+#### HOME
+If true - current page is home page.
+
+#### MODULE
+Constant contains name of module, that corresponds to current page.

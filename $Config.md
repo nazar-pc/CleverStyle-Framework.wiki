@@ -18,7 +18,7 @@ And properties:
 * components
 * replace
 * routing
-* admin_parts
+* route
 * server
 * can_be_admin
 
@@ -103,4 +103,312 @@ Is used to get storage index by associated identifier, as it is described in *me
 	$result             = $db->$users_storage_id->file_put_contents('test', 123);
 
 #### core
-Property with most general configuration properties.
+Property with most general configuration properties. Example for newly installed system (JSON only for presentation, property returns regular php array):
+
+	{
+	  "name": "CleverStyle test",
+	  "url": "http:\/\/cs.test",
+	  "keywords": "CleverStyle, test",
+	  "description": "CleverStyle test",
+	  "admin_email": "admin@cs.test",
+	  "admin_phone": "",
+	  "closed_title": "Site closed",
+	  "closed_text": "<p>Site closed for maintenance<\/p>",
+	  "site_mode": "1",
+	  "title_delimiter": "|",
+	  "title_reverse": "0",
+	  "debug": "0",
+	  "show_db_queries": "1",
+	  "show_cookies": "1",
+	  "show_objects_data": "1",
+	  "gzip_compression": "1",
+	  "cache_compress_js_css": "1",
+	  "theme": "CleverStyle",
+	  "allow_change_theme": "0",
+	  "themes": [
+		"CleverStyle"
+	  ],
+	  "color_schemes": {
+		"CleverStyle": [
+		  "Green (default)",
+		  "Green (strict)"
+		]
+	  },
+	  "color_scheme": "Green (strict)",
+	  "language": "English",
+	  "allow_change_language": "0",
+	  "multilingual": "0",
+	  "db_balance": "0",
+	  "maindb_for_write": "0",
+	  "active_themes": [
+		"CleverStyle"
+	  ],
+	  "active_languages": [
+		"English",
+		"Русский"
+	  ],
+	  "cookie_domain": "cs.test",
+	  "cookie_path": "\/",
+	  "mirrors_url": [
+		""
+	  ],
+	  "mirrors_cookie_domain": [
+		""
+	  ],
+	  "mirrors_cookie_path": [
+		""
+	  ],
+	  "languages": [
+		"English",
+		"Русский"
+	  ],
+	  "inserts_limit": "1000",
+	  "key_expire": "120",
+	  "session_expire": "2592000",
+	  "update_ratio": "75",
+	  "login_attempts_block_count": "0",
+	  "login_attempts_block_time": "5",
+	  "cookie_prefix": "",
+	  "timezone": "UTC",
+	  "password_min_length": "4",
+	  "password_min_strength": "0",
+	  "smtp": "0",
+	  "smtp_host": "",
+	  "smtp_port": "",
+	  "smtp_secure": "",
+	  "smtp_auth": "0",
+	  "smtp_user": "",
+	  "smtp_password": "",
+	  "mail_from_name": "Administrator of CleverStyle test",
+	  "allow_user_registration": "1",
+	  "require_registration_confirmation": "1",
+	  "autologin_after_registration": "1",
+	  "registration_confirmation_time": "1",
+	  "mail_signature": "",
+	  "mail_from": "admin@cs.test",
+	  "rules": "<p>Site rules<\/p>",
+	  "show_tooltips": "1",
+	  "online_time": "300",
+	  "remember_user_ip": "0",
+	  "ip_black_list": [
+		""
+	  ],
+	  "ip_admin_list_only": "0",
+	  "ip_admin_list": [
+		""
+	  ],
+	  "on_error_globals_dump": "1",
+	  "simple_admin_mode": "1",
+	  "auto_translation": "0",
+	  "auto_translation_engine": {
+		"name": ""
+	  },
+	  "default_module": "System",
+	  "footer_text": "",
+	  "show_footer_info": "1"
+	}
+Most of properties should be understandable from names, some properties are used by system only.
+
+#### db
+Property, that stores configuration of databases, except the main database, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
+
+	{
+	  "0": {
+		"mirrors": [
+		  {
+		    "mirror": "0",
+		    "host": "localhost",
+		    "type": "MySQL",
+		    "prefix": "prefix_",
+		    "name": "CleverStyle",
+		    "user": "CleverStyle",
+		    "password": "1111",
+		    "charset": "utf8",
+		    "mirrors": [
+		      
+		    ]
+		  }
+		]
+	  },
+	  "2": {
+		"mirrors": [
+		  
+		],
+		"host": "localhost",
+		"type": "MySQL",
+		"prefix": "prefix_",
+		"name": "CS3",
+		"user": "CS3",
+		"password": "CS3",
+		"charset": "utf8",
+		"mirror": "-1"
+	  },
+	  "3": {
+		"mirrors": [
+		  {
+		    "mirror": "3",
+		    "host": "localhost",
+		    "type": "MySQL",
+		    "prefix": "prefix_",
+		    "name": "CS2-mirror",
+		    "user": "CS2-mirror",
+		    "password": "CS2-mirror",
+		    "charset": "utf8",
+		    "mirrors": [
+		      
+		    ]
+		  },
+		  {
+		    "mirror": "3",
+		    "host": "localhost",
+		    "type": "MySQL",
+		    "prefix": "prefix_",
+		    "name": "CS2-mirror2",
+		    "user": "CS2-mirror2",
+		    "password": "CS2-mirror2",
+		    "charset": "utf8",
+		    "mirrors": [
+		      
+		    ]
+		  }
+		],
+		"host": "localhost",
+		"type": "MySQL",
+		"prefix": "prefix_",
+		"name": "CS2",
+		"user": "CS2",
+		"password": "CS2",
+		"charset": "utf8"
+	  }
+	}
+
+#### storage
+Property, that stores configuration of storages, except the main storage, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
+
+	[
+	  "0",
+	  {
+		"host": "cscms.org",
+		"connection": "HTTP",
+		"user": "CleverStyle",
+		"password": "CleverStyle",
+		"url": "http:\/\/cscms.org"
+	  }
+	]
+
+#### components
+Internal structure of components parameters (JSON only for presentation, property returns regular php array):
+
+	{
+	  "modules": {
+		"Blogs": {
+		  "active": 1,
+		  "db": {
+		    "posts": "0",
+		    "comments": "0"
+		  },
+		  "storage": [
+		    
+		  ],
+		  "data": {
+		    "50": null,
+		    "3": null,
+		    "posts_per_page": "2",
+		    "max_sections": "3",
+		    "enable_comments": "1"
+		  }
+		},
+		"Cron": {
+		  "active": 0,
+		  "db": [
+		    
+		  ],
+		  "storage": [
+		    
+		  ]
+		},
+		"Static_pages": {
+		  "active": 1,
+		  "db": {
+		    "pages": "0",
+		    "texts": "0"
+		  }
+		},
+		"System": {
+		  "active": 1,
+		  "db": {
+		    "keys": "0",
+		    "users": "0",
+		    "texts": "0"
+		  }
+		},
+		"Test": {
+		  "active": 1,
+		  "db": [
+		    
+		  ],
+		  "storage": [
+		    
+		  ]
+		}
+	  },
+	  "plugins": [
+		"TinyMCE"
+	  ],
+	  "blocks": [
+		{
+		  "position": "top",
+		  "type": "html",
+		  "index": "7625906",
+		  "title": "Testing title",
+		  "active": 0,
+		  "template": "default.html",
+		  "start": 1337627340,
+		  "expire": 0,
+		  "update": 3600,
+		  "content": "<p>Testing content<\/p>"
+		},
+		{
+		  "position": "left",
+		  "type": "html",
+		  "index": "7624258",
+		  "title": "Testing left",
+		  "active": "1",
+		  "template": "default.html",
+		  "start": 1337624220,
+		  "expire": 0,
+		  "update": 3600,
+		  "content": "<p>Testing content left<\/p>"
+		}
+	  ]
+	}
+
+#### replace
+Property stores replacing rules, that are used to replace text on pages (JSON only for presentation, property returns regular php array):
+
+	{
+	  "in": [
+		"Test",
+		"Hello"
+	  ],
+	  "out": [
+		"Text",
+		"Goodbye"
+	  ]
+	}
+
+#### routing
+Property store routs replacing rules, they are applied to current rule on every pages once (JSON only for presentation, property returns regular php array):
+
+	{
+	  "in": [
+		"Administration",
+		"sys"
+	  ],
+	  "out": [
+		"admin",
+		"System"
+	  ]
+	}
+
+#### route

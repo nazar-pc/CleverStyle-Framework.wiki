@@ -135,9 +135,6 @@ By analogy to *meta/install_db*, but is used to delete database structure of mod
 #### meta/db.json
 Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
 
-#### meta/storage.json
-Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
-
 Format of file is simple:
 
 	[
@@ -154,6 +151,15 @@ Index of configured database may be obtained from global object `$Config`. Examp
 		"SELECT `login`
 		FROM `[prefix]users`"
 	);
+
+#### meta/storage.json
+Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
+
+Index of configured storage may be obtained from global object `$Config`. Example for module *System*:
+
+	global $Config, $Storage;
+	$users_storage_id	= $Config->module('System')->storage('images');
+	$result				= $db->$users_storage_id->file_put_contents('test', 123);
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.

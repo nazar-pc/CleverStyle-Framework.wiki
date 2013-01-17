@@ -72,3 +72,19 @@ Opposite to *get* method, is used to store parameters. If *$item* is string - *$
 		'alow_comments'		=> 1,
 		'array_parameter'	=> [1, 2, 3]
 	);
+#### int db($db_name : string)
+Is used to get database index by associated identifier, as it is described in *meta/db.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
+
+	global $Config, $db;
+	$users_db_id	= $Config->module('System')->db('users');
+	$result    	 	= $db->$users_db_id->q(
+		"SELECT `login`
+		FROM `[prefix]users`"
+	);
+
+#### int storage($storage_name : string)
+Is used to get storage index by associated identifier, as it is described in *meta/storage.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
+
+	global $Config, $Storage;
+	$users_storage_id   = $Config->module('System')->storage('images');
+	$result             = $db->$users_storage_id->file_put_contents('test', 123);

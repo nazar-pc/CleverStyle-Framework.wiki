@@ -15,6 +15,7 @@ Every described below element is optional, even empty directory in **components/
 	* install_db
 	* uninstall_db
 	* db.json
+	* storage.json
 * fs.json
 * index.html / index.php
 * index.json
@@ -133,6 +134,9 @@ By analogy to *meta/install_db*, but is used to delete database structure of mod
 
 #### meta/db.json
 Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
+
+#### meta/storage.json
+Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
 
 Format of file is simple:
 

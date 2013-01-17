@@ -1,6 +1,6 @@
 Basic classes:
 * **Cache** - caching interface
-* **Config** - routing, modules defining, and configuration getting and setting
+* **Config** - routing, modules defining, and configuration getting/setting
 * **Core** - low level system configuration, provides encryption, sending API requests, triggers
 * **DB** - DataBases interface
 * **Error** - processes occured errors, supports errors logging

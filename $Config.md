@@ -28,6 +28,9 @@ Also defines global constants:
 * HOME
 * MODULE
 
+And one trigger:
+* System/Config/routing_replace
+
 #### string base_url()
 Method returns string with base url of current mirror. For example:
 * http://website.com
@@ -470,3 +473,6 @@ If true - current page is home page.
 
 #### MODULE
 Constant contains name of module, that corresponds to current page.
+
+#### System/Config/routing_replace
+This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.

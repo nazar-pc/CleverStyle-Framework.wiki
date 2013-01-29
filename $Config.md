@@ -214,7 +214,8 @@ Property with most general configuration properties. Example for newly installed
 	  },
 	  "default_module": "System",
 	  "footer_text": "",
-	  "show_footer_info": "1"
+	  "show_footer_info": "1",
+	  "og_support": "1"
 	}
 Most of properties should be understandable from names, some properties are used by system only.
 
@@ -433,9 +434,9 @@ Module name and prefix *admin/api* is not accounted.
 Property contains array with information about type of protocol (http/https), host, url of page without modifications, referer, and some others (JSON only for presentation, property returns regular php array):
 
 	{
-	  "raw_relative_address": "cscms.org\/admin\/System\/general\/system",
+	  "raw_relative_address": "admin\/System\/general\/system",
 	  "host": "cscms.org",
-	  "corrected_full_address": "",
+	  "relative_address": "admin\/System\/general\/system",
 	  "protocol": "http",
 	  "base_url": "http:\/\/cscms.org",
 	  "mirrors": {

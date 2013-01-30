@@ -458,7 +458,10 @@ Property contains array with information about type of protocol (http/https), ho
 	  "mirror_index": -1
 	}
 *ajax* - true, when page was opened through AJAX.
+
 *referer.local* - if page referer was from current web site mirrors.
+
+*mirror_index* - index in system configuration, not in $Page->server['mirrors']. If *-1* - current domain is not mirror, but the main domain.
 
 #### can_be_admin
 Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).

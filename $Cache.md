@@ -23,11 +23,13 @@ Disable cache for current session.
 #### bool|mixed get($item : string)
 Get value of specified item from cache. Returns stored value, or boolean <i>false</i> otherwise.
 
+Also there is simplified way to get item - to get it as property of object. (see example)
+
 #### bool set($item : string, $data : mixed)
-Stores some data in cache.
+Stores some data in cache, like get() also works with items as properties (see example).
 
 #### bool del($item : string)
-Deletes specified item from cache if it exists.
+Deletes specified item from cache if it exists, like get() also works with items as properties (see example)
 
 #### bool clean()
 Is used to clean all system cache.
@@ -51,3 +53,16 @@ As for now, there are 3 built-in cache engines:
 * FileSystem
 
 First uses APC (Alternative PHP Cache)) as storage for cache values, actually it uses RAM. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.
+
+Examples:
+
+	global $Cache;
+	//Seting
+	$Cache->set('dir/item1', 1);
+	$Cache->{'dir/item2'}	= 2;
+	//Getting
+	$one					= $Cache->get('dir/item1');
+	$two					= $Cache->{'dir/item2'};
+	//Deleting
+	$Cache->del('dir/item1');
+	unset($Cache->dir);

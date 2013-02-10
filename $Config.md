@@ -66,7 +66,7 @@ This class has next public methods:
 #### bool|mixed|mixed[] get($item : string|string[])
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).
 
-Also there are simplified way to get single parameter - to get it as property of object:
+Also there is simplified way to get single parameter - to get it as property of object:
 
 	global $Config;
 	$module_conf	= $Config->module('News');

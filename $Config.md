@@ -54,7 +54,7 @@ Is used by system module, updates list of installed languages.
 #### reload_themes()
 Is used by system module, updates list of installed themes and their color schemes.
 
-#### \cs\Config\Module_Properties module($module_name)
+#### \cs\Config\Module_Properties module($module_name : string)
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class *\cs\Config\Module_Properties*.
 
 This class has next public methods:

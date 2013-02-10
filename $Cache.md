@@ -1,0 +1,53 @@
+*$Cache* - is global object, that responses for system cache.
+
+This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
+
+*$Cache* object has next public methods:
+* init
+* cache_state
+* disable
+* add
+* set
+* del
+* clean
+
+#### init()
+Function for initialization, is used by system.
+
+#### bool cache_state()
+Method returns boolean value, <i>true</i> if cache enabled, and <i>false</i> otherwise.
+
+#### disable()
+Disable cache for current session.
+
+#### bool|mixed get($item : string)
+Get value of specified item from cache. Returns stored value, or boolean <i>false</i> otherwise.
+
+#### bool set($item : string, $data : mixed)
+Stores some data in cache.
+
+#### bool del($item : string)
+Deletes specified item from cache if it exists.
+
+#### bool clean()
+Is used to clean all system cache.
+
+All items names looks like paths in file system, and are processed correspondingly. This means, that you can store such items:
+* Blog/posts/2
+* Blog/posts/3
+* Blog/posts/4
+
+Also, if you will try to delete item, that may be considered as directory, for example:
+* Blog/posts
+* Blog
+
+This will delete directory, and all subdirectories with items inside.
+
+Cache system is based on engines. They may be different, but provides the same external interface through global object <i>$Cache</i>.
+
+As for now, there are 3 built-in cache engines:
+* APC
+* BlackHole
+* FileSystem
+
+First uses APC (Alternative PHP Cache)) as storage for cache values, actually it uses RAM. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.

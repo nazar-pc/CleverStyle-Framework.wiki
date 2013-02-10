@@ -1,4 +1,4 @@
-*$Config* - is global objects, that responses for system configuration.
+*$Config* - is global object, that responses for system configuration.
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 

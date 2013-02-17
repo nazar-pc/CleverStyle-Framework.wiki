@@ -1,15 +1,21 @@
+<a id="up" />
 *$Cache* - is global object, that responses for system cache.
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
+### [Methods](#methods) [Engines](#engines) [Examples](#examples)
+
+<a id="methods" />
+###[Up](#up) Methods
+
 *$Cache* object has next public methods:
-* init
-* cache_state
-* disable
-* add
-* set
-* del
-* clean
+* init()
+* cache_state()
+* disable()
+* add()
+* set()
+* del()
+* clean()
 
 #### init()
 Function for initialization, is used by system.
@@ -45,6 +51,9 @@ Also, if you will try to delete item, that may be considered as directory, for e
 
 This will delete directory, and all subdirectories with items inside.
 
+<a id="engines" />
+###[Up](#up) Engines
+
 Cache system is based on engines. They may be different, but provides the same external interface through global object <i>$Cache</i>.
 
 As for now, there are 3 built-in cache engines:
@@ -52,9 +61,11 @@ As for now, there are 3 built-in cache engines:
 * BlackHole
 * FileSystem
 
-First uses APC (Alternative PHP Cache)) as storage for cache values, actually it uses RAM. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.
+First uses APC (Alternative PHP Cache) as storage for cache values, actually it uses RAM. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.
 
-Examples:
+
+<a id="examples" />
+###[Up](#up) Examples
 
 	global $Cache;
 	//Seting

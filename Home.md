@@ -33,7 +33,14 @@ Here you can find all useful information:
 ### Global system objects [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-methods)
+ * [Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-engines)
+ * [Examples](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-examples)
 * [$Config](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#wiki-methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#wiki-properties)
+ * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#wiki-constants)
+ * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#wiki-triggers)
 
 [dev] - means for developers, not for regular users
 

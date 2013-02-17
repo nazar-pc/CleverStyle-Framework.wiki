@@ -10,6 +10,7 @@ This object allow to get configuration of any module/plugin/block, and also gene
 
 *$Config* object has next public methods:
 * base_url()
+* core_url()
 * apply()
 * cancel()
 * save()
@@ -24,6 +25,10 @@ Method returns string with base url of current mirror. For example:
 * https://www.website.com
 
 Usually, is used to generate full, non-relative url to some page of site.
+
+
+#### string core_url()
+Similar to base_url(), but returns url of main mirror, not current.
 
 #### bool apply()
 Is used for applying of system configuration without its saving. This is helpful sometimes, because in case, if changes broke your system - you can clean cache even manually, and restore site workability.

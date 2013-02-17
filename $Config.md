@@ -100,15 +100,19 @@ Is used to get storage index by associated identifier, as it is described in *me
 <a id="properties" />
 ###[Up](#up) Properties
 
-* core
-* db
-* storage
-* components
-* replace
-* routing
+*$Config* object has next public properties (they are not defined directly, but accessed through magic methods):
+
+* core *
+* db *
+* storage *
+* components *
+* replace *
+* routing *
 * route
 * server
 * can_be_admin
+
+\* these properties are writable for administrators and read-only for others
 
 #### core
 Property with most general configuration properties. Example for newly installed system (JSON only for presentation, property returns regular php array):

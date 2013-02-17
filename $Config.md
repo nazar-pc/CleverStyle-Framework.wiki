@@ -1,35 +1,21 @@
+<a id="up" />
 *$Config* - is global object, that responses for system configuration.
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
+### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
+
+<a id="methods" />
+###[Up](#up) Methods
+
 *$Config* object has next public methods:
-* base_url
-* apply
-* cancel
-* save
-* reload_languages
-* reload_themes
-* module
-
-And properties:
-* core
-* db
-* storage
-* components
-* replace
-* routing
-* route
-* server
-* can_be_admin
-
-Also defines global constants:
-* ADMIN
-* API
-* HOME
-* MODULE
-
-And one trigger:
-* System/Config/routing_replace
+* base_url()
+* apply()
+* cancel()
+* save()
+* reload_languages()
+* reload_themes()
+* module()
 
 #### string base_url()
 Method returns string with base url of current mirror. For example:
@@ -110,6 +96,19 @@ Is used to get storage index by associated identifier, as it is described in *me
 	global $Config, $Storage;
 	$users_storage_id   = $Config->module('System')->storage('images');
 	$result             = $db->$users_storage_id->file_put_contents('test', 123);
+
+<a id="properties" />
+###[Up](#up) Properties
+
+* core
+* db
+* storage
+* components
+* replace
+* routing
+* route
+* server
+* can_be_admin
 
 #### core
 Property with most general configuration properties. Example for newly installed system (JSON only for presentation, property returns regular php array):
@@ -466,6 +465,15 @@ Property contains array with information about type of protocol (http/https), ho
 #### can_be_admin
 Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).
 
+<a id="constants" />
+###[Up](#up) Constants
+
+At creation *$Config* object defines several global constants:
+* ADMIN
+* API
+* HOME
+* MODULE
+
 #### ADMIN
 If constant is true - this is admin section.
 
@@ -477,6 +485,12 @@ If true - current page is home page.
 
 #### MODULE
 Constant contains name of module, that corresponds to current page.
+
+<a id="triggers" />
+###[Up](#up) Triggers
+
+And *$Config* object supports one trigger:
+* System/Config/routing_replace
 
 #### System/Config/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.

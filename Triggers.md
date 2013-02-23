@@ -1,19 +1,38 @@
+<a id="up" />
 Trigger - special feature of CleverStyle CMS, that allows to change behaviour of some system processes, or react on them.
+
+### [Naming](#naming) [Registering](#registering) [Running](#running) [System triggers](#system_triggers)
 
 General workflow:
 * trigger is registered somewhere in code (even several times)
 * trigger is runned from another place
 
-### Triggers naming
+<a id="naming" />
+###[Up](#up) Triggers naming
 
-All triggers are named like paths in file system, this allows to determine easily for what purpose by what component of system this trigger is used:
+All triggers are named like paths in file system (sometimes it corresponds to the page, on which this trigger is called), this allows to determine easily for what purpose by what component of system this trigger is used:
 
 * admin/System/components/plugins/disable
 * System/Page/get_header_info
 
-Usually, system triggers are stated with *System/*, other components (modules and plugins) similarly starts with component name. Triggers, that are used in admin section are prefixed by *admin*, for api with *api*
+Usually, system triggers are stated with *System/*, other components (modules and plugins) similarly starts with component name. Triggers, that are used in admin section are prefixed by *admin*, for api with *api*.
 
-### Registering of trigger
+It is a good practice to put into file, that runns trigger such comment section:
+
+	/**
+	 * Provides next triggers:<br>
+	 *  System/general/languages/load<code>
+	 *  [
+	 *   'clanguage'		=> <i>clanguage</i><br>
+	 *   'clang'			=> <i>clang</i><br>
+	 *   'clanguage_en'		=> <i>clanguage_en</i><br>
+	 *   'content_language'	=> <i>content_language</i><br>
+	 *   'locale'			=> <i>locale</i><br>
+	 *  ]</code>
+	 */
+
+<a id="registering" />
+###[Up](#up) Registering of trigger
 
 Triggers are registered with help of method *$Core->register_trigger()*. Method accepts 2 parameters: first - trigger name, second - closure, that will be called at trigger running.
 
@@ -53,7 +72,8 @@ Parameter *$data* in closure is used to put some addition information of context
 
 In this case, *$data['name']* contains name of installable module, and module can perform some additional operations when it installs, for example, set default configuration parameters.
 
-### Running of trigger
+<a id="running" />
+###[Up](#up) Running of trigger
 
 Triggers running is performed by method *$Core->run_trigger()*, and it is quite simple too:
 
@@ -84,3 +104,47 @@ Result of trigger running may be checked:
 	}
 
 *$Core->run_trigger()* returns *false* only if closure returns boolean *false*, otherwise *true* will be returned. Also, if there are several closures, that registered to the same trigger, and one of them returns *false* - next closures will not be runned.
+
+<a id="system_triggers" />
+###[Up](#up) List of system triggers
+
+* System/robots.txt
+* admin/System/general/optimization/clean_pcache
+* admin/System/components/modules/install/prepare
+* admin/System/components/modules/uninstall/prepare
+* admin/System/components/modules/default_module/prepare
+* admin/System/components/modules/db/prepare
+* admin/System/components/modules/storage/prepare
+* admin/System/components/modules/enable
+* admin/System/components/modules/disable
+* admin/System/components/modules/install/process
+* admin/System/components/modules/uninstall/process
+* admin/System/components/modules/default_module/process
+* admin/System/components/modules/db/process
+* admin/System/components/modules/storage/process
+* admin/System/components/plugins/enable
+* admin/System/components/plugins/disable
+* System/profile/info
+* System/profile/settings
+* System/Config/routing_replace
+* System/Index/block_render
+* System/Index/mainmenu
+* System/Index/preload
+* System/Index/postload
+* System/general/languages/load
+* System/Page/pre_display
+* System/Page/get_header_info
+* System/Page/rebuild_cache
+* System/Page/external_login_list
+* System/User/registration/before
+* System/User/registration/after
+* System/User/registration/confirmation/before
+* System/User/registration/confirmation/after
+* System/User/del_user/before
+* System/User/del_user/after
+* System/User/add_bot
+* System/User/add_group
+* System/User/del_group/before
+* System/User/del_group/after
+
+For more details look corresponding classes and source files. It is easy to find any of these triggers by name.

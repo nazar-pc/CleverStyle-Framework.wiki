@@ -75,4 +75,4 @@ Specifies plugins and/or modules, that are needed for plugin workability. Format
 Readme file with extended description of plugin and some other additional information.
 
 #### trigger.php
-This file is included on every page, even when plugin is not enabled. It is used mainly for triggers registration, but also may be used for other purposes.
+This file is included on every page, even when plugin is not enabled. It is used mainly for [triggers registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration), but also may be used for other purposes.

@@ -503,3 +503,19 @@ And *$Config* object supports one trigger:
 
 #### System/Config/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
+
+Real example, allows to open module by localized module name in url:
+
+	global $Core;
+	$Core->register_trigger(
+		'System/Config/routing_replace',
+		function ($data) {
+			global $L;
+			$module	= basename(__DIR__);
+			$rc		= explode('/', $data['rc']);
+			if ($rc[0] == $L->$module) {
+				$rc[0]		= $module;
+				$data['rc']	= implode('/', $rc);
+			}
+		}
+	);

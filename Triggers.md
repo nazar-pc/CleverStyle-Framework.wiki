@@ -1,7 +1,7 @@
 <a id="up" />
 Trigger - special feature of CleverStyle CMS, that allows to change behaviour of some system processes, or react on them.
 
-### [Naming](#naming) [Registering](#registering) [Running](#running) [System triggers](#system_triggers)
+### [Naming](#naming) [Registration](#registration) [Running](#running) [System triggers](#system_triggers)
 
 General workflow:
 * trigger is registered somewhere in code (even several times)
@@ -31,8 +31,8 @@ It is a good practice to put into file, that runns trigger such comment section:
 	 *  ]</code>
 	 */
 
-<a id="registering" />
-###[Up](#up) Registering of trigger
+<a id="registration" />
+###[Up](#up) Registration of trigger
 
 Triggers are registered with help of method *$Core->register_trigger()*. Method accepts 2 parameters: first - trigger name, second - closure, that will be called at trigger running.
 

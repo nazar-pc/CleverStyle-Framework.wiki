@@ -29,6 +29,11 @@ Here you can find all useful information:
 * [Code style](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Code-style)
 * [Plugin architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Plugin-architecture)
 * [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture)
+* [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers)
+ * [Naming](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-naming)
+ * [Registering](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registering)
+ * [Running](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
+ * [System triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-system_triggers)
 
 ### Global system objects [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.

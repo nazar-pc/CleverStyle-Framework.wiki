@@ -31,7 +31,7 @@ Here you can find all useful information:
 * [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture)
 * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers)
  * [Naming](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-naming)
- * [Registering](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registering)
+ * [Registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration)
  * [Running](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
  * [System triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-system_triggers)
 

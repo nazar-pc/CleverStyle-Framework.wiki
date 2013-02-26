@@ -146,5 +146,6 @@ Result of trigger running may be checked:
 * System/User/add_group
 * System/User/del_group/before
 * System/User/del_group/after
+* System/User/get_contacts
 
 For more details look corresponding classes and source files. It is easy to find any of these triggers by name.

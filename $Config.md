@@ -49,10 +49,10 @@ Is used by system module, updates list of installed themes and their color schem
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class *\cs\Config\Module_Properties*.
 
 This class has next public methods:
-* get
-* set
-* db
-* storage
+* get()
+* set()
+* db()
+* storage()
 
 #### bool|mixed|mixed[] get($item : string|string[])
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).

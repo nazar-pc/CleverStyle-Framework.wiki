@@ -136,6 +136,9 @@ Result of trigger running may be checked:
 * System/Page/get_header_info
 * System/Page/rebuild_cache
 * System/Page/external_login_list
+* System/User/construct/before
+* System/User/construct/after
+* System/User/del_all_sessions trigger
 * System/User/registration/before
 * System/User/registration/after
 * System/User/registration/confirmation/before

@@ -53,6 +53,7 @@ This class has next public methods:
 * set()
 * db()
 * storage()
+* active()
 
 #### bool|mixed|mixed[] get($item : string|string[])
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).
@@ -101,6 +102,9 @@ Is used to get storage index by associated identifier, as it is described in *me
 	global $Config, $Storage;
 	$users_storage_id   = $Config->module('System')->storage('images');
 	$result             = $db->$users_storage_id->file_put_contents('test', 123);
+
+#### bool active()
+Returns boolean *true* if module active, and *false* otherwise
 
 <a id="properties" />
 ###[Up](#up) Properties

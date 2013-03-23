@@ -11,4 +11,4 @@ Modules:
 
 Plugins:
 * [TinyMCE 3.5.8-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_3.5.8-cs4.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
-* [Admin_default_theme 0.001](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.001.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adopt custom theme for admin panel.
+* [Admin_default_theme 0.001](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.001.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel.

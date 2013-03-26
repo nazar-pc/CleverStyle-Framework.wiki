@@ -126,6 +126,7 @@ Result of trigger running may be checked:
 * admin/System/components/plugins/disable
 * System/profile/info
 * System/profile/settings
+* System/Config/pre_routing_replace
 * System/Config/routing_replace
 * System/Index/block_render
 * System/Index/mainmenu

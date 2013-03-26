@@ -504,6 +504,7 @@ Constant contains name of module, that corresponds to current page.
 
 And *$Config* object supports one trigger:
 * System/Config/routing_replace
+* System/Config/pre_routing_replace
 
 #### System/Config/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
@@ -523,3 +524,6 @@ Real example, allows to open module by localized module name in url:
 			}
 		}
 	);
+
+#### System/Config/pre_routing_replace
+Completely similar to *System/Config/routing_replace*, but executes earlier, and is used for special cases with highest priority.

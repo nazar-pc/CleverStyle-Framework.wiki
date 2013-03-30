@@ -130,3 +130,36 @@ Every parameter, passed in such way will have escaped special characters for use
 Asynchronous query method. Is used in cases when it is not necessary to wait and get results of query.
 
 Similar to *q()* method.
+
+#### bool|int n($query_result : object|resource)
+Get number of selected rows.
+
+#### array|bool|string f($query_result : object|resource, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+Fetch a result row
+
+#### array|bool|string fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
+Similar to *f()* with *$array = true*
+
+#### array|bool fs ($query_result : object|resource, $array = false : bool, $indexed = false : bool)
+Similar to *f()* with *$single_column = true*
+
+#### array|bool fas ($query_result : object|resource, $indexed = false : bool)
+Similar to *f()* with *$array = true* and *$single_column = true*
+
+#### array|bool|string qf ($query = '' : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+Combination of *q()* and *f()*. *$query* may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for *q()* method)
+
+#### array|bool|string qfa ($query = '' : array|string, $single_column = false : bool, $indexed = false : bool)
+Combination of *q()* and *fa()*
+
+#### array|bool qfs ($query = '' : array|string, $array = false : bool, $indexed = false : bool)
+Combination of *q()* and *fs()*
+
+#### array|bool qfas ($query = '' : array|string, $indexed = false : bool)
+Combination of *q()* and *fas()*
+
+#### int id()
+Returns id of last inserted row
+
+#### int affected()
+Returns number of row affected by last query

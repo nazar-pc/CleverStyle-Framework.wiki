@@ -46,7 +46,7 @@ Is used for testing of connections.
 <a id="properties" />
 ###[Up](#up) Properties
 
-*$Config* object has next public properties (they are not defined directly, but accessed through magic methods):
+*$Config* object has next public properties:
 
 * queries
 * time

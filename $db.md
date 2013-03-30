@@ -75,5 +75,38 @@ Similar to *$db->db()*
 #### DB\_Abstract|False_class db_prime()
 Similar to *$db->db_prime()*
 
-#### abstract int cdb()
+#### abstract protected int cdb()
 This is abstract method, that should be defined in classes, that inherit this one. Method return integer index of database in system configuration.
+
+<a id="abstract-class" />
+###[Up](#up) \cs\DB\_Abstract class
+
+This is abstract class is used as base for database engine classes. It is described here because it shows major methods of database abstraction.
+
+This class has next public methods:
+* q()
+* aq()
+* n()
+* f()
+* fa()
+* fs()
+* fas()
+* qf()
+* qfa()
+* qfs()
+* qfas()
+* id()
+* affected()
+* free()
+* columns()
+* tables()
+* s()
+* server()
+* db_type()
+* database()
+* queries()
+* query()
+* time()
+* connecting_time()
+
+#### bool|object|resource q($query : string|string[], $params = [] : string|string[], $param = null : string)

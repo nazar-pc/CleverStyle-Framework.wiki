@@ -163,3 +163,45 @@ Returns id of last inserted row
 
 #### int affected()
 Returns number of row affected by last query
+
+#### bool free($query_result : object|resource)
+Free result memory
+
+#### array|bool columns($table : string, $like = false : bool|string)
+Get columns list of table
+
+#### array|bool tables($like = false : bool|string)
+Get tables list
+
+#### string|string[] s($string : string|string[], $single_quotes_around = true)
+Preparing string for using in SQL query. SQL Injection Protection.
+Is used automatically with query string formatting.
+
+#### string server()
+Get information about server
+
+#### bool connected()
+Connection state
+
+#### string db_type()
+Database type (lowercase, for example *mysql*)
+
+#### string database()
+Database name
+
+#### array queries()
+Queries array, has 3 properties:
+* num - total number of performed queries
+* time - array with time of each query execution
+* text - array with text text of each query
+
+#### array query()
+Last query information, has 2 properties:
+* time - execution time
+* text - query text
+
+#### int time()
+Total working time (including connection, queries execution and other delays)
+
+#### int connecting_time()
+Connecting time

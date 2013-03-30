@@ -173,7 +173,7 @@ Get columns list of table
 #### array|bool tables($like = false : bool|string)
 Get tables list
 
-#### string|string[] s($string : string|string[], $single_quotes_around = true)
+#### string|string[] s($string : string|string[], $single_quotes_around = true : bool)
 Preparing string for using in SQL query. SQL Injection Protection.
 Is used automatically with query string formatting.
 

@@ -1,0 +1,79 @@
+<a id="up" />
+*$db* - is global object, that provides abstraction for databases.
+
+### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\_Abstract class](#abstract-class)
+
+<a id="methods" />
+###[Up](#up) Methods
+
+*$db* object has next public methods:
+* db()
+* db_prime()
+* get_connections_list()
+* test()
+
+Also if there re only one configured database it is possible to call methods of \cs\DB\_Abstract class directly from this object:
+
+	global $db;
+	$query	= $db->q(
+		"SELECT `id`
+		FROM `[prefix]users`
+		LIMIT 1"
+	);
+
+#### DB\_Abstract|False_class db($connection : int)
+Method returns instance of class for database abstraction. This object guaranteed will have read access to database.
+
+Also there is simplified way to get instance - to get it as property of object:
+
+	global $db;
+	$cdb	= $db->{0};
+
+#### DB\_Abstract|False_class db_prime($connection : int)
+Similar to db(), but guaranteed will have write access to database. These two methods were separated in order to balance load on DB when database replication is used.
+
+Also there is simplified way to get instance - to get it as result of calling of object function:
+
+	global $db;
+	$cdb	= $db->{0};
+
+#### array|null get_connections_list($status = null : bool|null|string)
+Is used for getting of successful, failed and mirror connections.
+
+#### bool test($data : array|string)
+Is used for testing of connections.
+
+<a id="properties" />
+###[Up](#up) Properties
+
+*$Config* object has next public properties (they are not defined directly, but accessed through magic methods):
+
+* queries
+* time
+
+#### queries
+Total number of queries performed to all databases.
+
+#### time
+Time taken to perform all queries to all databases.
+
+<a id="accessor-class" />
+###[Up](#up) \cs\DB\Accessor class
+
+This is abstract class, that is used by other classes in order to simplify work with database.
+
+This class has next public methods:
+* db()
+* db_prime()
+
+And one protected abstract method:
+* cdb()
+
+#### DB\_Abstract|False_class db()
+Similar to *$db->db()*
+
+#### DB\_Abstract|False_class db_prime()
+Similar to *$db->db_prime()*
+
+#### abstract int cdb()
+This is abstract method, that should be defined in classes, that inherit this one. Method return integer index of database in system configuration.

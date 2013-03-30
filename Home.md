@@ -56,6 +56,9 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-properties)
  * [\cs\DB\Accessor class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-accessor-class)
  * [\cs\DB\_Abstract class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-abstract-class)
+* [$Error](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Error)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Error#wiki-methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Error#wiki-properties)
 
 [dev] - means for developers, not for regular users
 

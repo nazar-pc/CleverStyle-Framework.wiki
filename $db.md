@@ -79,7 +79,7 @@ Similar to *$db->db_prime()*
 This is abstract method, that should be defined in classes, that inherit this one. Method return integer index of database in system configuration.
 
 <a id="abstract-class" />
-###[Up](#up) \cs\DB\_Abstract class
+###[Up](#up) \cs\DB\\_Abstract class
 
 This is abstract class is used as base for database engine classes. It is described here because it shows major methods of database abstraction.
 
@@ -110,3 +110,23 @@ This class has next public methods:
 * connecting_time()
 
 #### bool|object|resource q($query : string|string[], $params = [] : string|string[], $param = null : string)
+Query method. *$query* may be SQL string or array of strings. Strings may be formatted according to [sprintf()](http://www.php.net/manual/en/function.sprintf.php) PHP function. In this case *$params* argument may contain array of arguments for formatting of string, another way - to specify arguments as arguments of this method started from second argument.
+
+For example:
+
+	global $db;
+	$query	= $db->q(
+		"SELECT `id`
+		FROM `[prefix]users`
+		WHERE `login`	= '%s'
+		LIMIT %d",
+		$login,
+		1
+	);
+
+Every parameter, passed in such way will have escaped special characters for use in an SQL statement.
+
+#### bool|object|resource aq($query : string|string[], $params = [] : string|string[], $param = null : string)
+Asynchronous query method. Is used in cases when it is not necessary to wait and get results of query.
+
+Similar to *q()* method.

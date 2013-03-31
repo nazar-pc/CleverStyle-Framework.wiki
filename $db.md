@@ -46,7 +46,7 @@ Is used for testing of connections.
 <a id="properties" />
 ###[Up](#up) Properties
 
-*$Config* object has next public properties:
+*$db* object has next public properties:
 
 * queries
 * time
@@ -95,6 +95,7 @@ This class has next public methods:
 * qfa()
 * qfs()
 * qfas()
+* insert()
 * id()
 * affected()
 * free()
@@ -160,6 +161,9 @@ Combination of *q()* and *fas()*
 
 #### int id()
 Returns id of last inserted row
+
+#### bool insert($query : string, $params : array[], $join = true : bool)
+Method for simplified inserting of several rows
 
 #### int affected()
 Returns number of row affected by last query

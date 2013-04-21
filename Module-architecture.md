@@ -168,6 +168,11 @@ Index of configured storage may be obtained from global object `$Config`. Exampl
 #### meta/update
 Contains php files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). These files are executed during updating process.
 
+Example of files structure:
+* meta/update/1.0.2.php
+
+Where 1.0.2 - module version from *versions.json* file.
+
 #### meta/update_db
 Contains sql files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). Queries from these files are executed during updating process after php files.
 

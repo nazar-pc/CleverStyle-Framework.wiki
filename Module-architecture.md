@@ -16,6 +16,8 @@ Every described below element is optional, even empty directory in **components/
 	* uninstall_db
 	* db.json
 	* storage.json
+	* update
+	* update_db
 * fs.json
 * index.html / index.php
 * index.json
@@ -23,6 +25,7 @@ Every described below element is optional, even empty directory in **components/
 * meta.json
 * readme.html / readme.txt
 * trigger.php
+* versions.json
 
 #### admin/index.json
 Describes module routing for administration pages. May have:
@@ -100,8 +103,10 @@ Usually is used for simple administration page. It is included after *admin/prep
 
 Before including of this file, system checks index.json file and corrects current route if it is not complete
 > System/admin
+
 will be changed into
 > System/admin/general/site_info
+
 (see second half of *admin/index.json* section above).
 
 #### admin/index_simple.json
@@ -124,7 +129,6 @@ First file of module, which will be called on any api request. Usually is used t
 
 #### meta/install_db
 This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in *meta/db.json* file (see below). Files are called correspondingly to the names of database engines, supported by module with extension *.sql, for example:
-* meta/install_db/posts/MySQL.sql
 * meta/install_db/posts/MySQLi.sql
 
 Files, that corresponds to configured database type, will be called at module installation. It is useful when module works with database, just put SQL with queries, separated by `;` that will initialize tables structure, needed for module operation. It is enough in most cases.
@@ -160,6 +164,17 @@ Index of configured storage may be obtained from global object `$Config`. Exampl
 	global $Config, $Storage;
 	$users_storage_id	= $Config->module('System')->storage('images');
 	$result				= $db->$users_storage_id->file_put_contents('test', 123);
+
+#### meta/update
+Contains php files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). These files are executed during updating process.
+
+#### meta/update_db
+Contains sql files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). Queries from these files are executed during updating process after php files.
+
+Example of files structure:
+* meta/update_db/posts/1.0.2/MySQLi.sql
+
+Where 1.0.2 - module version from *versions.json* file.
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.
@@ -230,3 +245,6 @@ Readme file with extended description of module and some other additional inform
 
 #### trigger.php
 This file is included on every page, even when module is not installed or enabled. It is used mainly for [triggers registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration), but also may be used for other purposes.
+
+#### versions.json
+Contains array of module versions, is used during update process.

@@ -1,12 +1,23 @@
 Every described below element is optional, even empty directory in **components/plugins** will be considered as plugin. You are free to use only features you need.
 
 ### File system structure of plugin
+* meta
+	* update
 * fs.json
 * index.php
 * license.html / license.txt
 * meta.json
 * readme.html / readme.txt
 * trigger.php
+* versions.json
+
+#### meta/update
+Contains php files with names, that corresponds to versions of plugin from *versions.json* (see at the end of this article). These files are executed during updating process.
+
+Example of files structure:
+* meta/update/1.0.2.php
+
+Where 1.0.2 - plugin version from *versions.json* file.
 
 #### fs.json
 This file contains paths of all files of plugin. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
@@ -76,3 +87,6 @@ Readme file with extended description of plugin and some other additional inform
 
 #### trigger.php
 This file is included on every page, even when plugin is not enabled. It is used mainly for [triggers registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration), but also may be used for other purposes.
+
+#### versions.json
+Contains array of plugin versions, is used during update process.

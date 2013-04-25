@@ -151,5 +151,7 @@ Result of trigger running may be checked:
 * System/User/del_group/before
 * System/User/del_group/after
 * System/User/get_contacts
+* System/User/del_session/before
+* System/User/del_session/after
 
 For more details look corresponding classes and source files. It is easy to find any of these triggers by name.

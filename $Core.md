@@ -59,8 +59,12 @@ Is used for creation of global objects. There are several ways to create global 
 		'cs\\Index'
 	]);
 
+The reason of this method creation and using such way is flexibility.
+
+Classes supposed to be somewhere inside *cs* namespace. And when we call to create object, desired class firstly is searching in *cs/custom* namespace. This means, that you can declare, for example, *cs/custom/Cache* class, and it will be used instead of *cs/Cache*. Moreover, *cs/custom/Cache* class can be inherited from *cs/Cache*, and for instance only add some methods or slightly change they behavior (or even fix some bug), saving compatibility with original one, and with high probability everything will continue to work after system update.
+
 #### destroy($object : string|string[])
-Is used to destroy of object, created with *create()* method. Anyway, undestroyed objects will be destroyed automatically.
+Is used to destroy of object, created with *create()* method. Anyway, non-destroyed objects will be destroyed automatically.
 
 #### bool|string encrypt($data : string, $key : bool|string)
 Is used for encryption of data.

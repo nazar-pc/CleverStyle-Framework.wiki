@@ -68,3 +68,53 @@ Boolean value, if set to *true* (default is *false*) - sub menu (under main menu
 
 #### menumore_auto
 Boolean value, if set to *true* (default is *false*) - more menu (under sub menu, third level) will be generated automatically.
+
+#### savefile
+String name of save file for admin pages. Default value is *save*
+
+#### form
+Whether or not wrap content in form tag. By default *false* for all pages excluding admin.
+
+#### file_upload
+Boolean, allows add attributes for form tag to allow files uploading, *false* by default.
+
+#### form_attributes
+Array, allows to add custom attributes to form tag in form *['attr' => 'value']*.
+
+#### action
+Value of action attribute for form tag, by default is equal to *[admin/]MODULE/part/subpart*, may be changed if this is needed.
+
+#### buttons
+Boolean, shows buttons under the form, *true* by default.
+
+#### save_button
+Boolean, shows save button under the form, *true* by default.
+
+#### apply_button
+Boolean, shows apply and cancel buttons button under the form, *true* by default.
+
+#### cancel_button
+String, *' disabled'* by default, that means this button will be visible but disabled, need to be set to *true* to enable button.
+
+#### cancel_button_back
+Boolean, changes behavior of cancel button to work as "back" button, *false* by default. Ignores properties:
+* buttons
+* cancel_button
+
+#### reset_button
+Boolean, shows reset button under the form, *true* by default.
+
+#### post_buttons
+String, allows to add custom buttons after save/apply/cancel/reset button.
+
+#### init_auto
+Boolean, allows to control initialization (loading of module structure, including of necessary module files, inclusion of save file), *true* by default, and in most cases there is no need to disable this.
+
+#### generate_auto
+Boolean, allows to control generation (module page generation, menus rendering, blocks processing, adding of form with save/apply/cancel/reset and/or custom users buttons), *true* by default, and in most cases there is no need to disable this.
+
+#### title_auto
+Boolean, allows to control automatic title generation, *true* by default.
+
+#### stop
+Boolean, gives the ability to stop further processing, *false* by default.

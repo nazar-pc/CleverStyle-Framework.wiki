@@ -34,7 +34,7 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 <a id="properties" />
 ###[Up](#up) Properties
 
-*$Index* has next public properties:
+*$Index* object has next public properties:
 
 * Content
 * menu_auto

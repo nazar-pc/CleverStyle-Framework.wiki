@@ -8,7 +8,7 @@ Object may not be created, if configuration constant *CS_ERROR_HANDLER* not defi
 <a id="methods" />
 ###[Up](#up) Methods
 
-*$db* object has next public methods:
+*$Error* object has next public methods:
 * trigger()
 * num()
 * display()

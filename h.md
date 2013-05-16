@@ -169,3 +169,96 @@ There are several notices here:
 * styles are also joined together, so, it is recommended do not emit trailing semicolon
 * other attributes will be just replaced
 * if attribute is set to boolean *false* - attribute will bot be rendered (string false, or just empty value will work fine)
+
+##### One more trick (beyond CSS specification) is shifting of element for array iteration:
+
+	h::{'tr| td'}([
+		'First cell',
+		'Second cell',
+		'Third cell'
+	])
+results
+
+	<tr>
+		<td>
+			First cell
+		</td>
+	<tr>
+	</tr>
+		<td>
+			Second cell
+		</td>
+	<tr>
+	</tr>
+		<td>
+			Third cell
+		</td>
+	</tr>
+As you can see, pipe symbol *|* forces to generate new cells, rows, not columns. Such method does not allow to omit square braces. Other rules are the same.
+
+##### Continuation of previous example - multidimensional array:
+
+	h::{'tr| td'}([
+		[
+			'First row, first column',
+			'First row, second column'
+		],
+		[
+			'Second row, first column',
+			'Second row, second column'
+		]
+	])
+results
+
+	<tr>
+		<td>
+			First row, first column
+		</td>
+		<td>
+			First row, second column
+		</td>
+	<tr>
+	<tr>
+		<td>
+			Second row, first column
+		</td>
+		<td>
+			Second row, second column
+		</td>
+	<tr>
+
+##### It is possible to render several elements from group with common attributes:
+
+	h::{'tr| td'}([
+		[
+			'First row, first column',
+			'First row, second column'
+		],
+		[
+			[
+				'Second row',
+				'Third row'
+			],
+			[
+				'class'	=> 'cs-right'
+			]
+		]
+	])
+results
+
+	<tr>
+		<td>
+			First row, first column
+		</td>
+		<td>
+			First row, second column
+		</td>
+	<tr>
+	<tr>
+		<td class="cs-right">
+			Second row, first column
+		</td class="cs-right">
+		<td>
+			Second row, second column
+		</td>
+	<tr>

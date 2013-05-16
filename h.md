@@ -1,10 +1,9 @@
-<a id="up" />
 *h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
 
 ### [Methods](#methods) [Tags rendering](#tags-rendering)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 h class has several general-purpose methods besides other "magic":
 * url
@@ -17,7 +16,7 @@ Adds, if necessary, slash or domain at the beginning of the url, provides correc
 Line padding for a structured source code (adds tabs)
 
 <a id="tags-rendering" />
-###[Up](#up) Tags rendering
+###[Up](#wrapper) Tags rendering
 
 Tags generation is done with the help of simplest CSS selectors and inexistent methods (magic with *__callStatic()*).
 

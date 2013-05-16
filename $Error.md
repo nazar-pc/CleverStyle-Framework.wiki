@@ -1,4 +1,3 @@
-<a id="up" />
 *$Error* - is global object, that provides errors processing.
 
 Object may not be created, if configuration constant *CS_ERROR_HANDLER* not defined with value *true*.
@@ -6,7 +5,7 @@ Object may not be created, if configuration constant *CS_ERROR_HANDLER* not defi
 ### [Methods](#methods) [Properties](#properties)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 *$Error* object has next public methods:
 * trigger()
@@ -23,7 +22,7 @@ Get number of occurred errors
 Displaying of errors, is called by *$Page* object at final stage, usually is not called directly.
 
 <a id="properties" />
-###[Up](#up) Properties
+###[Up](#wrapper) Properties
 
 *$Error* object has only one public property:
 

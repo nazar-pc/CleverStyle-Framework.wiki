@@ -1,7 +1,7 @@
 <a id="up" />
 *$Index* - is global object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process.
 
-### [Methods](#methods) [Properties](#properties)
+### [Methods](#methods) [Properties](#properties) [Constants](#constants)
 
 <a id="methods" />
 ###[Up](#up) Methods
@@ -118,3 +118,12 @@ Boolean, allows to control automatic title generation, *true* by default.
 
 #### stop
 Boolean, gives the ability to stop further processing, *false* by default.
+
+<a id="constants" />
+###[Up](#up) Constants
+
+*$Index* object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
+* ERROR_CODE
+
+#### ERROR_CODE
+If defined - further processing is stopped, and specified error code will be used for error displaying to the user (for example, you can define it with 403 code if access is denied, and this is all you need).

@@ -1,9 +1,10 @@
+<a id="up" />
 *h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
 
 ### [Methods](#methods) [Tags rendering](#tags-rendering)
 
 <a id="methods" />
-###[Up](#) Methods
+###[Up](#up) Methods
 
 h class has several general-purpose methods besides other "magic":
 * url

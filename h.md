@@ -88,3 +88,84 @@ results
 			Content
 		</td>
 	</tr>
+
+##### For many cases it is useful to work with arrays:
+
+	h::{'tr td'}([
+		'First cell',
+		'Second cell',
+		'Third cell'
+	])
+results
+
+	<tr>
+		<td>
+			First cell
+		</td>
+		<td>
+			Second cell
+		</td>
+		<td>
+			Third cell
+		</td>
+	</tr>
+If array specified - latest tag will be generated for every element of array.
+
+##### Naturally, if you do not get this list from somewhere, but write it from the beginning - you can write it without square braces:
+
+	h::{'tr td'}(
+		'First cell',
+		'Second cell',
+		'Third cell'
+	)
+results
+
+	<tr>
+		<td>
+			First cell
+		</td>
+		<td>
+			Second cell
+		</td>
+		<td>
+			Third cell
+		</td>
+	</tr>
+
+##### Again, naturally, elements may be not strings, but arrays (as it may be specified for one tag without array, recall additional attributes):
+
+	h::{'tr.row td.cs-left[style=text-align:left;][colspan=2]'}(
+		'First cell',
+		[
+			'Second cell',
+			[
+				'class'		=> 'middle-cell',
+				'style'		=> 'color:red;',
+				'colspan'	=> 1
+			]
+		],
+		[
+			'Third cell',
+			[
+				'colspan'	=> false
+			]
+		]
+	)
+results
+
+	<tr class="row">
+		<td class="cs-left" colspan="2" style="text-align:left;">
+			First cell
+		</td>
+		<td class="cs-left middle-cell" colspan="1" style="text-align:left;color:red;">
+			Second cell
+		</td>
+		<td class="cs-left" style="text-align:left;">
+			Third cell
+		</td>
+	</tr>
+There are several notices here:
+* classes are joined together
+* styles are also joined together, so, it is recommended do not emit trailing semicolon
+* other attributes will be just replaced
+* if attribute is set to boolean *false* - attribute will bot be rendered (string false, or just empty value will work fine)

@@ -1,10 +1,9 @@
-<a id="up" />
 *$db* - is global object, that provides abstraction for databases.
 
 ### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\_Abstract class](#abstract-class)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 *$db* object has next public methods:
 * db()
@@ -44,7 +43,7 @@ Is used for getting of successful, failed and mirror connections.
 Is used for testing of connections.
 
 <a id="properties" />
-###[Up](#up) Properties
+###[Up](#wrapper) Properties
 
 *$db* object has next public properties:
 
@@ -58,7 +57,7 @@ Total number of queries performed to all databases.
 Time taken to perform all queries to all databases.
 
 <a id="accessor-class" />
-###[Up](#up) \cs\DB\Accessor class
+###[Up](#wrapper) \cs\DB\Accessor class
 
 This is abstract class, that is used by other classes in order to simplify work with database.
 
@@ -79,7 +78,7 @@ Similar to *$db->db_prime()*
 This is abstract method, that should be defined in classes, that inherit this one. Method return integer index of database in system configuration.
 
 <a id="abstract-class" />
-###[Up](#up) \cs\DB\\_Abstract class
+###[Up](#wrapper) \cs\DB\\_Abstract class
 
 This is abstract class is used as base for database engine classes. It is described here because it shows major methods of database abstraction.
 

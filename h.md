@@ -22,7 +22,7 @@ Tags generation is done with the help of simplest CSS selectors and inexistent m
 
 Let's consider how it works on examples.
 
-Simplest:
+##### Simplest:
 
 	h::div('Content')
 results
@@ -30,7 +30,7 @@ results
 	<div>
 		Content
 	</div>
-With class:
+##### With class:
 
 	h::{'h1.cs-center'}('Content')
 results
@@ -38,7 +38,7 @@ results
 	<h1 class="cs-center">
 		Content
 	</h1>
-Even with several classes:
+##### Even with several classes:
 
 	h::{'p.cs-center.more'}('Content')
 results
@@ -46,7 +46,7 @@ results
 	<p class="cs-center more">
 		Content
 	</p>
-Attributes and id are also supported:
+##### Attributes and id are also supported:
 
 	h::{'td#cell[colspan=2]'}('Content')
 results
@@ -55,7 +55,7 @@ results
 		Content
 	</td>
 
-If id, classes and attributes are used together (in any combination) - order *tag/id/classes/attributes* is important:
+##### If id, classes and attributes are used together (in any combination) - order *tag/id/classes/attributes* is important:
 
 	h::{'td#cell.table-cell.red[colspan=2][rowspan=3]'}('Content')
 results
@@ -64,7 +64,21 @@ results
 		Content
 	</td>
 
-And, of course, it is possible to render chained tags at once:
+##### Other attributes may be specified as well:
+
+	h::{'h1.main-title'}(
+		'Heading',
+		[
+			'title'	=> 'Some heading title'
+		]
+	)
+results
+
+	<h1 class="main-title" title="Some heading title">
+		Heading
+	</h1>
+
+##### And, of course, it is possible to render chained tags at once:
 
 	h::{'tr td'}('Content')
 results

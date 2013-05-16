@@ -1,4 +1,3 @@
-<a id="up" />
 *$Core* - is global object, that responses for some core functionality. This is first global object, which is created.
 
 Object provides loading of base system configuration, creating of global objects, encryption, API requests sending, and triggers processing.
@@ -6,7 +5,7 @@ Object provides loading of base system configuration, creating of global objects
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 *$Config* object has next public methods:
 * get()
@@ -88,7 +87,7 @@ Registration of trigger. [More details, and example of use](https://github.com/n
 Running of trigger. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
 
 <a id="properties" />
-###[Up](#up) Properties
+###[Up](#wrapper) Properties
 
 *$Core* object has next public properties:
 
@@ -158,7 +157,7 @@ Destroying priority of global objects, because objects may depend on each other.
 	]
 
 <a id="constants" />
-###[Up](#up) Constants
+###[Up](#wrapper) Constants
 
 At creation *$Core* object defines several global constants:
 * DOMAIN

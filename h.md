@@ -3,7 +3,7 @@
 ### [Methods](#methods) [Tags rendering](#tags-rendering)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#) Methods
 
 h class has several general-purpose methods besides other "magic":
 * url

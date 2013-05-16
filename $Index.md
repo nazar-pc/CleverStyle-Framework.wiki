@@ -1,4 +1,3 @@
-<a id="up" />
 *$Index* - is global object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process.
 
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)

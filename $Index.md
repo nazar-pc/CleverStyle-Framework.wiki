@@ -1,7 +1,7 @@
 <a id="up" />
 *$Index* - is global object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process.
 
-### [Methods](#methods) [Properties](#properties) [Constants](#constants)
+### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
 
 <a id="methods" />
 ###[Up](#up) Methods
@@ -127,3 +127,37 @@ Boolean, gives the ability to stop further processing, *false* by default.
 
 #### ERROR_CODE
 If defined - further processing is stopped, and specified error code will be used for error displaying to the user (for example, you can define it with 403 code if access is denied, and this is all you need).
+
+<a id="triggers" />
+###[Up](#up) Triggers
+
+*$Index* object supports next triggers:
+* System/Index/block_render
+* System/Index/mainmenu
+* System/Index/preload
+* System/Index/postload
+
+#### System/Index/block_render
+This trigger is used for custom rendering (or even rendering skipping) for certain blocks. Array:
+
+	[
+		'index'			=> $index,			//Block index
+		'blocks_array'	=> &$blocks_array	//Reference to array in form ['top' => '', 'left' => '', 'right' => '', 'bottom' => '']
+	]
+is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean *false* to stop further block rendering.
+
+#### System/Index/mainmenu
+This trigger is used for preprocessing of modules, displayed in main menu.  Array:
+
+	[
+		'path'	=> &$path,
+		'title'	=> &$title,
+		'hide'	=> &$hide
+	]
+is set as parameter for trigger. *&$path* is path to module index page, usually is set to module name, but can be changed (for example, for multilingual urls), with *&$title*, displayed module name can be changed, and finally, if module should not be displayed in menu - *&$hide* may be set to false.
+
+#### System/Index/preload
+This trigger is used mainly by plugins, and executes before current module, blocks, menus processing.
+
+#### System/Index/postload
+This trigger is used mainly by plugins, and executes after current module, blocks, menus processing.

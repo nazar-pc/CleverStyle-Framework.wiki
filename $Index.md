@@ -4,7 +4,7 @@
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 *$Index* object has next public methods:
 * save()
@@ -32,7 +32,7 @@ Step-wise code indentation levels may be added with the help of *$level* paramet
 Is called automatically before destruction, runs execution of modules, plugins, blocks execution, menus generation and others important actions.
 
 <a id="properties" />
-###[Up](#up) Properties
+###[Up](#wrapper) Properties
 
 *$Index* object has next public properties:
 
@@ -120,7 +120,7 @@ Boolean, allows to control automatic title generation, *true* by default.
 Boolean, gives the ability to stop further processing, *false* by default.
 
 <a id="constants" />
-###[Up](#up) Constants
+###[Up](#wrapper) Constants
 
 *$Index* object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * ERROR_CODE
@@ -129,7 +129,7 @@ Boolean, gives the ability to stop further processing, *false* by default.
 If defined - further processing is stopped, and specified error code will be used for error displaying to the user (for example, you can define it with 403 code if access is denied, and this is all you need).
 
 <a id="triggers" />
-###[Up](#up) Triggers
+###[Up](#wrapper) Triggers
 
 *$Index* object supports next triggers:
 * System/Index/block_render

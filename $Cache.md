@@ -1,4 +1,3 @@
-<a id="up" />
 *$Cache* - is global object, that responses for system cache.
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
@@ -6,7 +5,7 @@ This object allow to get store/get/delete any number, string or array value in c
 ### [Methods](#methods) [Engines](#engines) [Examples](#examples)
 
 <a id="methods" />
-###[Up](#up) Methods
+###[Up](#wrapper) Methods
 
 *$Cache* object has next public methods:
 * init()
@@ -52,7 +51,7 @@ Also, if you will try to delete item, that may be considered as directory, for e
 This will delete directory, and all subdirectories with items inside.
 
 <a id="engines" />
-###[Up](#up) Engines
+###[Up](#wrapper) Engines
 
 Cache system is based on engines. They may be different, but provides the same external interface through global object <i>$Cache</i>.
 
@@ -65,7 +64,7 @@ First uses APC (Alternative PHP Cache) as storage for cache values, actually it 
 
 
 <a id="examples" />
-###[Up](#up) Examples
+###[Up](#wrapper) Examples
 
 	global $Cache;
 	//Seting

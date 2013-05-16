@@ -444,7 +444,7 @@ Constant contains name of module, that corresponds to current page.
 <a id="triggers" />
 ###[Up](#up) Triggers
 
-And *$Config* object supports one trigger:
+*$Config* object supports next triggers:
 * System/Config/routing_replace
 * System/Config/pre_routing_replace
 

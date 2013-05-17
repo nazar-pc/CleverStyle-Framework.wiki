@@ -447,6 +447,24 @@ results
 	</label>
 *checked* attribute works like for *checkbox* type, if *checked* attribute is not specified - *checked* will be added to the first element. *value* and *in* are specified in form of arrays.
 
+#### style
+Works by general rules, but if *type* attribute is not specified - it will be automatically set to *text/css*.
+
+#### textarea
+Works by general rules, but accepts input to be array of strings:
+
+	h::textarea([
+		'line1',
+		'line2',
+		'line3'
+	])
+
+results
+
+	<textarea>line1
+	line2
+	line3</textarea>
+
 <a id="pseudo-attributes" />
 ###[Up](#wrapper) Pseudo-attributes
 
@@ -470,3 +488,30 @@ and results
 		Content
 	</p>
 Also, as you can see, you can specify class or any other attribute in the first argument, if it is needed, or both, then they will be merged into one (twice declared classes and styles will be joined, other attributes replaced).
+
+#### level
+Special indentation attribute, in most cases it is not specified directly (and assumed equal to 1). The best way to show difference - examples:
+
+	h::p('Content')
+
+results
+
+	<p>
+		Content
+	</p>
+But:
+
+	h::{'p[level=0]'}('Content')
+
+results
+
+	<p>Content</p>
+And:
+
+	h::{'p[level=3]'}('Content')
+
+results
+
+	<p>
+				Content
+	</p>

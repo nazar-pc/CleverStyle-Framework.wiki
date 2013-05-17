@@ -1,6 +1,6 @@
 *h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
 
-### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing) [Pseudo-attributes](#pseudo-attributes) [Constants](#constants)
+### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing) [Pseudo-attributes](#pseudo-attributes) [Pseudo-tags](#pseudo-tags) [Constants](#constants)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -519,7 +519,7 @@ results
 	</p>
 
 #### data-title
-If this attribute is specified - it value will be used in tool-tip for specified element (with the help of jQuery plugin), attribute actually after some preprocessing will be present in resulting HTML, also class *cs-info* will be added automatically:
+If this attribute is specified - it value will be used in tooltip for specified element (with the help of jQuery plugin), attribute actually after some preprocessing will be present in resulting HTML, also class *cs-info* will be added automatically:
 
 	h::p(
 		'Text',
@@ -550,6 +550,42 @@ results
 	<div class="cs-dialog" data-dialog="{&quot;autoOpen&quot;:false,&quot;height&quot;:&quot;75&quot;,&quot;hide&quot;:&quot;puff&quot;,&quot;modal&quot;:true,&quot;show&quot;:&quot;scale&quot;,&quot;width&quot;:&quot;250&quot;}" title="Title">
 		Text
 	</div>
+
+<a id="pseudo-tags" />
+###[Up](#wrapper) Pseudo tags
+
+Such tags in fact are shortcuts for more complicated specific structures:
+* icon
+* info
+
+#### icon
+Renders icon with *span* tag from set of jQuery UI icons:
+
+	h::icon(
+		'plus',
+		[
+			'data-title'	=> 'Plus'
+		]
+	)
+
+results
+
+	<span class="ui-icon ui-icon-plus cs-info" data-title="Plus" style="display: inline-block; margin-bottom: -2px;">
+		&nbsp;
+	</span>
+As you can see, it is possible to use other attributes here, for example, *data-title*.
+
+#### info
+Special pseudo-tag, is used by system. It uses translations as source of information for content, and takes into account system configuration option *Show tooltips*:
+
+	h::info('section_path')
+
+results
+
+	<span class="cs-info" data-title="Section path info">
+		Section path
+	</span>
+Where *Section path* from *$L->section_path* and *Section path info* from *$L->section_path_info*.
 
 <a id="constants" />
 ###[Up](#wrapper) Constants

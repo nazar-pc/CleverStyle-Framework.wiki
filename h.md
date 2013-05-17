@@ -471,6 +471,8 @@ results
 Such attributes are not rendered as regular attributes, but they are used to make possible some functionality.
 * in
 * level
+* data-title
+* data-dialog
 
 #### in
 Widely used pseudo attribute, it was already used in examples before. It contains content, which is placed between two pairs of tag. For example:
@@ -515,3 +517,36 @@ results
 	<p>
 				Content
 	</p>
+
+#### data-title
+If this attribute is specified - it value will be used in tool-tip for specified element (with the help of jQuery plugin), attribute actually after some preprocessing will be present in resulting HTML, also class *cs-info* will be added automatically:
+
+	h::p(
+		'Text',
+		[
+			'data-title'	=> 'Tooltip'
+		]
+	)
+
+results
+
+	<p class="cs-info" data-title="Tooltip">
+		Text
+	</p>
+
+#### data-dialog
+Is used for creation of dialogs with jQuery UI Dialog widget (usually in pair with regular *title* attribute). Actually, after some preprocessing it will be present in resulting HTML, also class *cs-dialog* will be added automatically:
+
+	h::div(
+		'Text',
+		[
+			'data-dialog'	=> '{"autoOpen":false,"height":"75","hide":"puff","modal":true,"show":"scale","width":"250"}',
+			'title'			=> 'Title'
+		]
+	)
+
+results
+
+	<div class="cs-dialog" data-dialog="{&quot;autoOpen&quot;:false,&quot;height&quot;:&quot;75&quot;,&quot;hide&quot;:&quot;puff&quot;,&quot;modal&quot;:true,&quot;show&quot;:&quot;scale&quot;,&quot;width&quot;:&quot;250&quot;}" title="Title">
+		Text
+	</div>

@@ -283,7 +283,6 @@ Some tags have special syntax features, that extends general rules described bef
 * form
 * img
 * input
-* select
 * style
 * textarea
 
@@ -357,3 +356,22 @@ results
 			second
 		</option>
 	</select>
+
+#### form
+Works by general rules, but if *method* attribute is not specified - it will be automatically set to *post*, and if *method* is set to *post* - *input[type=hidden][name=session]* with value of current user session id will be added automatically (as it is needed by security system of CleverStyle CMS).
+
+#### img
+Works by general rules, but if *alt* attribute is not specified - it will be automatically set to empty string.
+
+#### input
+Works by general rules, but:
+* accepts only one parameter
+* if *type* attribute is not specified - it will be automatically set to *text*
+* behaves differently for different values of *type* attribute
+
+##### Example of simplest input:
+
+	h::{'input[name=login]'}()
+results
+
+	<input name="login">

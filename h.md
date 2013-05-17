@@ -74,6 +74,15 @@ results
 		Content
 	</td>
 
+#### If tag is omitted - assumed that it is *div* tag:
+
+	h::{'#element.class'}('Content')
+results
+
+	<div class="class" id="element">
+		Content
+	</div>
+
 #### Other attributes may be specified as well:
 
 	h::{'h1.main-title'}(

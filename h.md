@@ -98,8 +98,9 @@ results
 			Content
 		</td>
 	</tr>
+But as you can see - spaces separates chained tags, and can't be used for attributes values in such css-like expression.
 
-#### For many cases it is useful to work with arrays:
+#### For many cases it is useful to work with "indexed" (!important) arrays:
 
 	h::{'tr td'}([
 		'First cell',
@@ -327,7 +328,7 @@ results
 			second
 		</option>
 	</select>
-Also, here is used *selected* attribute, it is rendered as single, but specified with value (string, or even array). If value of arbitrary *option* tag is equal to *selected* value, this attribute will be added (if attribute is not specified - *selected* will be added to the first *option* tag).
+Also, here is used *selected* attribute, it is rendered as single, but specified with value (string, or even array). If *value* of arbitrary *option* tag is equal to *selected* value, corresponding attribute will be added (if attribute is not specified - *selected* will be added to the first *option* tag).
 
 ##### There is a little bit extended form, when value of *option* tag should be different from inner content:
 
@@ -365,9 +366,10 @@ Works by general rules, but if *alt* attribute is not specified - it will be aut
 
 #### input
 Works by general rules, but:
-* accepts only one parameter
+* accepts one parameter or zero very often
 * if *type* attribute is not specified - it will be automatically set to *text*
 * behaves differently for different values of *type* attribute
+* may be wrapped with *span* and accompanied with *label* tags
 
 ##### Example of simplest input:
 
@@ -375,3 +377,72 @@ Works by general rules, but:
 results
 
 	<input name="login">
+
+##### Example of *checkbox* input:
+
+	h::{'input[name=agree][type=checkbox][value=1][checked=1]'}()
+results
+
+	<span>
+		<input id="input_51961fc97fb6f" name="agree" type="checkbox" checked value="1"><label for="input_51961fc97fb6f">
+			&nbsp;
+		</label>
+	</span>
+If value of *value* attribute is equal to *checked*, corresponding attribute will be added, also label with empty inner content added (if no *id* specified - it is generated), and everything in wrapped by *span* (it is needed for jQuery UI, which is automatically applied).
+
+##### Several checkboxes at once:
+
+	h::{'input[type=checkbox][checked=1]'}([
+		[
+			'name'	=> 'check1',
+			'value'	=> 1
+		],
+		[
+			'name'	=> 'check2',
+			'value'	=> 2
+		]
+	])
+results
+
+	<span>
+		<input id="input_51961f99cb059" name="check1" checked type="checkbox" value="1"><label for="input_51961f99cb059">
+			&nbsp;
+		</label>
+	</span>
+	<span>
+		<input id="input_51961f99cb1ad" name="check2" type="checkbox" value="2"><label for="input_51961f99cb1ad">
+			&nbsp;
+		</label>
+	</span>
+
+As we need indexed array to render several tags - we take all into additional square braces.
+
+##### Usually checkboxes are accompanied with some short name (or description), so we can add it too:
+
+	h::{'input[name=agree][type=checkbox][value=1][checked=1]'}([
+		'in'	=> 'Checkbox #1'
+	])
+results
+
+	<span>
+		<input  checked id="input_51961eb6721e4" name="agree" type="checkbox" value="1"><label for="input_51961eb6721e4">
+			Checkbox #1
+		</label>
+	</span>
+
+##### Example of *radio* input:
+
+	h::{'input[type=radio]'}([
+		'checked'	=> 1,
+		'value'		=> [0, 1],
+		'in'		=> ['Off', 'On']
+	])
+results
+
+	<input id="input_51962143488f1" type="radio" value="0"><label for="input_51962143488f1">
+		Off
+	</label>
+	<input  checked id="input_5196214348a24" type="radio" value="1"><label for="input_5196214348a24">
+		On
+	</label>
+*checked* attribute works like for *checkbox* type, if *checked* attribute is not specified - *checked* will be added to the first element. *value* and *in* are specified in form of arrays.

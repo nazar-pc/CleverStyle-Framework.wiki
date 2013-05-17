@@ -1,6 +1,6 @@
 *h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
 
-### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing) [Pseudo-attributes](#pseudo-attributes)
+### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing) [Pseudo-attributes](#pseudo-attributes) [Constants](#constants)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -550,3 +550,18 @@ results
 	<div class="cs-dialog" data-dialog="{&quot;autoOpen&quot;:false,&quot;height&quot;:&quot;75&quot;,&quot;hide&quot;:&quot;puff&quot;,&quot;modal&quot;:true,&quot;show&quot;:&quot;scale&quot;,&quot;width&quot;:&quot;250&quot;}" title="Title">
 		Text
 	</div>
+
+<a id="constants" />
+###[Up](#wrapper) Constants
+
+h class doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
+* XHTML_TAGS_STYLE
+
+#### XHTML_TAGS_STYLE
+If this constant defined as *true* (default *false*) - resulting HTML will satisfy XHTML standards:
+
+	h::{'input[required]'}()
+results
+
+	<input type="text" required="required" />
+Option may be set in *config/main.php* file.

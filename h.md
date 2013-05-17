@@ -1,6 +1,6 @@
 *h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
 
-### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing)
+### [Methods](#methods) [Tags rendering](#tags-rendering) [Special processing](#special-processing) [Pseudo-attributes](#pseudo-attributes)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -446,3 +446,27 @@ results
 		On
 	</label>
 *checked* attribute works like for *checkbox* type, if *checked* attribute is not specified - *checked* will be added to the first element. *value* and *in* are specified in form of arrays.
+
+<a id="pseudo-attributes" />
+###[Up](#wrapper) Pseudo-attributes
+
+Such attributes are not rendered as regular attributes, but they are used to make possible some functionality.
+* in
+* level
+
+#### in
+Widely used pseudo attribute, it was already used in examples before. It contains content, which is placed between two pairs of tag. For example:
+
+	h::{'p.cs-right'}('Content')
+similar to
+
+	h::p([
+		'in'	=> 'Content',
+		'class'	=> 'cs-right'
+	])
+and results
+
+	<p class="cs-right">
+		Content
+	</p>
+Also, as you can see, you can specify class or any other attribute in the first argument, if it is needed, or both, then they will be merged into one (twice declared classes and styles will be joined, other attributes replaced).

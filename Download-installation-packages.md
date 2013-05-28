@@ -3,7 +3,7 @@
 [CleverStyle CMS 0.248 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.248_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.041](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.041.phar.php) - simple blogging functionality
+* [Blogs 0.042](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.042.phar.php) - simple blogging functionality
 * [Comments 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.005.phar.php) - adds comments functionality to other modules
 * [Cron 0.004](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.004.phar.php) - provides GUI for crontab, scheduled tasks
 * [HybridAuth 2.1.1-cs18](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs18.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentification and contacts detection

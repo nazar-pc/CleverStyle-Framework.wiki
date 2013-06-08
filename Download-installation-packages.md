@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.252 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.252_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.253 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.253_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.252 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.252_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.253 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.253_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.042](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.042.phar.php) - simple blogging functionality

@@ -14,18 +14,18 @@
 
 #### bool save($result = null : bool|null)
 Is used to display save message (result is given as boolean) both in case of success and failure.
-If no value given - works like *$Config->save()* with message.
+If no value given - works like `$Config->save()` with message.
 
 #### bool apply($result = null : bool|null)
 Is used to display apply message (result is given as boolean) both in case of success and failure.
-If no value given - works like *$Config->save()* with message.
+If no value given - works like `$Config->save()` with message.
 
 #### cancel($system = true : bool)
-Is used to display cancel message, if *$system = true*, will also run *$Config->cancel()*.
+Is used to display cancel message, if `$system = true`, will also run `$Config->cancel()`.
 
 #### cs\Index content($add : string, $level = false : bool|int)
-Is used to add content on page, uses another level of abstraction, than *$Page->comment()* (for instance, automatically adds form if configured).
-Step-wise code indentation levels may be added with the help of *$level* parameter by specifying of integer number with indentation level.
+Is used to add content on page, uses another level of abstraction, than `$Page->comment()` (for instance, automatically adds form if configured).
+Step-wise code indentation levels may be added with the help of `$level` parameter by specifying of integer number with indentation level.
 
 #### __finish()
 Is called automatically before destruction, runs execution of modules, plugins, blocks execution, menus generation and others important actions.
@@ -57,7 +57,7 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * stop
 
 #### Content
-String with main page content, which may be added with *$Index->content()* method.
+String with main page content, which may be added with `$Index->content()` method.
 
 #### menu_auto
 Boolean value, if set to *true* (default) - menu will be generated automatically.
@@ -78,7 +78,7 @@ Whether or not wrap content in form tag. By default *false* for all pages exclud
 Boolean, allows add attributes for form tag to allow files uploading, *false* by default.
 
 #### form_attributes
-Array, allows to add custom attributes to form tag in form *['attr' => 'value']*.
+Array, allows to add custom attributes to form tag in form `['attr' => 'value']`.
 
 #### action
 Value of action attribute for form tag, by default is equal to *[admin/]MODULE/part/subpart*, may be changed if this is needed.
@@ -153,7 +153,7 @@ This trigger is used for preprocessing of modules, displayed in main menu.  Arra
 		'title'	=> &$title,
 		'hide'	=> &$hide
 	]
-is set as parameter for trigger. *&$path* is path to module index page, usually is set to module name, but can be changed (for example, for multilingual urls), with *&$title*, displayed module name can be changed, and finally, if module should not be displayed in menu - *&$hide* may be set to false.
+is set as parameter for trigger. `&$path` is path to module index page, usually is set to module name, but can be changed (for example, for multilingual urls), with `&$title`, displayed module name can be changed, and finally, if module should not be displayed in menu - `&$hide` may be set to false.
 
 #### System/Index/preload
 This trigger is used mainly by plugins, and executes before current module, blocks, menus processing.

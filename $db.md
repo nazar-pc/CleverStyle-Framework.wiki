@@ -11,7 +11,7 @@
 * get_connections_list()
 * test()
 
-Also if there is only one configured database it is possible to call methods of \cs\DB\_Abstract class directly from this object:
+Also if there is only one configured database it is possible to call methods of \cs\DB\\_Abstract class directly from this object:
 
 	global $db;
 	$query	= $db->q(

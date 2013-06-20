@@ -1,4 +1,4 @@
-Work with cookies in CleverStyle CMS is done with functions *_getcookie()* and *_setcookie()* (*getcookie()* and *setcookie()* in JavaScript).
+Work with cookies in CleverStyle CMS is done with functions *_getcookie()* and *_setcookie()* ( *getcookie()* and *setcookie()* in JavaScript).
 
 This functions were added in order to simplify work with cookies. They account system settings like domain, path, prefix for cookies and make it simpler to set cookies with these parameters.
 

@@ -1,6 +1,6 @@
 *$db* - is global object, that provides abstraction for databases.
 
-### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\_Abstract class](#abstract-class)
+### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\\_Abstract class](#abstract-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods

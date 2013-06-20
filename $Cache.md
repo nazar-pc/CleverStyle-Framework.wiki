@@ -59,8 +59,11 @@ As for now, there are 3 built-in cache engines:
 * APC
 * BlackHole
 * FileSystem
+* Memcached
 
-First uses APC (Alternative PHP Cache) as storage for cache values, actually it uses RAM. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.
+First uses APC (Alternative PHP Cache) as storage for cache values, actually it uses RAM. Memcached uses memcached as backend. The last uses file system. BlackHole engine works as it is named, namely does nothing, it may be used for debugging purposes, when there are no need to save any data in cache.
+
+FileSystem is fastest and most stable cache engine, and it is recommended for production usage as for now.
 
 
 <a id="examples" />

@@ -10,7 +10,7 @@
 * get_connections_list()
 * test()
 
-Also if there is only one configured storage it is possible to call methods of \cs\Storage\_Abstract class directly from this object:
+Also if there is only one configured storage it is possible to call methods of \cs\Storage\\_Abstract class directly from this object:
 
 	global $Storage;
 	$content= $Storage->file_get_content('some_file');

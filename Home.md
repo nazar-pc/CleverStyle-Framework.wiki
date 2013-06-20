@@ -35,6 +35,9 @@ Here you can find all useful information:
  * [Running](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
  * [System triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-system_triggers)
 
+### Specific features [dev]
+* [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
+
 ### Global system objects [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)

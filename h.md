@@ -485,6 +485,7 @@ Such attributes are not rendered as regular attributes, but they are used to mak
 * data-dialog
 * no-label
 * quote
+* insert
 
 #### add
 Allows to add custom string to the end of attributes list before closing &gt;
@@ -571,6 +572,37 @@ Allows to cancel wrapping of checkboxes with &lt;label&gt;
 
 #### quote
 Allows to change quotation symbol for attributes, " by default.
+
+#### insert
+This attribute may be one or two-dimentional array. It is used for substituting values into resulting html, like in template. Example, how it works:
+
+	h::a(
+		'$i[text]',
+		[
+			'href'		=> 'Page/$i[id]',
+			'insert'	=> [
+				[
+					'text'	=> 'Text1',
+					'id'	=> 10
+				],
+				[
+					'text'	=> 'Text2',
+					'id'	=> 20
+				]
+			]
+		]
+	)
+
+results
+
+	<a href="Page/10">
+		Text1
+	</a>
+	<a href="Page/20">
+		Text2
+	</a>
+
+As you can see, data inside template are accessible like through `$i` variable.
 
 <a id="pseudo-tags" />
 ###[Up](#wrapper) Pseudo tags

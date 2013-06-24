@@ -478,10 +478,16 @@ results
 ###[Up](#wrapper) Pseudo-attributes
 
 Such attributes are not rendered as regular attributes, but they are used to make possible some functionality.
+* add
 * in
 * level
 * data-title
 * data-dialog
+* no-label
+* quote
+
+#### add
+Allows to add custom string to the end of attributes list before closing &gt;
 
 #### in
 Widely used pseudo attribute, it was already used in examples before. It contains content, which is placed between two pairs of tag. For example:
@@ -559,6 +565,12 @@ results
 	<div class="cs-dialog" data-dialog="{&quot;autoOpen&quot;:false,&quot;height&quot;:&quot;75&quot;,&quot;hide&quot;:&quot;puff&quot;,&quot;modal&quot;:true,&quot;show&quot;:&quot;scale&quot;,&quot;width&quot;:&quot;250&quot;}" title="Title">
 		Text
 	</div>
+
+#### no-label
+Allows to cancel wrapping of checkboxes with &lt;label&gt;
+
+#### quote
+Allows to change quotation symbol for attributes, " by default.
 
 <a id="pseudo-tags" />
 ###[Up](#wrapper) Pseudo tags

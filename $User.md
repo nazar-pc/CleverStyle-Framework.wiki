@@ -189,6 +189,48 @@ Store data with session
 #### bool del_session_data($item : string, $session_id = null : null|string)
 Delete data, stored with session
 
+#### int login_attempts($login_hash = false : bool|string)
+Check number of login attempts (is used by system)
+
+#### login_result ($result : bool, $login_hash = false : bool|string)
+Process login result (is used by system)
+
+#### array|bool|string registration($email : string, $confirmation = true : bool, $autologin = true : bool)
+User registration
+
+#### array|bool registration_confirmation($reg_key : string)
+Confirmation of registration process
+
+#### registration_cancel()
+Canceling of bad/failed registration
+
+#### bool|string restore_password($user : int)
+Restoring of password
+
+#### array|bool restore_password_confirmation($key : string)
+Confirmation of password restoring process
+
+#### del_user($user : int|int[])
+Delete specified user or array of users
+
+#### bool|int add_bot($name : string, $user_agent : string, $ip : string)
+Add bot
+
+#### bool set_bot($id : int, $name : string, $user_agent : string, $ip : string)
+Set bot
+
+#### del_bot($bot : int|int[])
+Delete specified bot or array of bots
+
+#### array get_users_columns()
+Returns array of users columns, available for getting of data
+
+#### bool dnt()
+Do not track checking
+
+#### int[] get_contacts ($user = false : bool|int)
+Returns array of user id, that are associated as contacts
+
 <a id="properties" />
 ###[Up](#wrapper) Properties
 

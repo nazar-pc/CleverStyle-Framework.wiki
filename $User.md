@@ -33,7 +33,6 @@
 * set_group_permissions()
 * deg_group_permissions_all()
 * get_permissions_table()
-* del_permissions_table()
 * add_permission()
 * get_permission()
 * set_permission()
@@ -141,6 +140,30 @@ Delete group
 
 #### array|bool get_groups_list()
 Get list of all groups
+
+#### array get_group_permissions($group : int)
+Get group permissions
+
+#### bool set_group_permissions($data : array, $group : int)
+Set group permissions
+
+#### bool del_group_permissions_all($group : int)
+Delete all permissions of specified group
+
+#### array get_permissions_table()
+Returns array of all permissions grouped by permissions groups
+
+#### bool|int add_permission($group : string, $label : string)
+Add permission
+
+#### array|bool get_permission($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string)
+Get permission data
+
+#### bool set_permission($id : int, $group : string, $label : string)
+Set permission
+
+#### bool del_permission($id : int|int[])
+Deletion of permission or array of permissions
 
 <a id="properties" />
 ###[Up](#wrapper) Properties

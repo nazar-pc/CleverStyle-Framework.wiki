@@ -85,6 +85,11 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [\cs\Storage\\_Abstract class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Storage#wiki-abstract-class)
 * [$Text](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Text)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Text#wiki-methods)
+* [$User](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties)
+ * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-triggers)
+ * [\cs\User\Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties-class)
 
 ### Global system classes [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.

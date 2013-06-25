@@ -25,10 +25,10 @@
 * get_user_groups()
 * set_user_groups()
 * add_group()
+* get_group()
+* set_group()
 * del_group()
 * get_groups_list()
-* get_group_data()
-* set_group_data()
 * get_group_permissions()
 * set_group_permissions()
 * deg_group_permissions_all()
@@ -106,6 +106,41 @@ Get user name or login or email, depending on existing information
 
 #### int[]|bool search_users($search_phrase : string)
 Search keyword in login, username and email
+
+#### bool get_user_permission($group : string, $label : string, $user = false : bool|int)
+Get permission state for specified user.
+
+Group - usually module name, or module name plus some section. Label - usually page route (without module), id of some item or section + id. Such structure is made for simpler managing of permissions.
+
+#### array|bool get_user_permissions($user : false : bool|int)
+Get array of all permissions states for specified user
+
+#### bool set_user_permissions($data : array, $user = false : bool|int)
+Set user's permissions according to the given array
+
+#### bool del_user_permissions_all($user = false : bool)
+Delete all user's permissions
+
+#### array|bool get_user_groups($user = false : bool|int)
+Get user groups
+
+#### bool set_user_groups($data : array, $user : bool|int)
+Set user groups
+
+#### bool|int add_group($title : string, $description : string)
+Add new group
+
+#### array|bool|mixed get_group($group : int, $item = false : bool|string)
+Get group data
+
+#### bool set_group($data : array, $group : int)
+Set group data
+
+#### bool del_group($group : int)
+Delete group
+
+#### array|bool get_groups_list()
+Get list of all groups
 
 <a id="properties" />
 ###[Up](#wrapper) Properties

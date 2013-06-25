@@ -180,6 +180,15 @@ Destroying of the session
 #### bool del_all_sessions($user = false : bool|int)
 Deletion of all user sessions
 
+#### bool|mixed get_session_data($item : string, $session_id = null : null|string)
+Get data, stored with session
+
+#### bool set_session_data($item : string, $value : mixed, $session_id = null : null|string)
+Store data with session
+
+#### bool del_session_data($item : string, $session_id = null : null|string)
+Delete data, stored with session
+
 <a id="properties" />
 ###[Up](#wrapper) Properties
 

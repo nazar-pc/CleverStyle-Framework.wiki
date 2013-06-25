@@ -266,6 +266,126 @@ Returns array of user id, that are associated as contacts
 
 All properties are accessed through "magic" methods. Every property have PhpDoc section, so, type and format you can see there. All properties have simple scalar values.
 
+<a id="triggers" />
+###[Up](#wrapper) Triggers
+
+*$User* object supports next triggers:
+* System/User/construct/before
+* System/User/construct/after
+* System/User/registration/before
+* System/User/registration/after
+* System/User/registration/confirmation/before
+* System/User/registration/confirmation/after
+* System/User/del_user/before
+* System/User/del_user/after
+* System/User/add_bot
+* System/User/add_group
+* System/User/del_group/before
+* System/User/del_group/after
+* System/User/get_contacts
+* System/User/del_session/before
+* System/User/del_session/after
+* System/User/del_all_sessions
+
+#### System/User/construct/before
+Trigger is running at the beginning of constructor
+
+#### System/User/construct/after
+Trigger is running at the end of constructor
+
+#### System/User/registration/before
+Is running before registration, `return false` stops and cancels registration process. Parameters array:
+
+	[
+		'email'	=> email
+	]
+
+#### System/User/registration/after
+Is running after registration, `return false` stops and cancels registration process. Parameters array:
+
+	[
+		'id'	=> user_id
+	]
+
+#### System/User/registration/confirmation/before
+Is running before registration confirmation, `return false` stops and cancels registration process. Parameters array:
+
+	[
+		'reg_key'	=> reg_key
+	]
+
+#### System/User/registration/confirmation/after
+Is running after registration confirmation, `return false` stops and cancels registration process. Parameters array:
+
+	[
+		'id'	=> user_id
+	]
+
+#### System/User/del_user/before
+Is running before user (and bot) deletion. Parameters array:
+
+	[
+		'id'	=> user_id	//id or array of ids
+	]
+
+#### System/User/del_user/after
+Is running after user (and bot) deletion. Parameters array:
+
+	[
+		'id'	=> user_id	//id or array of ids
+	]
+
+#### System/User/add_bot
+Is running after successful bot addition. Parameters array:
+
+	[
+		'id'	=> bot_id
+	]
+
+#### System/User/add_group
+Is running after successful group addition. Parameters array:
+
+	[
+		'id'	=> group_id
+	]
+
+#### System/User/del_group/before
+Is running before group deletion. Parameters array:
+
+	[
+		'id'	=> group_id
+	]
+
+#### System/User/del_group/after
+Is running after group deletion. Parameters array:
+
+	[
+		'id'	=> group_id
+	]
+
+#### System/User/get_contacts
+Trigger is used by modules in order to determine contacts (friends) of specified user. Parameters array:
+
+	[
+		'id'		=> user_id,
+		'contacts'	=> &$contacts	//Array of user id
+	]
+
+`&$contacts` parameter contains list of unique users ids.
+
+#### System/User/del_session/before
+Trigger is running before session deletion
+
+#### System/User/del_session/after
+Trigger is running after session deletion
+
+#### System/User/del_all_sessions
+Trigger is running before deleting of all sessions. Parameters array:
+
+	[
+		'id'	=> user_id
+	]
+
 <a id="properties-class" />
 ###[Up](#wrapper) \cs\User\Properties class
 

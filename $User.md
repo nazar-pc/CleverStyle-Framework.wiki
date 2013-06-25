@@ -61,6 +61,52 @@
 * dnt()
 * get_contacts()
 
+#### bool|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : bool|int)
+Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
+List of possible item may be found in [properties section](#properties).
+
+Also there is simplified way to get item - to get it as property of object:
+
+	global $User;
+	$login	= $User->login;
+
+#### bool set($item : array|string, $value = null : mixed|null, $user = false : bool|int)
+Set data item of specified user, like get() also works with items as properties.
+List of possible items may be found in [properties section](#properties) (except *login_hash* and *email_hash* - they changes automatically with *login* and *email* respectively).
+
+#### bool|string|mixed[] get_data($item : string|string[], $user = false : bool|int)
+Getting additional data item(s) of specified user
+
+#### bool set_data($item : array|string, $value = null : mixed|null, $user = false : bool|int)
+Setting additional data item(s) of specified user
+
+#### bool del_data($item : string|string[], $user = false : bool|int)
+Deletion of additional data item(s) of specified user
+
+#### bool admin()
+Is admin
+
+#### bool user()
+Is user
+
+#### bool guest()
+Is guest
+
+#### bool bot()
+Is bot
+
+#### bool system()
+Is system
+
+#### bool|int get_id($login_hash : string)
+Get user id by login or email hash (sha224) (hash from lowercase string)
+
+#### string username($user = false : bool|int)
+Get user name or login or email, depending on existing information
+
+#### int[]|bool search_users($search_phrase : string)
+Search keyword in login, username and email
+
 <a id="properties" />
 ###[Up](#wrapper) Properties
 

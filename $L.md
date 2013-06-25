@@ -144,8 +144,8 @@ If defined as true - *$L->change()* method will work only once, and language wil
 This trigger is running at language changing to allow third-party components add their own translations. Array:
 
 	[
-		'clanguage'		=> clanguage
-		'clang'			=> clang
+		'clanguage'			=> clanguage
+		'clang'				=> clang
 		'clanguage_en'		=> clanguage_en
 		'content_language'	=> content_language
 		'locale'			=> locale

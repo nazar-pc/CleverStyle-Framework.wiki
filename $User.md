@@ -165,6 +165,21 @@ Set permission
 #### bool del_permission($id : int|int[])
 Deletion of permission or array of permissions
 
+#### bool|string get_session()
+Returns current session id
+
+#### int get_session_user($session_id : null|string)
+Find the session by id as applies it, and return id of owner (user), updates last_login, last_ip and last_online information
+
+#### bool add_session($user : int, $delete_current_session = true : bool)
+Create the session for the user with specified id
+
+#### bool del_session($session_id = null : null|string)
+Destroying of the session
+
+#### bool del_all_sessions($user = false : bool|int)
+Deletion of all user sessions
+
 <a id="properties" />
 ###[Up](#wrapper) Properties
 

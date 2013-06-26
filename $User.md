@@ -33,7 +33,7 @@
 * get_groups_list()
 * get_group_permissions()
 * set_group_permissions()
-* deg_group_permissions_all()
+* del_group_permissions_all()
 * get_permissions_table()
 * add_permission()
 * get_permission()

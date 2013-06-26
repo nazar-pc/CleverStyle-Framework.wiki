@@ -1,26 +1,33 @@
-Basic classes:
-* **Cache** - caching interface
-* **Config** - routing, modules defining, and configuration getting/setting
- * **Config\Module_Properties** - class for simplified access to properties of modules configuration
-* **Core** - low level system configuration, provides encryption, sending API requests, triggers
-* **DB** - Databases interface
- * **DB\Accessor** - abstract class, is used for simplifying work with db
-* **Error** - processes occurred errors, supports errors logging
-* **h** - interface for html generation
-* **Index** - modules execution, blocks generating, automatic generating of menus
-* **Key** - generating/getting/setting/checking of keys, keys may be stored with some attached information
-* **Language** - multilingual user interface
-* **Loader** - stub for unused classes in order to save memory
-* **Mail** - mail sending functionality, inherits PHPMailer
-* **Page** - resulting page generation
-* **Storage** - files storing interface
-* **Text** - multilingual user content
-* **User** - all work with users/groups/permissions
+### Basic classes:
 
-Supplementary classes:
-* **False_class** - is used in some classes for chaining calls
-* **PHPMailer** - [PHPMailer](https://github.com/Synchro/PHPMailer) class used for mail sending
-* **smtp** - additional class for PHPMailer for SMTP support
+| namespace\class              | Description                                                                                    |
+|------------------------------|------------------------------------------------------------------------------------------------|
+| \cs\Cache                    | caching interface                                                                              |
+| \cs\Config                   | routing, modules defining, and configuration getting/setting                                   |
+| \cs\Config\Module_Properties | class for simplified access to properties of modules configuration                             |
+| \cs\Core                     | low level system configuration, provides encryption, sending API requests, triggers            |
+| \cs\DB                       | Databases interface                                                                            |
+| \cs\DB\Accessor              | abstract class, is used for simplifying work with db                                           |
+| \cs\Error                    | processes occurred errors, supports errors logging                                             |
+| h                            | interface for html generation (inherits everything from h_internal class)                      |
+| \cs\Index                    | modules execution, blocks generating, automatic generating of menus                            |
+| \cs\Key                      | generating/getting/setting/checking of keys, keys may be stored with some attached information |
+| \cs\Language                 | multilingual user interface                                                                    |
+| \cs\Loader                   | stub for unused classes in order to save memory                                                |
+| \cs\Mail                     | mail sending functionality, inherits PHPMailer                                                 |
+| \cs\Page                     | resulting page generation                                                                      |
+| \cs\Storage                  | files storing interface                                                                        |
+| \cs\Text                     | multilingual user content                                                                      |
+| \cs\User                     | all work with users/groups/permissions                                                         |
+| \cs\User\Properties          | simplified access to user data                                                                 |
+
+### Supplementary classes:
+
+| Class                        | Description                                                                                    |
+|------------------------------|------------------------------------------------------------------------------------------------|
+| \cs\False_class              | is used in some classes for chaining calls                                                     |
+| PHPMailer                    | [PHPMailer](https://github.com/Synchro/PHPMailer) class used for mail sending                  |
+| smtp                         | additional class for PHPMailer for SMTP support                                                |
 
 **h** class is used as static.
 

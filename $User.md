@@ -20,6 +20,8 @@
 * username()
 * search_users()
 * get_user_permission()
+* set_user_permission()
+* del_user_permission()
 * get_user_permissions()
 * del_user_permissions_all()
 * get_user_groups()
@@ -110,6 +112,12 @@ Search keyword in login, username and email
 Get permission state for specified user.
 
 Group - usually module name, or module name plus some section. Label - usually page route (without module), id of some item or section + id. Such structure is made for simpler managing of permissions.
+
+#### bool set_user_permission($group : string, $label : string, $value : int, $user = false : bool|int)
+Set permission state for specified user.
+
+#### bool del_user_permission($group : string, $label : string, $user = false : bool|int)
+Delete permission state for specified user.
 
 #### array|bool get_user_permissions($user : false : bool|int)
 Get array of all permissions states for specified user

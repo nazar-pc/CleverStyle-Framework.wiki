@@ -38,7 +38,7 @@ Here you can find all useful information:
 ### Specific features [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
 
-### Global system objects [dev]
+### Global system objects (PHP) [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-methods)

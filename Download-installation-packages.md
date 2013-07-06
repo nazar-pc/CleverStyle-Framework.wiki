@@ -13,5 +13,5 @@ Modules:
 * [Static pages 0.027](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.027.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
-* [Admin_default_theme 0.002](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.002.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
-* [TinyMCE 4.0.1-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.1-cs3.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+* [Admin_default_theme 0.003](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.003.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
+* [TinyMCE 4.0.1-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.1-cs4.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing

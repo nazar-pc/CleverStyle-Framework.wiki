@@ -574,7 +574,7 @@ Allows to cancel wrapping of checkboxes with &lt;label&gt;
 Allows to change quotation symbol for attributes, " by default.
 
 #### insert
-This attribute may be one or two-dimentional array. It is used for substituting values into resulting html, like in template. Example, how it works:
+This attribute may be or two-dimentional array. It is used for substituting values into attributes template. Example, how it works:
 
 	h::a(
 		'$i[text]',
@@ -601,6 +601,43 @@ results
 	<a href="Page/20">
 		Text2
 	</a>
+
+Or even more complicated form:
+
+	h::{'input[id=$i[id]][type=checkbox][checked1=$i[value]][value=1]'}([
+		'insert'	=> [
+			[
+				'id'	=> 'first_checkbox',
+				'value'	=> 1
+			],
+			[
+				'id'	=> 'second_checkbox',
+				'value'	=> 0
+			],
+			[
+				'id'	=> 'third_checkbox',
+				'value'	=> 1
+			]
+		]
+	])
+
+results
+
+	<span>
+		<input checked1="1" id="first_checkbox" type="checkbox" value="1"><label for="first_checkbox">
+			&nbsp;
+		</label>
+	</span>
+	<span>
+		<input checked1="0" id="second_checkbox" type="checkbox" value="1"><label for="second_checkbox">
+			&nbsp;
+		</label>
+	</span>
+	<span>
+		<input checked1="1" id="third_checkbox" type="checkbox" value="1"><label for="third_checkbox">
+			&nbsp;
+		</label>
+	</span>
 
 As you can see, data inside template are accessible like through `$i` variable.
 

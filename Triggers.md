@@ -130,6 +130,7 @@ Result of trigger running may be checked:
 * System/Config/routing_replace
 * System/Index/block_render
 * System/Index/mainmenu
+* System/Index/construct
 * System/Index/preload
 * System/Index/postload
 * System/general/languages/load

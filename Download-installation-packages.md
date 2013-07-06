@@ -9,7 +9,7 @@ Modules:
 * [Feedback 0.001](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.001.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs22](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs22.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentification and contacts detection
 * [OAuth2 0.015](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.015.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Plupload 1.5.7-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_1.5.7-cs3.phar.php) - integration of Plupload for files uploading, adds files uploading functionality to other modules
+* [Plupload 1.5.7-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_1.5.7-cs3.phar.php) - integration of Plupload for files uploading, adds files uploading functionality to other modules
 * [Static pages 0.027](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.027.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:

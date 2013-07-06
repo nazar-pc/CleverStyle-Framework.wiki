@@ -133,6 +133,7 @@ If defined - further processing is stopped, and specified error code will be use
 *$Index* object supports next triggers:
 * System/Index/block_render
 * System/Index/mainmenu
+* System/Index/construct
 * System/Index/preload
 * System/Index/postload
 
@@ -154,6 +155,9 @@ This trigger is used for preprocessing of modules, displayed in main menu.  Arra
 		'hide'	=> &$hide
 	]
 is set as parameter for trigger. `&$path` is path to module index page, usually is set to module name, but can be changed (for example, for multilingual urls), with `&$title`, displayed module name can be changed, and finally, if module should not be displayed in menu - `&$hide` may be set to false.
+
+#### System/Index/construct
+This trigger is used mainly by modules, and executes in constructor right before plugins inclusion and running of *prepare.php* of current module.
 
 #### System/Index/preload
 This trigger is used mainly by plugins, and executes before current module, blocks, menus processing.

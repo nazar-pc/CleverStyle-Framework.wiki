@@ -151,7 +151,7 @@ Similar to `f()` with `$single_column = true`
 Similar to `f()` with `$array = true` and `$single_column = true`
 
 #### array|bool|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
-Combination of `q()` and `f()`. $query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
+Combination of `q()` and `f()`. `$query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
 
 #### array|bool|string qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
 Combination of `q()` and `fa()`

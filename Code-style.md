@@ -6,14 +6,14 @@
 * Short tags `<?='Hello, my friend!'?>` are allowed in html, when it is necessary
 
 #### Identifiers and case
-* Class_name
-* function_name
-* method_name
-* CONSTANT_NAME
-* $some_variable
-* $Class_name - usually, variable with instance of object should have the same name as class.
-* $class_property
-* true, false, null
+* `Class_name`
+* `function_name`
+* `method_name`
+* `CONSTANT_NAME`
+* `$some_variable`
+* `$Class_name` - usually, variable with instance of object should have the same name as class.
+* `$class_property`
+* `true`, `false`, `null`
 
 #### Maximum Line Length
 Up to 160 symbols. More and more people have displays with high resolution, and it should not be a problem to have such length of line.
@@ -33,63 +33,71 @@ When writing documentation, please use [PHPDocumentor’s syntax](http://www.php
 Indentation should consist of 1 tab. 1 tab = 4 spaces (should be configured in you editor's settings). 
 
 Symbol of equality `=` for every assignment on the same code level should be aligned:
-
-	$current_page	= 1;
-	$total_pages	= 10;
-	$next			= 2;
+```php
+<?php
+$current_page	= 1;
+$total_pages	= 10;
+$next		= 2;
+```
 Similarly for arrays:
-
-	$array	= [
-		'key'			=> 'value',
-		'another_key'	=> 'value'
-	];
+```php
+<?php
+$array	= [
+	'key'		=> 'value',
+	'another_key'	=> 'value'
+];
+```
 If assignment is not inside function parameter or as condition for *if* or *while*, then tab symbol should be before `=` and 1 space after.
 
 If number of function parameters is great, or parameters are not variables, but result of other functions, you can write parameters in several lines with alignment:
-
-	$str	= str_replace(
-		[
-			'a',
-			'b',
-			'd'
-		],
-		[
-			'e',
-			'f',
-			'g'
-		],
-		'adiabatic'
-	);
-
+```php
+<?php
+$str	= str_replace(
+	[
+		'a',
+		'b',
+		'd'
+	],
+	[
+		'e',
+		'f',
+		'g'
+	],
+	'adiabatic'
+);
+```
 Function (method) name on declaration is followed by space, but doesn't during calling:
-
-	function foo () {
-		//Code
-	}
-	foo();
-
+```php
+<?php
+function foo () {
+	//Code
+}
+foo();
+```
 #### Braces
 Array braces should be in shorten form `$array = [];` instead of `$array = array();`, if it is not external third-party library.
 
 Curly braces for *if*, *for*, *while*, etc. are written in the same line, as keyword:
-
-	if (...) {
-		//Code
-	} elseif (...) {
-		//Code
-	} else {
-		//Code
-	}
-
+```php
+<?php
+if (...) {
+	//Code
+} elseif (...) {
+	//Code
+} else {
+	//Code
+}
+```
 #### Visibility and type
 Visibility may be omitted for method, if it is public, because it is public by default. Visibility is written before method type:
-
-	class Example {
-		protected static function processing () {
-			//Code
-		}
+```php
+<?php
+class Example {
+	protected static function processing () {
+		//Code
 	}
-
+}
+```
 #### Namespaces
 For components:
 

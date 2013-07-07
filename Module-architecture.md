@@ -30,48 +30,50 @@ Every described below element is optional, even empty directory in **components/
 #### admin/index.json
 Describes module routing for administration pages. May have:
 * one level
-
-		[
-			"latest_posts",
-			"section",
-			"post",
-			"tag",
-			"new_post",
-			"edit_post",
-			"drafts"
-		]	"drafts"
+	```json
+	[
+		"latest_posts",
+		"section",
+		"post",
+		"tag",
+		"new_post",
+		"edit_post",
+		"drafts"
+	]
+	```
 * two levels
-
-		{
-			"general"		: [
-				"site_info",
-				"system",
-				"optimization",
-				"appearance",
-				"languages",
-				"about_server"
-			],
-			"components"	: [
-				"modules",
-				"plugins",
-				"blocks",
-				"databases",
-				"storages"
-			]
-		}
+	```json
+	{
+		"general"	: [
+			"site_info",
+			"system",
+			"optimization",
+			"appearance",
+			"languages",
+			"about_server"
+		],
+		"components"	: [
+			"modules",
+			"plugins",
+			"blocks",
+			"databases",
+			"storages"
+		]
+	}
+	```
 * mixed
-
-		{
-			"blank"			: [],
-			"profile"		: [
-				"info",
-				"settings",
-				"registration_confirmation",
-				"restore_password_confirmation"
-			],
-			"robots.txt"	: []
-		}
-
+	```json
+	{
+		"blank"		: [],
+		"profile"	: [
+			"info",
+			"settings",
+			"registration_confirmation",
+			"restore_password_confirmation"
+		],
+		"robots.txt"	: []
+	}
+	```
 For example, if module name is *System* (real example), then url's will look as following:
 * System/admin/general/site_info
 * System/admin/general/system
@@ -140,31 +142,33 @@ By analogy to *meta/install_db*, but is used to delete database structure of mod
 Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
 
 Format of file is simple:
-
+```json
 	[
 		"keys",
 		"users",
 		"texts"
 	]
-
+```
 Index of configured database may be obtained from global object `$Config`. Example for module *System*:
-
-	global $Config, $db;
-	$users_db_id	= $Config->module('System')->db('users');
-	$result			= $db->$users_db_id->q(
-		"SELECT `login`
-		FROM `[prefix]users`"
-	);
-
+```php
+<?php
+global $Config, $db;
+$users_db_id	= $Config->module('System')->db('users');
+$result		= $db->$users_db_id->q(
+	"SELECT `login`
+	FROM `[prefix]users`"
+);
+```
 #### meta/storage.json
 Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
 
 Index of configured storage may be obtained from global object `$Config`. Example for module *System*:
-
-	global $Config, $Storage;
-	$users_storage_id	= $Config->module('System')->storage('images');
-	$result				= $db->$users_storage_id->file_put_contents('test', 123);
-
+```php
+<?php
+global $Config, $Storage;
+$users_storage_id	= $Config->module('System')->storage('images');
+$result			= $db->$users_storage_id->file_put_contents('test', 123);
+```
 #### meta/update
 Contains php files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). These files are executed during updating process.
 
@@ -192,31 +196,33 @@ License file, may be of txt or html format.
 
 #### meta.json
 Main description file of module. A little bit extended in comparison with the same file for plugin. This file is required for module building, in order to be able to build module package. Example of meta.json file for module:
-
-	{
-		"package"		: "System",
-		"category"		: "modules",
-		"version"		: "0.171",
-		"description"	: "Base system module of CleverStyle CMS",
-		"author"		: "Nazar Mokrynskyi",
-		"website"		: "cleverstyle.org/cms",
-		"license"		: "MIT License",
-		"db_support"	: [
-			"MySQL",
-			"MySQLi"
-		],
-		"provide"		: [
-			"system"
-		],
-		"multilingual"	: [
-			"interface",
-			"content"
-		],
-		"languages"		: [
-			"English",
-			"Русский"
-		]
-	}
+```json
+{
+	"package"		: "System",
+	"category"		: "modules",
+	"version"		: "0.171",
+	"update_from_version"	: "0.171",
+	"description"		: "Base system module of CleverStyle CMS",
+	"author"		: "Nazar Mokrynskyi",
+	"website"		: "cleverstyle.org/cms",
+	"license"		: "MIT License",
+	"db_support"		: [
+		"MySQL",
+		"MySQLi"
+	],
+	"provide"		: [
+		"system"
+	],
+	"multilingual"		: [
+		"interface",
+		"content"
+	],
+	"languages"		: [
+		"English",
+		"Русский"
+	]
+}
+```
 
 Some properties are not obvious:
 * provide - allows to specify a set of features, provided by this module. If other module with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
@@ -226,6 +232,7 @@ If this file exists it should have at least next properties:
 * package - package name
 * category - always *modules* for modules
 * version - package version in order to distinguish different versions of the same module
+* update_from_version - allows to limit minimal version, that may be updated by this package
 * description - short module description in few words
 * author - author of the module
 * license - license of module

@@ -1,4 +1,4 @@
-*$Cache* - is global object, that responses for system cache.
+`$Cache` - is global object, that responses for system cache.
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
@@ -7,7 +7,7 @@ This object allow to get store/get/delete any number, string or array value in c
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$Cache* object has next public methods:
+`$Cache` object has next public methods:
 * init()
 * cache_state()
 * disable()

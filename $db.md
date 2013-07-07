@@ -1,41 +1,44 @@
-*$db* - is global object, that provides abstraction for databases.
+`$db` - is global object, that provides abstraction for databases.
 
 ### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\\_Abstract class](#abstract-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$db* object has next public methods:
+`$db` object has next public methods:
 * db()
 * db_prime()
 * get_connections_list()
 * test()
 
-Also if there is only one configured database it is possible to call methods of \cs\DB\\_Abstract class directly from this object:
-
-	global $db;
-	$query	= $db->q(
-		"SELECT `id`
-		FROM `[prefix]users`
-		LIMIT 1"
-	);
-
+Also if there is only one configured database it is possible to call methods of `\cs\DB\\_Abstract` class directly from this object:
+```php
+<?php
+global $db;
+$query	= $db->q(
+	"SELECT `id`
+	FROM `[prefix]users`
+	LIMIT 1"
+);
+```
 #### cs\\DB\\_Abstract|False_class db($connection : int)
 Method returns instance of class for database abstraction. This object guaranteed will have read access to database.
 
 Also there is simplified way to get instance - to get it as property of object:
-
-	global $db;
-	$cdb	= $db->{0};
-
+```php
+<?php
+global $db;
+$cdb	= $db->{0};
+```
 #### cs\\DB\\_Abstract|False_class db_prime($connection : int)
-Similar to db(), but guaranteed will have write access to database. These two methods were separated in order to balance load on DB when database replication is used.
+Similar to `db()`, but guaranteed will have write access to database. These two methods were separated in order to balance load on DB when database replication is used.
 
 Also there is simplified way to get instance - to get it as result of calling of object function:
-
-	global $db;
-	$cdb	= $db->{0};
-
+```php
+<?php
+global $db;
+$cdb	= $db->{0};
+```
 #### array|null get_connections_list($status = null : bool|null|string)
 Is used for getting of successful, failed and mirror connections.
 
@@ -45,7 +48,7 @@ Is used for testing of connections.
 <a id="properties" />
 ###[Up](#wrapper) Properties
 
-*$db* object has next public properties:
+`$db` object has next public properties:
 
 * queries
 * time
@@ -69,10 +72,10 @@ And one protected abstract method:
 * cdb()
 
 #### DB\_Abstract|False_class db()
-Similar to *$db->db()*
+Similar to `$db->db()`
 
 #### DB\_Abstract|False_class db_prime()
-Similar to *$db->db_prime()*
+Similar to `$db->db_prime()`
 
 #### abstract protected int cdb()
 This is abstract method, that should be defined in classes, that inherit this one. Method return integer index of database in system configuration.
@@ -110,26 +113,27 @@ This class has next public methods:
 * connecting_time()
 
 #### bool|object|resource q($query : string|string[], $params = [] : string|string[], $param = null : string)
-Query method. *$query* may be SQL string or array of strings. Strings may be formatted according to [sprintf()](http://www.php.net/manual/en/function.sprintf.php) PHP function. In this case *$params* argument may contain array of arguments for formatting of string, another way - to specify arguments as arguments of this method started from second argument.
+Query method. `$query` may be SQL string or array of strings. Strings may be formatted according to [sprintf()](http://www.php.net/manual/en/function.sprintf.php) PHP function. In this case `$params` argument may contain array of arguments for formatting of string, another way - to specify arguments as arguments of this method started from second argument.
 
 For example:
-
-	global $db;
-	$query	= $db->q(
-		"SELECT `id`
-		FROM `[prefix]users`
-		WHERE `login`	= '%s'
-		LIMIT %d",
-		$login,
-		1
-	);
-
+```php
+<?php
+global $db;
+$query	= $db->q(
+	"SELECT `id`
+	FROM `[prefix]users`
+	WHERE `login`	= '%s'
+	LIMIT %d",
+	$login,
+	1
+);
+```
 Every parameter, passed in such way will have escaped special characters for use in an SQL statement.
 
 #### bool|object|resource aq($query : string|string[], $params = [] : string|string[], $param = null : string)
 Asynchronous query method. Is used in cases when it is not necessary to wait and get results of query.
 
-Similar to *q()* method.
+Similar to `q()` method.
 
 #### bool|int n($query_result : object|resource)
 Get number of selected rows.
@@ -138,25 +142,25 @@ Get number of selected rows.
 Fetch a result row
 
 #### array|bool|string fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
-Similar to *f()* with *$array = true*
+Similar to `f()` with `$array = true`
 
 #### array|bool fs ($query_result : object|resource, $array = false : bool, $indexed = false : bool)
-Similar to *f()* with *$single_column = true*
+Similar to `f()` with `$single_column = true`
 
 #### array|bool fas ($query_result : object|resource, $indexed = false : bool)
-Similar to *f()* with *$array = true* and *$single_column = true*
+Similar to `f()` with `$array = true` and `$single_column = true`
 
-#### array|bool|string qf ($query = '' : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
-Combination of *q()* and *f()*. *$query* may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for *q()* method)
+#### array|bool|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+Combination of `q()` and `f()`. $query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
 
-#### array|bool|string qfa ($query = '' : array|string, $single_column = false : bool, $indexed = false : bool)
-Combination of *q()* and *fa()*
+#### array|bool|string qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
+Combination of `q()` and `fa()`
 
-#### array|bool qfs ($query = '' : array|string, $array = false : bool, $indexed = false : bool)
-Combination of *q()* and *fs()*
+#### array|bool qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
+Combination of `q()` and `fs()`
 
-#### array|bool qfas ($query = '' : array|string, $indexed = false : bool)
-Combination of *q()* and *fas()*
+#### array|bool qfas ($query : array|string, $indexed = false : bool)
+Combination of `q()` and `fas()`
 
 #### int id()
 Returns id of last inserted row

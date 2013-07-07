@@ -10,10 +10,11 @@ Steps to create the simplest module:
 8. That's it! You have created module for CleverStyle CMS
 
 Note: if you want to create module with php file, output should be done in next way:
-
-	global $Page;
-	$Page->content('Some content here');
-
+```php
+<?php
+global $Page;
+$Page->content('Some content here');
+```
 Any other output will be ignored.
 
 [Short video tutorial](https://www.youtube.com/watch?v=EOLLODLv-FQ)

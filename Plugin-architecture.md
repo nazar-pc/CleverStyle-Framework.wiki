@@ -30,31 +30,31 @@ License file, may be of txt or html format.
 
 #### meta.json
 Main description file of plugin. This file is required for plugin building, in order to be able to build plugin package. Example of meta.json file for plugin:
-
-	{
-		"package"		: "TinyMCE",
-		"category"		: "plugins",
-		"version"		: "3.5.8-cs1",
-		"description"	: "TinyMCE is a platform independent web based Javascript HTML WYSIWYG editor control released as Open Source under LGPL by Moxiecode Systems AB.",
-		"author"		: "Moxiecode Systems AB",
-		"website"		: "www.tinymce.com",
-		"license"		: "GNU Lesser General Public License 2.1",
-		"provide"		: [
-			"editor",
-			"editorh",
-			"seditor"
-		],
-		"multilingual"	: [
-			"interface",
-			"content"
-		],
-		"languages"		: [
-			"English",
-			"Русский",
-			"Українська"
-		]
-	}
-
+```json
+{
+	"package"	: "TinyMCE",
+	"category"	: "plugins",
+	"version"	: "4.0.1-cs4",
+	"description"	: "TinyMCE is a platform independent web based Javascript HTML WYSIWYG editor control.",
+	"author"	: "Moxiecode Systems AB",
+	"website"	: "www.tinymce.com",
+	"license"	: "GNU Lesser General Public License 2.1",
+	"provide"	: [
+		"editor",
+		"seditor",
+		"ieditor"
+	],
+	"multilingual"	: [
+		"interface",
+		"content"
+	],
+	"languages"	: [
+		"English",
+		"Русский",
+		"Українська"
+	]
+}
+```
 Some properties are not obvious:
 * provide - allows to specify a set of features, provided by this plugin. If other plugin with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
 * multilingual - just hint, which level of multilingual capabilities is supported by plugin. Just interface translations, or event multilingual content support.

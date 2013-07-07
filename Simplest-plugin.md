@@ -4,6 +4,7 @@ Steps to create the simplest plugin:
 2. Create trigger.php inside created directory, this file will be executed on every page
 3. Usually, you should check whether this plugin is active or not, for example
 	```php
+	<?php
 	global $Config;
 	/**
 	 * Plugin name

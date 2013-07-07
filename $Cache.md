@@ -69,13 +69,15 @@ FileSystem is fastest and most stable cache engine, and it is recommended for pr
 <a id="examples" />
 ###[Up](#wrapper) Examples
 
-	global $Cache;
-	//Seting
-	$Cache->set('dir/item1', 1);
-	$Cache->{'dir/item2'}	= 2;
-	//Getting
-	$one					= $Cache->get('dir/item1');
-	$two					= $Cache->{'dir/item2'};
-	//Deleting
-	$Cache->del('dir/item1');
-	unset($Cache->dir);
+```php
+global $Cache;
+//Seting
+$Cache->set('dir/item1', 1);
+$Cache->{'dir/item2'}	= 2;
+//Getting
+$one					= $Cache->get('dir/item1');
+$two					= $Cache->{'dir/item2'};
+//Deleting
+$Cache->del('dir/item1');
+unset($Cache->dir);
+```

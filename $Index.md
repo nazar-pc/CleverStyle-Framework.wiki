@@ -64,22 +64,22 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 String with main page content, which may be added with `$Index->content()` method.
 
 #### menu_auto
-Boolean value, if set to *true* (default) - menu will be generated automatically.
+Boolean value, if set to `true` (default) - menu will be generated automatically.
 
 #### submenu_auto
-Boolean value, if set to *true* (default is *false*) - sub menu (under main menu, second level) will be generated automatically.
+Boolean value, if set to `true` (default is `false`) - sub menu (under main menu, second level) will be generated automatically.
 
 #### menumore_auto
-Boolean value, if set to *true* (default is *false*) - more menu (under sub menu, third level) will be generated automatically.
+Boolean value, if set to `true` (default is `false`) - more menu (under sub menu, third level) will be generated automatically.
 
 #### savefile
 String name of save file for admin pages. Default value is *save*
 
 #### form
-Whether or not wrap content in form tag. By default *false* for all pages excluding admin.
+Whether or not wrap content in form tag. By default `false` for all pages excluding admin.
 
 #### file_upload
-Boolean, allows add attributes for form tag to allow files uploading, *false* by default.
+Boolean, allows add attributes for form tag to allow files uploading, `false` by default.
 
 #### form_attributes
 Array, allows to add custom attributes to form tag in form `['attr' => 'value']`.
@@ -88,39 +88,39 @@ Array, allows to add custom attributes to form tag in form `['attr' => 'value']`
 Value of action attribute for form tag, by default is equal to *[admin/]MODULE/part/subpart*, may be changed if this is needed.
 
 #### buttons
-Boolean, shows buttons under the form, *true* by default.
+Boolean, shows buttons under the form, `true` by default.
 
 #### save_button
-Boolean, shows save button under the form, *true* by default.
+Boolean, shows save button under the form, `true` by default.
 
 #### apply_button
-Boolean, shows apply and cancel buttons button under the form, *true* by default.
+Boolean, shows apply and cancel buttons button under the form, `true` by default.
 
 #### cancel_button
-String, *' disabled'* by default, that means this button will be visible but disabled, need to be set to *true* to enable button.
+String, *' disabled'* by default, that means this button will be visible but disabled, need to be set to `true` to enable button.
 
 #### cancel_button_back
-Boolean, changes behavior of cancel button to work as "back" button, *false* by default. Ignores properties:
+Boolean, changes behavior of cancel button to work as "back" button, `false` by default. Ignores properties:
 * buttons
 * cancel_button
 
 #### reset_button
-Boolean, shows reset button under the form, *true* by default.
+Boolean, shows reset button under the form, `true` by default.
 
 #### post_buttons
 String, allows to add custom buttons after save/apply/cancel/reset button.
 
 #### init_auto
-Boolean, allows to control initialization (loading of module structure, including of necessary module files, inclusion of save file), *true* by default, and in most cases there is no need to disable this.
+Boolean, allows to control initialization (loading of module structure, including of necessary module files, inclusion of save file), `true` by default, and in most cases there is no need to disable this.
 
 #### generate_auto
-Boolean, allows to control generation (module page generation, menus rendering, blocks processing, adding of form with save/apply/cancel/reset and/or custom users buttons), *true* by default, and in most cases there is no need to disable this.
+Boolean, allows to control generation (module page generation, menus rendering, blocks processing, adding of form with save/apply/cancel/reset and/or custom users buttons), `true` by default, and in most cases there is no need to disable this.
 
 #### title_auto
-Boolean, allows to control automatic title generation, *true* by default.
+Boolean, allows to control automatic title generation, `true` by default.
 
 #### stop
-Boolean, gives the ability to stop further processing, *false* by default.
+Boolean, gives the ability to stop further processing, `false` by default.
 
 <a id="constants" />
 ###[Up](#wrapper) Constants
@@ -145,10 +145,10 @@ If defined - further processing is stopped, and specified error code will be use
 This trigger is used for custom rendering (or even rendering skipping) for certain blocks. Array:
 
 	[
-		'index'			=> $index,			//Block index
+		'index'		=> $index,		//Block index
 		'blocks_array'	=> &$blocks_array	//Reference to array in form ['top' => '', 'left' => '', 'right' => '', 'bottom' => '']
 	]
-is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean *false* to stop further block rendering.
+is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean `false` to stop further block rendering.
 
 #### System/Index/mainmenu
 This trigger is used for preprocessing of modules, displayed in main menu.  Array:

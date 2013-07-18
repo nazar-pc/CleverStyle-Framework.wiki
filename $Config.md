@@ -461,9 +461,9 @@ Real example, allows to open module by localized module name in url:
 \cs\Trigger::instance()->register(
 	'System/Config/routing_replace',
 	function ($data) {
-		$L		= \cs\Language::instance();
+		$L	= \cs\Language::instance();
 		$module	= basename(__DIR__);
-		$rc		= explode('/', $data['rc']);
+		$rc	= explode('/', $data['rc']);
 		if ($rc[0] == $L->$module) {
 			$rc[0]		= $module;
 			$data['rc']	= implode('/', $rc);
@@ -490,7 +490,7 @@ Method returns value of stored configuration parameter. If array of parameters i
 Also there is simplified way to get single parameter - to get it as property of object:
 ```php
 <?php
-$Config			= \cs\Config::instance();
+$Config		= \cs\Config::instance();
 $module_conf	= $Config->module('News');
 $posts_per_page	= $module_conf->get('posts_per_page');
 
@@ -503,8 +503,8 @@ Available only for administrators, for other user will have no effect!
 Opposite to `::get()` method, is used to store parameters. If `$item` is string - `$value` should contain value of specified parameter. Also, `$item` may be associative array, as it is returned by `::get()` method, in this case `$value` should be omitted. You are free to store strings, numbers and arrays:
 ```php
 <?php
-$Config							= \cs\Config::instance();
-$module_conf					= $Config->module('News');
+$Config				= \cs\Config::instance();
+$module_conf			= $Config->module('News');
 $module_conf->get('posts_per_page', 10);
 
 // Next line makes the same as previous, but looks more natural
@@ -522,10 +522,10 @@ $module_conf->set(
 Is used to get database index by associated identifier, as it is described in *meta/db.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
-$Config			= \cs\Config::instance();
-$db				= \cs\DB::instance();
+$Config		= \cs\Config::instance();
+$db		= \cs\DB::instance();
 $users_db_id	= $Config->module('System')->db('users');
-$result    	 	= $db->$users_db_id->q(
+$result    	= $db->$users_db_id->q(
 	"SELECT `login`
 	FROM `[prefix]users`"
 );
@@ -534,10 +534,10 @@ $result    	 	= $db->$users_db_id->q(
 Is used to get storage index by associated identifier, as it is described in *meta/storage.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
-$Config				= \cs\Config::instance();
-$Storage			= \cs\Storage::instance();
-$users_storage_id   = $Config->module('System')->storage('images');
-$result             = $db->$users_storage_id->file_put_contents('test', 123);
+$Config			= \cs\Config::instance();
+$Storage		= \cs\Storage::instance();
+$users_storage_id	= $Config->module('System')->storage('images');
+$result			= $db->$users_storage_id->file_put_contents('test', 123);
 ```
 #### bool active()
 Returns boolean `true` if module active, and `false` otherwise

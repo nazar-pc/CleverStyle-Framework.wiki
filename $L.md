@@ -30,8 +30,8 @@ Get translation.
 Also there is simplified way to get translation - to get it as property of object:
 ```php
 <?php
-$L				= \cs\Language::instance();
-$module_name    = $L->module_name;
+$L		= \cs\Language::instance();
+$module_name	= $L->module_name;
 ```
 
 #### set($item :array|string, $value = null : null|string)

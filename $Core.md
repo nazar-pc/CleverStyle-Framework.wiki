@@ -33,9 +33,9 @@ $Core->timezone;
 Setting of base configuration parameter (available only at object construction, i.e. from file *config/main.php*). Also works with items as properties:
 ```php
 <?php
-$Core	= \cs\Core::instance();
+$Core			= \cs\Core::instance();
 $Core->set('parameter', 'value');
-$Core->parameter = 'value';
+$Core->parameter	= 'value';
 ```
 
 #### bool|string encrypt($data : string, $key : bool|string)

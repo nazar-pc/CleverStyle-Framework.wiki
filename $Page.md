@@ -131,21 +131,21 @@ All this properties are used to store generated data, and substituting into temp
 This is array with code intending values for each elements, that will be substituted into template:
 
 	$level			= [
-		'Head'				=> 0,
-		'pre_Body'			=> 0,
-		'Header'			=> 2,
-		'mainmenu'			=> 2,
+		'Head'			=> 0,
+		'pre_Body'		=> 0,
+		'Header'		=> 2,
+		'mainmenu'		=> 2,
 		'mainsubmenu'		=> 2,
-		'menumore'			=> 2,
+		'menumore'		=> 2,
 		'header_info'		=> 3,
 		'debug_info'		=> 1,
-		'Left'				=> 2,
-		'Top'				=> 2,
-		'Content'			=> 3,
-		'Bottom'			=> 2,
-		'Right'				=> 2,
-		'Footer'			=> 1,
-		'post_Body'			=> 0
+		'Left'			=> 2,
+		'Top'			=> 2,
+		'Content'		=> 3,
+		'Bottom'		=> 2,
+		'Right'			=> 2,
+		'Footer'		=> 1,
+		'post_Body'		=> 0
 	]
 
 Values may be redefined if it is needed.
@@ -235,9 +235,9 @@ Is used for integration of external login ways (for example, through social netw
 	'System/Page/external_login_list',
 	function ($data) {
 		$Config	= \cs\Config::instance();
-		$L		= \cs\Language::instance();
-		$Page	= \cs\Page::instance();
-		$User	= \cs\User::instance();
+		$L			= \cs\Language::instance();
+		$Page			= \cs\Page::instance();
+		$User			= \cs\User::instance();
 		if (!(
 			$Config->core['allow_user_registration'] &&
 			$Page->interface &&

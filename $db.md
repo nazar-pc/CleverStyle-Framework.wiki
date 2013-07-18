@@ -1,5 +1,6 @@
 `$db` - is system object, that provides abstraction for databases, instance can be obtained in such way:
 ```php
+<?php
 $db	= \cs\DB::instance();
 ```
 

@@ -1,5 +1,6 @@
 `$Error` - is system object, that provides errors processing, instance can be obtained in such way:
 ```php
+<?php
 $Error	= \cs\Error::instance();
 ```
 

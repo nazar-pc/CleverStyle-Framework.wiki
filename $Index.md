@@ -1,5 +1,6 @@
 `$Index` - is system object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process, instance can be obtained in such way:
 ```php
+<?php
 $Index	= \cs\Index::instance();
 ```
 

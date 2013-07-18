@@ -1,5 +1,6 @@
 `$Page` - is system object, that provides functionality of page generation: content, meta-tags, errors pages, etc. Instance can be obtained in such way:
 ```php
+<?php
 $Page	= \cs\Page::instance();
 ```
 
@@ -53,6 +54,7 @@ Is used mainly in API, shows specified data (array/string/number) in json format
 #### cs\Page css($add : string|string[], $mode = 'file' : string)
 Is used to add css to page, can add links to css files and add inline css styles:
 ```php
+<?php
 $Page	= \cs\Page::instance();
 $Page->css(
 	'themes/CleverStyle/css/general.css'

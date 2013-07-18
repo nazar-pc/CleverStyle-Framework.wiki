@@ -1,5 +1,6 @@
 `$Trigger` - is system object, that responses for triggers registering and running, instance can be obtained in such way:
 ```php
+<?php
 $Trigger	= \cs\Trigger::instance();
 ```
 

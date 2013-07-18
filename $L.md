@@ -1,5 +1,6 @@
 `$L` - is system object, that provides multilingual functionality, instance can be obtained in such way:
 ```php
+<?php
 $L	= \cs\Language::instance();
 ```
 
@@ -28,6 +29,7 @@ Get translation.
 
 Also there is simplified way to get translation - to get it as property of object:
 ```php
+<?php
 $L				= \cs\Language::instance();
 $module_name    = $L->module_name;
 ```
@@ -43,6 +45,7 @@ translation (in json file)
 	"hello":"Hello, %s!"
 usage
 ```php
+<?php
 $L	= \cs\Language::instance();
 $L->format('hello', ['my friend']);
 ```
@@ -51,6 +54,7 @@ Translation string should be formatted according to [sprintf()](http://www.php.n
 
 Also there is simplified way to get formatted string - to get it as result of calling of object function:
 ```php
+<?php
 $L	= \cs\Language::instance();
 $L->hello('my friend');
 ```

@@ -1,5 +1,6 @@
 `$User` - is system object, that provides users/groups/permissions manipulating interface, instance can be obtained in such way:
 ```php
+<?php
 $User	= \cs\User::instance();
 ```
 
@@ -71,6 +72,7 @@ List of possible item may be found in [properties section](#properties).
 
 Also there is simplified way to get item - to get it as property of object:
 ```php
+<?php
 $User	= \cs\User::instance();
 $login	= $User->login;
 ```
@@ -79,6 +81,7 @@ $login	= $User->login;
 Set data item of specified user, like get() also works with items as properties.
 List of possible items may be found in [properties section](#properties) (except `login_hash` and `email_hash` - they changes automatically with `login` and `email` respectively).
 ```php
+<?php
 $User			= \cs\User::instance();
 $User->about	= 'Some about info';
 ```

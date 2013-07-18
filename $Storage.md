@@ -1,5 +1,6 @@
 *$Storage* - is system object, that provides abstraction for storages, instance can be obtained in such way:
 ```php
+<?php
 $Storage	= \cs\Storage::instance();
 ```
 
@@ -15,6 +16,7 @@ $Storage	= \cs\Storage::instance();
 
 Also if there is only one configured storage it is possible to call methods of \cs\Storage\\_Abstract class directly from this object:
 ```php
+<?php
 $Storage	= \cs\Storage::instance();
 $content	= $Storage->file_get_content('some_file');
 ```
@@ -24,6 +26,7 @@ Method returns instance of class for storage abstraction.
 
 Also there is simplified way to get instance - to get it as property of object:
 ```php
+<?php
 $Storage	= \cs\Storage::instance();
 $storage	= $Storage->{'0'};
 ```

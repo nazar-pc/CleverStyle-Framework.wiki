@@ -1,5 +1,6 @@
 `$Cache` - is system object, that responses for system cache, instance can be obtained in such way:
 ```php
+<?php
 $Cache	= \cs\Cache::instance();
 ```
 

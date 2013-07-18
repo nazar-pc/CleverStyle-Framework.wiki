@@ -1,5 +1,6 @@
 `$Core` - is system object, that responses for some core functionality. This is first system object, which is created, instance can be obtained in such way:
 ```php
+<?php
 $Core	= \cs\Core::instance();
 ```
 

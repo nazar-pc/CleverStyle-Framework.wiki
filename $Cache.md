@@ -1,4 +1,7 @@
-`$Cache` - is global object, that responses for system cache.
+`$Cache` - is system object, that responses for system cache, instance can be obtained in such way:
+```php
+$Cache	= \cs\Cache::instance();
+```
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
@@ -20,13 +23,13 @@ This object allow to get store/get/delete any number, string or array value in c
 Function for initialization, is used by system.
 
 #### bool cache_state()
-Method returns boolean value, <i>true</i> if cache enabled, and <i>false</i> otherwise.
+Method returns boolean value, `true` if cache enabled, and `false` otherwise.
 
 #### disable()
 Disable cache for current session.
 
 #### bool|mixed get($item : string)
-Get value of specified item from cache. Returns stored value, or boolean <i>false</i> otherwise.
+Get value of specified item from cache. Returns stored value, or boolean `false` otherwise.
 
 Also there is simplified way to get item - to get it as property of object. (see example)
 
@@ -53,7 +56,7 @@ This will delete directory, and all subdirectories with items inside.
 <a id="engines" />
 ###[Up](#wrapper) Engines
 
-Cache system is based on engines. They may be different, but provides the same external interface through global object <i>$Cache</i>.
+Cache system is based on engines. They may be different, but provides the same external interface.
 
 As for now, there are 3 built-in cache engines:
 * APC
@@ -71,7 +74,7 @@ FileSystem is fastest and most stable cache engine, and it is recommended for pr
 
 ```php
 <?php
-global $Cache;
+$Cache				= \cs\Cache::instance();
 //Seting
 $Cache->set('dir/item1', 1);
 $Cache->{'dir/item2'}		= 2;

@@ -1,4 +1,7 @@
-*$Storage* - is global object, that provides abstraction for storages.
+*$Storage* - is system object, that provides abstraction for storages, instance can be obtained in such way:
+```php
+$Storage	= \cs\Storage::instance();
+```
 
 ### [Methods](#methods) [\cs\Storage\\_Abstract class](#abstract-class)
 
@@ -11,17 +14,19 @@
 * test()
 
 Also if there is only one configured storage it is possible to call methods of \cs\Storage\\_Abstract class directly from this object:
-
-	global $Storage;
-	$content= $Storage->file_get_content('some_file');
+```php
+$Storage	= \cs\Storage::instance();
+$content	= $Storage->file_get_content('some_file');
+```
 
 #### cs\\Storage\\_Abstract|False_class storage($connection : int)
 Method returns instance of class for storage abstraction.
 
 Also there is simplified way to get instance - to get it as property of object:
-
-	global $Storage;
-	$storage= $Storage->{0};
+```php
+$Storage	= \cs\Storage::instance();
+$storage	= $Storage->{'0'};
+```
 
 #### array|null get_connections_list($status = null : bool|null|string)
 Is used for getting of successful and failed connections.

@@ -1,4 +1,7 @@
-`$Config` - is global object, that responses for system configuration.
+`$Config` - is system object, that responses for system configuration, instance can be obtained in such way:
+ ```php
+ $Config	= \cs\Config::instance();
+ ```
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
@@ -68,107 +71,106 @@ One of the most useful methods. Allows to store configuration of specified modul
 Property with most general configuration properties. Example for newly installed system (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "name": "CleverStyle test",
-  "url": "http:\/\/cs.test",
-  "keywords": "CleverStyle, test",
-  "description": "CleverStyle test",
-  "admin_email": "admin@cs.test",
-  "admin_phone": "",
-  "closed_title": "Site closed",
-  "closed_text": "<p>Site closed for maintenance<\/p>",
-  "site_mode": "1",
-  "title_delimiter": "|",
-  "title_reverse": "0",
-  "debug": "0",
-  "show_db_queries": "1",
-  "show_cookies": "1",
-  "show_objects_data": "1",
-  "gzip_compression": "1",
-  "cache_compress_js_css": "1",
-  "theme": "CleverStyle",
-  "allow_change_theme": "0",
-  "themes": [
+	"name": "CleverStyle test",
+	"url": "http:\/\/cs.test",
+	"keywords": "CleverStyle, test",
+	"description": "CleverStyle test",
+	"admin_email": "admin@cs.test",
+	"admin_phone": "",
+	"closed_title": "Site closed",
+	"closed_text": "<p>Site closed for maintenance<\/p>",
+	"site_mode": "1",
+	"title_delimiter": "|",
+	"title_reverse": "0",
+	"show_db_queries": "1",
+	"show_cookies": "1",
+	"gzip_compression": "1",
+	"cache_compress_js_css": "1",
+	"put_js_after_body": "1",
+	"theme": "CleverStyle",
+	"allow_change_theme": "0",
+	"themes": [
 	"CleverStyle"
-  ],
-  "color_schemes": {
+	],
+	"color_schemes": {
 	"CleverStyle": [
-	  "Green (default)",
-	  "Green (strict)"
+		"Green (default)",
+		"Green (strict)"
 	]
-  },
-  "color_scheme": "Green (strict)",
-  "language": "English",
-  "allow_change_language": "0",
-  "multilingual": "0",
-  "db_balance": "0",
-  "maindb_for_write": "0",
-  "active_themes": [
+	},
+	"color_scheme": "Green (strict)",
+	"language": "English",
+	"allow_change_language": "0",
+	"multilingual": "0",
+	"db_balance": "0",
+	"maindb_for_write": "0",
+	"active_themes": [
 	"CleverStyle"
-  ],
-  "active_languages": [
-	"English",
-	"Русский"
-  ],
-  "cookie_domain": "cs.test",
-  "cookie_path": "\/",
-  "mirrors_url": [
-	
-  ],
-  "mirrors_cookie_domain": [
-	
-  ],
-  "mirrors_cookie_path": [
-	
-  ],
-  "languages": [
-	"English",
-	"Русский"
-  ],
-  "inserts_limit": "1000",
-  "key_expire": "120",
-  "session_expire": "2592000",
-  "update_ratio": "75",
-  "login_attempts_block_count": "0",
-  "login_attempts_block_time": "5",
-  "cookie_prefix": "",
-  "timezone": "UTC",
-  "password_min_length": "4",
-  "password_min_strength": "0",
-  "smtp": "0",
-  "smtp_host": "",
-  "smtp_port": "",
-  "smtp_secure": "",
-  "smtp_auth": "0",
-  "smtp_user": "",
-  "smtp_password": "",
-  "mail_from_name": "Administrator of CleverStyle test",
-  "allow_user_registration": "1",
-  "require_registration_confirmation": "1",
-  "autologin_after_registration": "1",
-  "registration_confirmation_time": "1",
-  "mail_signature": "",
-  "mail_from": "admin@cs.test",
-  "rules": "<p>Site rules<\/p>",
-  "show_tooltips": "1",
-  "online_time": "300",
-  "remember_user_ip": "0",
-  "ip_black_list": [
-	
-  ],
-  "ip_admin_list_only": "0",
-  "ip_admin_list": [
-	
-  ],
-  "on_error_globals_dump": "1",
-  "simple_admin_mode": "1",
-  "auto_translation": "0",
-  "auto_translation_engine": {
-	"name": ""
-  },
-  "default_module": "System",
-  "footer_text": "",
-  "show_footer_info": "1",
-  "og_support": "1"
+	],
+	"active_languages": [
+		"English",
+		"Русский"
+	],
+	"cookie_domain": "cs.test",
+	"cookie_path": "\/",
+	"mirrors_url": [
+
+	],
+	"mirrors_cookie_domain": [
+
+	],
+	"mirrors_cookie_path": [
+
+	],
+	"languages": [
+		"English",
+		"Русский"
+	],
+	"inserts_limit": "1000",
+	"key_expire": "120",
+	"session_expire": "2592000",
+	"update_ratio": "75",
+	"login_attempts_block_count": "0",
+	"login_attempts_block_time": "5",
+	"cookie_prefix": "",
+	"timezone": "UTC",
+	"password_min_length": "4",
+	"password_min_strength": "0",
+	"smtp": "0",
+	"smtp_host": "",
+	"smtp_port": "",
+	"smtp_secure": "",
+	"smtp_auth": "0",
+	"smtp_user": "",
+	"smtp_password": "",
+	"mail_from_name": "Administrator of CleverStyle test",
+	"allow_user_registration": "1",
+	"require_registration_confirmation": "1",
+	"autologin_after_registration": "1",
+	"registration_confirmation_time": "1",
+	"mail_signature": "",
+	"mail_from": "admin@cs.test",
+	"rules": "<p>Site rules<\/p>",
+	"show_tooltips": "1",
+	"online_time": "300",
+	"remember_user_ip": "0",
+	"ip_black_list": [
+
+	],
+	"ip_admin_list_only": "0",
+	"ip_admin_list": [
+
+	],
+	"simple_admin_mode": "1",
+	"cookie_sync": "1",
+	"auto_translation": "0",
+	"auto_translation_engine": {
+		"name": ""
+	},
+	"default_module": "System",
+	"footer_text": "",
+	"show_footer_info": "1",
+	"og_support": "1"
 }
 ```
 Most of properties should be understandable from names, some properties are used by system only.
@@ -177,210 +179,210 @@ Most of properties should be understandable from names, some properties are used
 Property, that stores configuration of databases, except the main database, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "0": {
-	"mirrors": [
-	  {
-	    "mirror": "0",
-	    "host": "localhost",
-	    "type": "MySQL",
-	    "prefix": "prefix_",
-	    "name": "CleverStyle",
-	    "user": "CleverStyle",
-	    "password": "1111",
-	    "charset": "utf8",
-	    "mirrors": [
-	      
-	    ]
-	  }
-	]
-  },
-  "2": {
-	"mirrors": [
-	  
-	],
-	"host": "localhost",
-	"type": "MySQL",
-	"prefix": "prefix_",
-	"name": "CS3",
-	"user": "CS3",
-	"password": "CS3",
-	"charset": "utf8",
-	"mirror": "-1"
-  },
-  "3": {
-	"mirrors": [
-	  {
-	    "mirror": "3",
-	    "host": "localhost",
-	    "type": "MySQL",
-	    "prefix": "prefix_",
-	    "name": "CS2-mirror",
-	    "user": "CS2-mirror",
-	    "password": "CS2-mirror",
-	    "charset": "utf8",
-	    "mirrors": [
-	      
-	    ]
-	  },
-	  {
-	    "mirror": "3",
-	    "host": "localhost",
-	    "type": "MySQL",
-	    "prefix": "prefix_",
-	    "name": "CS2-mirror2",
-	    "user": "CS2-mirror2",
-	    "password": "CS2-mirror2",
-	    "charset": "utf8",
-	    "mirrors": [
-	      
-	    ]
-	  }
-	],
-	"host": "localhost",
-	"type": "MySQL",
-	"prefix": "prefix_",
-	"name": "CS2",
-	"user": "CS2",
-	"password": "CS2",
-	"charset": "utf8"
-  }
+	"0": {
+		"mirrors": [
+			{
+				"mirror": "0",
+				"host": "localhost",
+				"type": "MySQL",
+				"prefix": "prefix_",
+				"name": "CleverStyle",
+				"user": "CleverStyle",
+				"password": "1111",
+				"charset": "utf8",
+				"mirrors": [
+
+				]
+			}
+		]
+	},
+	"2": {
+		"mirrors": [
+
+		],
+		"host": "localhost",
+		"type": "MySQL",
+		"prefix": "prefix_",
+		"name": "CS3",
+		"user": "CS3",
+		"password": "CS3",
+		"charset": "utf8",
+		"mirror": "-1"
+	},
+	"3": {
+		"mirrors": [
+			{
+				"mirror": "3",
+				"host": "localhost",
+				"type": "MySQL",
+				"prefix": "prefix_",
+				"name": "CS2-mirror",
+				"user": "CS2-mirror",
+				"password": "CS2-mirror",
+				"charset": "utf8",
+				"mirrors": [
+
+				]
+			},
+			{
+				"mirror": "3",
+				"host": "localhost",
+				"type": "MySQL",
+				"prefix": "prefix_",
+				"name": "CS2-mirror2",
+				"user": "CS2-mirror2",
+				"password": "CS2-mirror2",
+				"charset": "utf8",
+				"mirrors": [
+
+				]
+			}
+		],
+		"host": "localhost",
+		"type": "MySQL",
+		"prefix": "prefix_",
+		"name": "CS2",
+		"user": "CS2",
+		"password": "CS2",
+		"charset": "utf8"
+	}
 }
 ```
 #### storage
 Property, that stores configuration of storages, except the main storage, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "0": "0",
-  "1": {
-	"host": "cscms.org",
-	"connection": "HTTP",
-	"user": "CleverStyle",
-	"password": "CleverStyle",
-	"url": "http:\/\/cscms.org"
-  }
+	"0": "0",
+	"1": {
+		"host": "cscms.org",
+		"connection": "HTTP",
+		"user": "CleverStyle",
+		"password": "CleverStyle",
+		"url": "http:\/\/cscms.org"
+	}
 ]
 ```
 #### components
 Internal structure of components parameters (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "modules": {
+	"modules": {
 	"Blogs": {
-	  "active": 1,
-	  "db": {
-	    "posts": "0",
-	    "comments": "0"
-	  },
-	  "storage": [
-	    
-	  ],
-	  "data": {
-	    "50": null,
-	    "3": null,
-	    "posts_per_page": "2",
-	    "max_sections": "3",
-	    "enable_comments": "1"
-	  }
+		"active": 1,
+		"db": {
+			"posts": "0",
+			"comments": "0"
+		},
+		"storage": [
+
+		],
+		"data": {
+			"50": null,
+			"3": null,
+			"posts_per_page": "2",
+			"max_sections": "3",
+			"enable_comments": "1"
+		}
 	},
 	"Cron": {
-	  "active": 0,
-	  "db": [
-	    
-	  ],
-	  "storage": [
-	    
-	  ]
+		"active": 0,
+		"db": [
+
+		],
+		"storage": [
+
+		]
 	},
 	"Static_pages": {
-	  "active": 1,
-	  "db": {
-	    "pages": "0",
-	    "texts": "0"
-	  }
+		"active": 1,
+		"db": {
+			"pages": "0",
+			"texts": "0"
+		}
 	},
 	"System": {
-	  "active": 1,
-	  "db": {
-	    "keys": "0",
-	    "users": "0",
-	    "texts": "0"
-	  }
+		"active": 1,
+		"db": {
+			"keys": "0",
+			"users": "0",
+			"texts": "0"
+		}
 	},
 	"Test": {
-	  "active": 1,
-	  "db": [
-	    
-	  ],
-	  "storage": [
-	    
-	  ]
+		"active": 1,
+		"db": [
+
+		],
+		"storage": [
+
+		]
 	}
-  },
-  "plugins": [
-	"TinyMCE"
-  ],
-  "blocks": [
+	},
+	"plugins": [
+		"TinyMCE"
+	],
+	"blocks": [
 	{
-	  "position": "top",
-	  "type": "html",
-	  "index": "7625906",
-	  "title": "Testing title",
-	  "active": 0,
-	  "template": "default.html",
-	  "start": 1337627340,
-	  "expire": 0,
-	  "update": 3600,
-	  "content": "<p>Testing content<\/p>"
+		"position": "top",
+		"type": "html",
+		"index": "7625906",
+		"title": "Testing title",
+		"active": 0,
+		"template": "default.html",
+		"start": 1337627340,
+		"expire": 0,
+		"update": 3600,
+		"content": "<p>Testing content<\/p>"
 	},
 	{
-	  "position": "left",
-	  "type": "html",
-	  "index": "7624258",
-	  "title": "Testing left",
-	  "active": "1",
-	  "template": "default.html",
-	  "start": 1337624220,
-	  "expire": 0,
-	  "update": 3600,
-	  "content": "<p>Testing content left<\/p>"
+		"position": "left",
+		"type": "html",
+		"index": "7624258",
+		"title": "Testing left",
+		"active": "1",
+		"template": "default.html",
+		"start": 1337624220,
+		"expire": 0,
+		"update": 3600,
+		"content": "<p>Testing content left<\/p>"
 	}
-  ]
+	]
 }
 ```
 #### replace
 Property stores replacing rules, that are used to replace text on pages (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "in": [
-	"Test",
-	"Hello"
-  ],
-  "out": [
-	"Text",
-	"Goodbye"
-  ]
+	"in": [
+		"Test",
+		"Hello"
+	],
+	"out": [
+		"Text",
+		"Goodbye"
+	]
 }
 ```
 #### routing
 Property store routs replacing rules, they are applied to current rule on every pages once (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "in": [
-	"Administration",
-	"sys"
-  ],
-  "out": [
-	"admin",
-	"System"
-  ]
+	"in": [
+		"Administration",
+		"sys"
+	],
+	"out": [
+		"admin",
+		"System"
+	]
 }
 ```
 #### route
 Property contains array of current page url paths. For page *admin/System/general/system* (JSON only for presentation, property returns regular php array):
 ```json
 [
-  "general",
-  "system"
+	"general",
+	"system"
 ]
 ```
 Module name and prefix *admin/api* is not accounted.
@@ -389,28 +391,28 @@ Module name and prefix *admin/api* is not accounted.
 Property contains array with information about type of protocol (http/https), host, url of page without modifications, referer, and some others (JSON only for presentation, property returns regular php array):
 ```json
 {
-  "raw_relative_address": "admin\/System\/general\/system",
-  "host": "cscms.org",
-  "relative_address": "admin\/System\/general\/system",
-  "protocol": "http",
-  "base_url": "http:\/\/cscms.org",
-  "mirrors": {
+	"raw_relative_address": "admin\/System\/general\/system",
+	"host": "cscms.org",
+	"relative_address": "admin\/System\/general\/system",
+	"protocol": "http",
+	"base_url": "http:\/\/cscms.org",
+	"mirrors": {
 	"count": 1,
 	"http": [
-	  "cscms.org"
+		"cscms.org"
 	],
 	"https": [
-	  
+
 	]
-  },
-  "referer": {
-	"url": "",
-	"host": "",
-	"protocol": "",
-	"local": false
-  },
-  "ajax": false,
-  "mirror_index": -1
+	},
+	"referer": {
+		"url": "",
+		"host": "",
+		"protocol": "",
+		"local": false
+	},
+	"ajax": false,
+	"mirror_index": -1
 }
 ```
 *ajax* - true, when page was opened through AJAX.
@@ -456,11 +458,10 @@ This trigger is used by components in order to change current route. Array with 
 Real example, allows to open module by localized module name in url:
 ```php
 <?php
-global $Core;
-$Core->register_trigger(
+\cs\Trigger::instance()->register(
 	'System/Config/routing_replace',
 	function ($data) {
-		global $L;
+		$L		= \cs\Language::instance();
 		$module	= basename(__DIR__);
 		$rc		= explode('/', $data['rc']);
 		if ($rc[0] == $L->$module) {
@@ -489,7 +490,7 @@ Method returns value of stored configuration parameter. If array of parameters i
 Also there is simplified way to get single parameter - to get it as property of object:
 ```php
 <?php
-global $Config;
+$Config			= \cs\Config::instance();
 $module_conf	= $Config->module('News');
 $posts_per_page	= $module_conf->get('posts_per_page');
 
@@ -502,7 +503,7 @@ Available only for administrators, for other user will have no effect!
 Opposite to `::get()` method, is used to store parameters. If `$item` is string - `$value` should contain value of specified parameter. Also, `$item` may be associative array, as it is returned by `::get()` method, in this case `$value` should be omitted. You are free to store strings, numbers and arrays:
 ```php
 <?php
-global $Config;
+$Config							= \cs\Config::instance();
 $module_conf					= $Config->module('News');
 $module_conf->get('posts_per_page', 10);
 
@@ -521,7 +522,8 @@ $module_conf->set(
 Is used to get database index by associated identifier, as it is described in *meta/db.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
-global $Config, $db;
+$Config			= \cs\Config::instance();
+$db				= \cs\DB::instance();
 $users_db_id	= $Config->module('System')->db('users');
 $result    	 	= $db->$users_db_id->q(
 	"SELECT `login`
@@ -532,7 +534,8 @@ $result    	 	= $db->$users_db_id->q(
 Is used to get storage index by associated identifier, as it is described in *meta/storage.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
-global $Config, $Storage;
+$Config				= \cs\Config::instance();
+$Storage			= \cs\Storage::instance();
 $users_storage_id   = $Config->module('System')->storage('images');
 $result             = $db->$users_storage_id->file_put_contents('test', 123);
 ```

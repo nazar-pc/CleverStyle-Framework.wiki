@@ -1,4 +1,7 @@
-`$Error` - is global object, that provides errors processing.
+`$Error` - is system object, that provides errors processing, instance can be obtained in such way:
+```php
+$Error	= \cs\Error::instance();
+```
 
 Object may not be created, if configuration constant `CS_ERROR_HANDLER` not defined with value `true`.
 

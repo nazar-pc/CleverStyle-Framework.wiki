@@ -15,6 +15,7 @@
 		* **Text**
 	* **languages** - multilingual user interface translation of core and System module
 		* **aliases** - additional aliases for languages
+	* **traits** - basic traits used by system core
 * **includes** - css/js/images/fonts
 	* **css**
 	* **img**

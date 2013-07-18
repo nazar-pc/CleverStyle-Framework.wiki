@@ -152,9 +152,10 @@ Format of file is simple:
 Index of configured database may be obtained from global object `$Config`. Example for module *System*:
 ```php
 <?php
-global $Config, $db;
+$Config			= \cs\Config::instance();
+$db				= \cs\DB::instance();
 $users_db_id	= $Config->module('System')->db('users');
-$result		= $db->$users_db_id->q(
+$result			= $db->$users_db_id->q(
 	"SELECT `login`
 	FROM `[prefix]users`"
 );
@@ -162,12 +163,13 @@ $result		= $db->$users_db_id->q(
 #### meta/storage.json
 Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
 
-Index of configured storage may be obtained from global object `$Config`. Example for module *System*:
+Index of configured storage may be obtained from system object `$Config`. Example for module *System*:
 ```php
 <?php
-global $Config, $Storage;
+$Config			= \cs\Config::instance();
+$Storage		= \cs\Storage::instance();
 $users_storage_id	= $Config->module('System')->storage('images');
-$result			= $db->$users_storage_id->file_put_contents('test', 123);
+$result			= $Storage->$users_storage_id->file_put_contents('test', 123);
 ```
 #### meta/update
 Contains php files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). These files are executed during updating process.

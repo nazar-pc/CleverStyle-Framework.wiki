@@ -34,13 +34,12 @@ It is a good practice to put into file, that runns trigger such comment section:
 <a id="registration" />
 ###[Up](#up) Registration of trigger
 
-Triggers are registered with help of method *$Core->register_trigger()*. Method accepts 2 parameters: first - trigger name, second - closure, that will be called at trigger running.
+Triggers are registered with help of method `Trigger::instance()->register()`. Method accepts 3 parameters: first - trigger name, second - closure, that will be called at trigger running, third - allows to replace already registered closures for specified trigger.
 
 Real example:
 ```php
 <?php
-global $Core;
-$Core->register_trigger(
+\cs\Trigger::instance()->register(
 	'admin/System/components/modules/disable',
 	function ($data) {
 		if ($data['name'] == basename(__DIR__)) {
@@ -49,14 +48,14 @@ $Core->register_trigger(
 	}
 );
 ```
-Parameter *$data* in closure is used to put some addition information of context into closure, another real example:
+Parameter `$data` in closure is used to put some addition information of context into closure, another real example:
 ```php
 <?php
-global $Core;
-$Core->register_trigger(
+\cs\Trigger::instance()->register(
 	'admin/System/components/modules/install/process',
 	function ($data) use ($Core) {
-		global $User, $Config;
+		$Config	= \cs\Config::instance();
+		$User	= \cs\User::instance();
 		$module		= basename(__DIR__);
 		if ($data['name'] != $module || !$User->admin()) {
 			return true;
@@ -72,22 +71,20 @@ $Core->register_trigger(
 	}
 );
 ```
-In this case, *$data['name']* contains name of installable module, and module can perform some additional operations when it installs, for example, set default configuration parameters.
+In this case, `$data['name']` contains name of installable module, and module can perform some additional operations when it installs, for example, set default configuration parameters.
 
 <a id="running" />
 ###[Up](#up) Running of trigger
 
-Triggers running is performed by method *$Core->run_trigger()*, and it is quite simple too:
+Triggers running is performed by method `Trigger::instance()->run()`, and it is quite simple too:
 ```php
 <?php
-global $Core;
-$Core->run_trigger('System/Page/get_header_info');
+\cs\Trigger::instance()->run('System/Page/get_header_info');
 ```
 Trigger with parameter:
 ```php
 <?php
-global $Core;
-$Core->run_trigger(
+\cs\Trigger::instance()->run_trigger(
 	'System/Config/routing_replace',
 	[
 		'rc'	=> &$rc
@@ -99,7 +96,7 @@ Of course, parameters can be passed by references.
 Result of trigger running may be checked:
 ```php
 <?php
-if (!$Core->run_trigger(
+if (!\cs\Trigger::instance()->run_trigger(
 	'System/User/registration/before',
 	[
 		'email'	=> $email
@@ -108,7 +105,7 @@ if (!$Core->run_trigger(
 	return false;
 }
 ```
-`$Core->run_trigger()` returns `false` only if closure returns boolean `false`, otherwise `true` will be returned. Also, if there are several closures, that registered to the same trigger, and one of them returns `false` - next closures will not be running.
+`\cs\Trigget->run()` returns `false` only if closure returns boolean `false`, otherwise `true` will be returned. Also, if there are several closures, that registered to the same trigger, and one of them returns `false` - next closures will not be running.
 
 <a id="system_triggers" />
 ###[Up](#up) List of system triggers

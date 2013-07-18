@@ -10,9 +10,9 @@ Example of JSON language file:
 Example of PHP language file:
 ```php
 <?php
-global $L;
+$L				= \cs\Language::instance();
 //Translations can be set separately
-$L->some_words = 'Some words';
+$L->some_words	= 'Some words';
 //Or in form of arrays
 $L->set([
 	'one_more_phrase' => 'One more phrase',

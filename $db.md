@@ -1,4 +1,7 @@
-`$db` - is global object, that provides abstraction for databases.
+`$db` - is system object, that provides abstraction for databases, instance can be obtained in such way:
+```php
+$db	= \cs\DB::instance();
+```
 
 ### [Methods](#methods) [Properties](#properties) [\cs\DB\Accessor class](#accessor-class) [\cs\DB\\_Abstract class](#abstract-class)
 
@@ -14,7 +17,7 @@
 Also if there is only one configured database it is possible to call methods of `\cs\DB\\_Abstract` class directly from this object:
 ```php
 <?php
-global $db;
+$db		= \cs\DB::instance();
 $query	= $db->q(
 	"SELECT `id`
 	FROM `[prefix]users`
@@ -27,8 +30,8 @@ Method returns instance of class for database abstraction. This object guarantee
 Also there is simplified way to get instance - to get it as property of object:
 ```php
 <?php
-global $db;
-$cdb	= $db->{0};
+$db		= \cs\DB::instance();
+$cdb	= $db->{'0'};
 ```
 #### cs\\DB\\_Abstract|False_class db_prime($connection : int)
 Similar to `db()`, but guaranteed will have write access to database. These two methods were separated in order to balance load on DB when database replication is used.
@@ -36,8 +39,8 @@ Similar to `db()`, but guaranteed will have write access to database. These two 
 Also there is simplified way to get instance - to get it as result of calling of object function:
 ```php
 <?php
-global $db;
-$cdb	= $db->{0};
+$db		= \cs\DB::instance();
+$cdb	= $db->{'0'}();
 ```
 #### array|null get_connections_list($status = null : bool|null|string)
 Is used for getting of successful, failed and mirror connections.
@@ -118,7 +121,7 @@ Query method. `$query` may be SQL string or array of strings. Strings may be for
 For example:
 ```php
 <?php
-global $db;
+$db		= \cs\DB::instance();
 $query	= $db->q(
 	"SELECT `id`
 	FROM `[prefix]users`

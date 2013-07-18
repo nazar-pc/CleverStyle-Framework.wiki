@@ -1,11 +1,14 @@
-*$Text* - is global object, that provides interface for working with multilingual texts.
+`$Text` - is system object, that provides interface for working with multilingual texts. Instance can be obtained in such way:
+```php
+$Text	= \cs\Text::instance();
+```
 
 ### [Methods](#methods)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$Text* object has next public methods:
+`$Text` object has next public methods:
 * get()
 * set()
 * del()
@@ -28,9 +31,10 @@ Delete text for specified group and label.
 Process text, and replace {¶([0-9]+)} on real text, is used before showing multilingual information.
 
 Example how it works:
-
-	global $Text;
-	//Set text by group and label
-	$result		= $Text->set($this->cdb(), 'Blogs/sections/title', $id, $text);
-	//Process text
-	$content	= $Text->process($this->cdb(), $result);
+```php
+$Text		= \cs\Text::instance();
+//Set text by group and label
+$result		= $Text->set($this->cdb(), 'Blogs/sections/title', $id, $text);
+//Process text
+$content	= $Text->process($this->cdb(), $result);
+```

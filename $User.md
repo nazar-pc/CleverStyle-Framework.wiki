@@ -1,11 +1,14 @@
-*$User* - is global object, that provides users/groups/permissions manipulating interface.
+`$User` - is system object, that provides users/groups/permissions manipulating interface, instance can be obtained in such way:
+```php
+$User	= \cs\User::instance();
+```
 
 ### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\User\Properties class](#properties-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$User* object has next public methods:
+`$User` object has next public methods:
 * get()
 * set()
 * get_data()
@@ -67,13 +70,18 @@ Get data item of specified user. If `$item` is integer - instance of `cs\User\Pr
 List of possible item may be found in [properties section](#properties).
 
 Also there is simplified way to get item - to get it as property of object:
-
-	global $User;
-	$login	= $User->login;
+```php
+$User	= \cs\User::instance();
+$login	= $User->login;
+```
 
 #### bool set($item : array|string, $value = null : mixed|null, $user = false : bool|int)
 Set data item of specified user, like get() also works with items as properties.
-List of possible items may be found in [properties section](#properties) (except *login_hash* and *email_hash* - they changes automatically with *login* and *email* respectively).
+List of possible items may be found in [properties section](#properties) (except `login_hash` and `email_hash` - they changes automatically with `login` and `email` respectively).
+```php
+$User			= \cs\User::instance();
+$User->about	= 'Some about info';
+```
 
 #### bool|string|mixed[] get_data($item : string|string[], $user = false : bool|int)
 Getting additional data item(s) of specified user
@@ -242,7 +250,7 @@ Returns array of user id, that are associated as contacts
 <a id="properties" />
 ###[Up](#wrapper) Properties
 
-*$User* object has next public properties:
+`$User` object has next public properties:
 * id
 * login
 * login_hash
@@ -277,7 +285,7 @@ All properties are accessed through "magic" methods. Every property have PhpDoc 
 <a id="triggers" />
 ###[Up](#wrapper) Triggers
 
-*$User* object supports next triggers:
+`$User` object supports next triggers:
 * System/User/construct/before
 * System/User/construct/after
 * System/User/registration/before

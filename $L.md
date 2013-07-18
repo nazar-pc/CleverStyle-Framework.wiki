@@ -1,11 +1,16 @@
-*$L* - is global object, that provides multilingual functionality.
+`$L` - is system object, that provides multilingual functionality, instance can be obtained in such way:
+```php
+$L	= \cs\Language::instance();
+```
+
+`$L` is used only because it is short for frequent usage
 
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$L* object has next public methods:
+`$L` object has next public methods:
 * init()
 * get()
 * set()
@@ -22,9 +27,10 @@ Method for initialization, is used by system.
 Get translation.
 
 Also there is simplified way to get translation - to get it as property of object:
-
-	global $L;
-	$module_name    = $L->module_name;
+```php
+$L				= \cs\Language::instance();
+$module_name    = $L->module_name;
+```
 
 #### set($item :array|string, $value = null : null|string)
 Method is used to set translation.
@@ -36,22 +42,25 @@ translation (in json file)
 
 	"hello":"Hello, %s!"
 usage
+```php
+$L	= \cs\Language::instance();
+$L->format('hello', ['my friend']);
+```
 
-	global $L;
-	$L->format('hello', ['my friend']);
 Translation string should be formatted according to [sprintf()](http://www.php.net/manual/en/function.sprintf.php) PHP function.
 
 Also there is simplified way to get formatted string - to get it as result of calling of object function:
-
-	global $L;
-	$L->hello('my friend');
+```php
+$L	= \cs\Language::instance();
+$L->hello('my friend');
+```
 
 This way is more natural. You can specify as much arguments as you need.
 
 #### string time($in : int, $type : string)
 Is used to convert seconds to string representation of specified type.
 
-Of course, it works with string endings (to realize this properly, *$L->time* property is used).
+Of course, it works with string endings (to realize this properly, `$L->time` property is used).
 
 #### string to_locale($data : string|string[], $short_may = false : bool)
 Converts date (only date as for now) obtained with *date()* PHP function to locale translation (translates months names and days of week).
@@ -65,7 +74,7 @@ Get all translations in JSON format
 <a id="properties" />
 ###[Up](#wrapper) Properties
 
-*$L* object has next public properties:
+`$L` object has next public properties:
 
 * clanguage
 * time
@@ -87,7 +96,7 @@ Current language (in original writing):
 * Українська
 
 #### time
-May be set to closure to be used by *$L->time()* instead of built-in mechanism, to provide proper endings of words for some languages.
+May be set to closure to be used by `$L->time()` instead of built-in mechanism, to provide proper endings of words for some languages.
 
 #### clanguage_en
 English lowercase variant of language name:
@@ -114,30 +123,30 @@ Locale:
 * uk_UA
 
 #### _datetime_long
-Long format of date and time for *date()* PHP function
+Long format of date and time for `date()` PHP function
 
 #### _datetime
-Short format of date and time for *date()* PHP function
+Short format of date and time for `date()` PHP function
 
 #### _date
-Short format of date for *date()* PHP function
+Short format of date for `date()` PHP function
 
 #### _time
-Short format of time for *date()* PHP function
+Short format of time for `date()` PHP function
 
 <a id="constants" />
 ###[Up](#wrapper) Constants
 
-*$L* object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
+`$L` object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * FIXED_LANGUAGE
 
 #### FIXED_LANGUAGE
-If defined as true - *$L->change()* method will work only once, and language will be as it is set in basic configuration in *config/main.json* file.
+If defined as true - `$L->change()` method will work only once, and language will be as it is set in basic configuration in *config/main.json* file.
 
 <a id="triggers" />
 ###[Up](#wrapper) Triggers
 
-*$L* object supports only one trigger:
+`$L` object supports only one trigger:
 * System/general/languages/load
 
 #### System/general/languages/load

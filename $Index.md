@@ -1,11 +1,14 @@
-*$Index* - is global object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process.
+`$Index` - is system object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process, instance can be obtained in such way:
+```php
+$Index	= \cs\Index::instance();
+```
 
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-*$Index* object has next public methods:
+`$Index` object has next public methods:
 * save()
 * apply()
 * cancel()
@@ -33,7 +36,7 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 <a id="properties" />
 ###[Up](#wrapper) Properties
 
-*$Index* object has next public properties:
+`$Index` object has next public properties:
 
 * Content
 * menu_auto
@@ -121,7 +124,7 @@ Boolean, gives the ability to stop further processing, *false* by default.
 <a id="constants" />
 ###[Up](#wrapper) Constants
 
-*$Index* object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
+`$Index` object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * ERROR_CODE
 
 #### ERROR_CODE
@@ -130,7 +133,7 @@ If defined - further processing is stopped, and specified error code will be use
 <a id="triggers" />
 ###[Up](#wrapper) Triggers
 
-*$Index* object supports next triggers:
+`$Index` object supports next triggers:
 * System/Index/block_render
 * System/Index/mainmenu
 * System/Index/construct

@@ -26,4 +26,4 @@ Select desired mode and click **Build**.
 
 That's it! Created package corresponding name will appear in root directory of website.
 
-\* Module or plugin should have meta.json file, otherwise you can't create its installer.
+\* Module or plugin should have correct meta.json file, otherwise you can't create its installer.

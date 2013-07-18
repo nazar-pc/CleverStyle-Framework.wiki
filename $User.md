@@ -82,7 +82,7 @@ Set data item of specified user, like get() also works with items as properties.
 List of possible items may be found in [properties section](#properties) (except `login_hash` and `email_hash` - they changes automatically with `login` and `email` respectively).
 ```php
 <?php
-$User			= \cs\User::instance();
+$User		= \cs\User::instance();
 $User->about	= 'Some about info';
 ```
 

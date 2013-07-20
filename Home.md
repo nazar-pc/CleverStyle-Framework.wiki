@@ -38,7 +38,7 @@ Here you can find all useful information:
 ### Specific features [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
 
-### Global system objects (PHP) [dev]
+### System objects (PHP) [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-methods)
@@ -93,7 +93,7 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-triggers)
  * [\cs\User\Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties-class)
 
-### Global system classes [dev]
+### System classes (static, PHP) [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.
 * [h](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-methods)
@@ -102,6 +102,10 @@ Some classes are used without objects creation, and contain static methods. Anyw
  * [Pseudo-attributes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-pseudo-attributes)
  * [Pseudo-tags](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-pseudo-tags)
  * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-constants)
+
+### System traits (PHP)
+* [Singleton](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton#wiki-methods)
 
 [dev] - means for developers, not for regular users
 

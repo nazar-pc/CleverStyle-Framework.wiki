@@ -2,18 +2,21 @@ You can create own installation package with desired set of components, themes a
 
 To do that, you can use installed CleverStyle CMS or even non-installed.
 
-1. If you have installed system - just copy to the root directory of your website next files/folders from this repository:
+1a\. If you have installed system - just copy to the root directory of your website next files/folders from this repository:
  * **build**
  * **install**
  * **build.php**
  * **install.php**
-2. If you haven't installed system - just copy contents of this repository to the root directory of desired website
-3. Make sure, that *phar.readonly* option in *php.ini* is set to *Off* (this is needed in order to create installation package, that is phar file)
-4. Allow opening of *build.php* file directly, for example by adding next lines into *.htaccess* file in root directory of the site:
 
-		<Files build.php>
-			RewriteEngine Off
-		</Files>
+1b\. If you haven't installed system - just clone this repository or copy its contents to the root directory of desired website
+
+2\. Make sure, that `phar.readonly` option in `php.ini` is set to `Off` (this is needed in order to create installation package, that is phar file)
+
+3\. Allow opening of *build.php* file directly, for example by adding next lines into *.htaccess* file in root directory of the site:
+
+	<Files build.php>
+		RewriteEngine Off
+	</Files>
 
 Than go to **http\://my.website/build.php**.
 

@@ -1,0 +1,61 @@
+Sample of Nginx config file for configuration Nginx + PHP-FPM on Ubuntu:
+
+	server {
+		listen		80;
+		server_name	example.com;
+		root		/path/to/example.com/public_html;
+		index		index.php;
+		error_log	/path/to/example.com/error.log info;
+		# User-friendly URLs
+		location / {
+			try_files $uri $uri/ /index.php?$args;
+		}
+		# Allow access to root index.php
+		location ~ ^/index\.php {
+			include			fastcgi_params;
+			fastcgi_pass	unix:/var/run/php5-fpm.sock;
+			fastcgi_index	index.php;
+			fastcgi_param	SCRIPT_FILENAME $document_root$fastcgi_script_name;
+		}
+		# For installation, uncomment to allow installing
+		#location ~ (.*\.phar\.php) {
+		#	include			fastcgi_params;
+		#	fastcgi_pass	unix:/var/run/php5-fpm.sock;
+		#	fastcgi_param	SCRIPT_FILENAME $document_root$1;
+		#}
+		# Add necessary headers
+		location /storage/pcache {
+			location ~ \.css {
+				add_header Content-Encoding gzip;
+				add_header Content-Type text/css;
+			}
+			location ~ \.js {
+				add_header Content-Encoding gzip;
+				add_header Content-Type application/javascript;
+			}
+		}
+		# Exclude files inside temp directory from next rule
+		location ~ /storage/temp/.*\.php$ {}
+		# Deny access to all *.php files
+		location ~ \.php$ {
+			return 404;
+		}
+		# Deny access to .htaccess/.htpasswd/.htpassword
+		location ~ /\.ht(access|passwd|password)$ {
+			return 404;
+		}
+		# Deny access to directories config,core,storage/cache
+		location ~ /(config|core|storage/cache|templates) {
+			return 404;
+		}
+		# Deny access to *.json,*.html,*.txt files inside components directory
+		location ~ /components/.*\.(json|html|txt) {
+			return 404;
+		}
+	}
+
+Change `example.com` and `/path/to/example.com/` to desired values.
+
+For installation corresponding block should uncommented.
+
+Also, `cgi.fix_pathinfo` option in `php.ini` (for PHP-FPM: `/etc/php5/php-fpm/php.ini`) should be set to `0` (default value `1`).

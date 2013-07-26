@@ -277,8 +277,6 @@ Internal structure of components parameters (JSON only for presentation, propert
 
 			],
 			"data": {
-				"50": null,
-				"3": null,
 				"posts_per_page": "2",
 				"max_sections": "3",
 				"enable_comments": "1"

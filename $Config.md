@@ -260,7 +260,7 @@ Property, that stores configuration of storages, except the main storage, parame
 		"password": "CleverStyle",
 		"url": "http:\/\/cscms.org"
 	}
-]
+}
 ```
 #### components
 Internal structure of components parameters (JSON only for presentation, property returns regular php array):

@@ -58,4 +58,4 @@ Change `example.com` and `/path/to/example.com/` to desired values.
 
 For installation corresponding block should uncommented.
 
-Also, `cgi.fix_pathinfo` option in `php.ini` (for PHP-FPM: `/etc/php5/php-fpm/php.ini`) should be set to `0` (default value `1`).
+Also, `cgi.fix_pathinfo` option in `php.ini` (for PHP-FPM: `/etc/php5/fpm/php.ini`) should be set to `0` (default value `1`).

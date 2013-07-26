@@ -11,3 +11,5 @@ For example:
 * Open web browser and go to **http\://my.website/CleverStyle_CMS.phar.php**
 * Fill several fields and click **Install**
 * That's it! You have installed CleverStyle CMS
+
+If you are using Nginx - here is [Nginx config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx-config-sample) with necessary configuration for installation and usage.

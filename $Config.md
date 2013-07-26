@@ -267,85 +267,85 @@ Internal structure of components parameters (JSON only for presentation, propert
 ```json
 {
 	"modules": {
-	"Blogs": {
-		"active": 1,
-		"db": {
-			"posts": "0",
-			"comments": "0"
+		"Blogs": {
+			"active": 1,
+			"db": {
+				"posts": "0",
+				"comments": "0"
+			},
+			"storage": [
+
+			],
+			"data": {
+				"50": null,
+				"3": null,
+				"posts_per_page": "2",
+				"max_sections": "3",
+				"enable_comments": "1"
+			}
 		},
-		"storage": [
+		"Cron": {
+			"active": 0,
+			"db": [
 
-		],
-		"data": {
-			"50": null,
-			"3": null,
-			"posts_per_page": "2",
-			"max_sections": "3",
-			"enable_comments": "1"
+			],
+			"storage": [
+
+			]
+		},
+		"Static_pages": {
+			"active": 1,
+			"db": {
+				"pages": "0",
+				"texts": "0"
+			}
+		},
+		"System": {
+			"active": 1,
+			"db": {
+				"keys": "0",
+				"users": "0",
+				"texts": "0"
+			}
+		},
+		"Test": {
+			"active": 1,
+			"db": [
+
+			],
+			"storage": [
+
+			]
 		}
-	},
-	"Cron": {
-		"active": 0,
-		"db": [
-
-		],
-		"storage": [
-
-		]
-	},
-	"Static_pages": {
-		"active": 1,
-		"db": {
-			"pages": "0",
-			"texts": "0"
-		}
-	},
-	"System": {
-		"active": 1,
-		"db": {
-			"keys": "0",
-			"users": "0",
-			"texts": "0"
-		}
-	},
-	"Test": {
-		"active": 1,
-		"db": [
-
-		],
-		"storage": [
-
-		]
-	}
 	},
 	"plugins": [
 		"TinyMCE"
 	],
 	"blocks": [
-	{
-		"position": "top",
-		"type": "html",
-		"index": "7625906",
-		"title": "Testing title",
-		"active": 0,
-		"template": "default.html",
-		"start": 1337627340,
-		"expire": 0,
-		"update": 3600,
-		"content": "<p>Testing content<\/p>"
-	},
-	{
-		"position": "left",
-		"type": "html",
-		"index": "7624258",
-		"title": "Testing left",
-		"active": "1",
-		"template": "default.html",
-		"start": 1337624220,
-		"expire": 0,
-		"update": 3600,
-		"content": "<p>Testing content left<\/p>"
-	}
+		{
+			"position": "top",
+			"type": "html",
+			"index": "7625906",
+			"title": "Testing title",
+			"active": 0,
+			"template": "default.html",
+			"start": 1337627340,
+			"expire": 0,
+			"update": 3600,
+			"content": "<p>Testing content<\/p>"
+		},
+		{
+			"position": "left",
+			"type": "html",
+			"index": "7624258",
+			"title": "Testing left",
+			"active": "1",
+			"template": "default.html",
+			"start": 1337624220,
+			"expire": 0,
+			"update": 3600,
+			"content": "<p>Testing content left<\/p>"
+		}
 	]
 }
 ```

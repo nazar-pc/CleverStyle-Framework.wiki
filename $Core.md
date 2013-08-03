@@ -4,9 +4,9 @@
 $Core	= \cs\Core::instance();
 ```
 
-Object provides loading of base system configuration, encryption, API requests sending.
+Object provides loading of base system configuration, API requests sending.
 
-### [Methods](#methods) [Properties](#properties) [Constants](#constants)
+### [Methods](#methods) [Constants](#constants)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -14,8 +14,6 @@ Object provides loading of base system configuration, encryption, API requests s
 `$Core` object has next public methods:
 * get()
 * set()
-* encrypt()
-* decrypt()
 * api_request()
 
 #### bool|string get($item : string)
@@ -37,12 +35,6 @@ $Core			= \cs\Core::instance();
 $Core->set('parameter', 'value');
 $Core->parameter	= 'value';
 ```
-
-#### bool|string encrypt($data : string, $key : bool|string)
-Is used for encryption of data.
-
-#### bool|string decrypt($data : string, $key : bool|string)
-Is used for decryption of data.
 
 #### array api_request($path : string, $data : mixed)
 Is used for api requests. Such requests will be called for every physical mirror (excluding current).

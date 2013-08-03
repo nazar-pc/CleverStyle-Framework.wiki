@@ -119,4 +119,22 @@ If several classes from other namespaces are used, get them by one `use` with al
 #### Classes and functions vs. plain code
 Try to separate classes and functions declaration from other code, that use them. This is because classes and functions are relatively autonomous units, and such separation usually is a good practice.
 
+#### SQL queries
+All SQL keywords must be in uppercase:
+* `SELECT`
+* `INSERT`
+* `FROM`
+
+It is recommended to write every next logical part of query on new line, and also write every new table field on new line if there several:
+```sql
+SELECT
+	`id`,
+	`title`
+FROM `[prefix]blogs_posts`
+WHERE `id` = 5
+LIMIT 1`
+```
+
+Also, every field/table name must be escaped with `` ` ``
+
 More details, coming soon, stay tuned...

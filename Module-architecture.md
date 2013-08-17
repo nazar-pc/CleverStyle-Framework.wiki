@@ -243,6 +243,9 @@ The most complex modules may have more flexible interaction with other component
 * conflict
 * require
 
+Also sometimes dependencies are not required, but may extend module functionality - in such cases there is possibility to specify additional non-required dependencies with property:
+* optional
+
 ##### conflict
 Specify plugins and/or modules, that conflicts with this plugin.
 

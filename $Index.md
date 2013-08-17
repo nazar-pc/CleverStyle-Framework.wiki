@@ -145,7 +145,7 @@ If defined - further processing is stopped, and specified error code will be use
 This trigger is used for custom rendering (or even rendering skipping) for certain blocks. Array:
 
 	[
-		'index'		=> $index,		//Block index
+		'index'			=> $index,			//Block index
 		'blocks_array'	=> &$blocks_array	//Reference to array in form ['top' => '', 'left' => '', 'right' => '', 'bottom' => '']
 	]
 is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean `false` to stop further block rendering.

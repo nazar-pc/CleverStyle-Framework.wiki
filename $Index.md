@@ -158,7 +158,7 @@ This trigger is used for preprocessing of modules, displayed in main menu.  Arra
 		'title'	=> &$title,
 		'hide'	=> &$hide
 	]
-is set as parameter for trigger. `&$path` is path to module index page, usually is set to module name, but can be changed (for example, for multilingual urls), with `&$title`, displayed module name can be changed, and finally, if module should not be displayed in menu - `&$hide` may be set to false.
+is set as parameter for trigger. `&$path` is path to module index page, usually is set to localized module name processed by `path()` function, but can be changed, displayed module name can be changed by changing `&$title`, and finally, if module should not be displayed in menu –  set`&$hide` to false.
 
 #### System/Index/construct
 This trigger is used mainly by modules, and executes in constructor right before plugins inclusion and running of *prepare.php* of current module.

@@ -1,4 +1,4 @@
-Every described below element is optional, even empty directory in **components/modules** will be considered as module. You are free to use only features you need.
+Every described below element is optional, even empty directory in `components/modules` will be considered as module. You are free to use only features you need.
 
 ### File system structure of module
 * admin
@@ -10,6 +10,7 @@ Every described below element is optional, even empty directory in **components/
 * api
 	* index.json
 	* index.php
+	* index.{http_method_lowercase}.php
 	* prepare.php
 * meta
 	* install_db
@@ -88,20 +89,20 @@ Similarly:
 * System/components
 * System/components/modules
 
-Route may be accessed and read/changed through `$Config->route`. This property contains array of route parts without module name and *admin/api* prefix.
+Route may be accessed and read/changed through `$Config->route`. This property contains array of route parts without module name and `admin/api` prefix.
 
 If parts are specified, system will try to find corresponding files for each part.
 For example, for route
 > System/admin/general/site_info
 
-system will try to find and include file *general.php* in the *admin* directory. Then system will try to find and include file *site_info.php* in the *admin/general*.
+system will try to find and include file `general.php` in the `admin` directory. Then system will try to find and include file `site_info.php` in the `admin/general`.
 
-Both files are optional, and are included after *admin/save.php* file (see below).
+Both files are optional, and are included after `admin/save.php` file (see below).
 
-Also *index.json* is used for creation of initial permission properties for every specified section, that allows to restrict access for different users. Anyway, if you want - you can delete that properties or add them manually.
+Also `index.json` is used for creation of initial permission properties for every specified section, that allows to restrict access for different users. Anyway, if you want - you can delete that properties or add them manually.
 
 #### admin/index.php
-Usually is used for simple administration page. It is included after *admin/prepare.php* (see below).
+Usually is used for simple administration page. It is included after `admin/prepare.php` (see below).
 
 Before including of this file, system checks index.json file and corrects current route if it is not complete
 > System/admin
@@ -109,34 +110,39 @@ Before including of this file, system checks index.json file and corrects curren
 will be changed into
 > System/admin/general/site_info
 
-(see second half of *admin/index.json* section above).
+(see second half of `admin/index.json` section above).
 
 #### admin/index_simple.json
-CleverStyle CMS allows to use one of two administration modes. One is simple (by default), another is full. Simple mode is used in order to hide some advanced settings from not a very experienced administrator. If *index_simple.json* file is present - it will be used in simple administration mode instead of *index.json*. File syntax and usage is completely the same. It just allows to hide some menu entries.
+CleverStyle CMS allows to use one of two administration modes. One is simple (by default), another is full. Simple mode is used in order to hide some advanced settings from not a very experienced administrator. If `index_simple.json` file is present - it will be used in simple administration mode instead of `index.json`. File syntax and usage is completely the same. It just allows to hide some menu entries.
 
 #### admin/prepare.php
 First file of module, which will be called on any administration page. Usually is used to make some preparation procedures.
 
 #### admin/save.php
-Usually, it is used to save some changes. This file is included after index.php. If you have changed some field in settings form and click "save", changes will be saved before next form generation, for example in file *general.php* (see *admin/index.json* section above).
+Usually, it is used to save some changes. This file is included after index.php. If you have changed some field in settings form and click "save", changes will be saved before next form generation, for example in file `general.php` (see `admin/index.json` section above).
 
 #### api/index.json
-Completely the same as for *admin/index.json*, but for API.
+Completely the same as for `admin/index.json`, but for API.
+The only difference if that php files also may have suffixes of http methods like `api/index.{http_method_lowercase}.php`.
 
 #### api/index.php
-Usually is used for simple api. It is included after *api/prepare.php* (just like *admin/prepare.php*, see below).
+Usually is used for simple api. It is included after `api/prepare.php` (just like `admin/prepare.php`, see above).
+
+#### api/index.{http_method_lowercase}.php
+May be one or several files (like `api/index.get.php`, `api/index.post.php`, `api/index.put.php`, `api/index.delete.php`) that corresponds to request with different http methods. Methods can be standartized or custom, but always lowercased.
+Every is included after `api/index.php` only for its http method.
 
 #### api/prepare.php
-First file of module, which will be called on any api request. Usually is used to make some preparation procedures. Similarly to *admin/prepare.php*.
+First file of module, which will be called on any api request. Usually is used to make some preparation procedures. Similarly to `admin/prepare.php`.
 
 #### meta/install_db
-This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in *meta/db.json* file (see below). Files are called correspondingly to the names of database engines, supported by module with extension *.sql, for example:
+This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in `meta/db.json` file (see below). Files are called correspondingly to the names of database engines, supported by module with extension \*.sql, for example:
 * meta/install_db/posts/MySQLi.sql
 
 Files, that corresponds to configured database type, will be called at module installation. It is useful when module works with database, just put SQL with queries, separated by `;` that will initialize tables structure, needed for module operation. It is enough in most cases.
 
 #### meta/uninstall_db
-By analogy to *meta/install_db*, but is used to delete database structure of module at its uninstallation.
+By analogy to `meta/install_db`, but is used to delete database structure of module at its uninstallation.
 
 #### meta/db.json
 Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
@@ -152,16 +158,16 @@ Format of file is simple:
 Index of configured database may be obtained from global object `$Config`. Example for module *System*:
 ```php
 <?php
-$Config			= \cs\Config::instance();
-$db				= \cs\DB::instance();
+$Config		= \cs\Config::instance();
+$db		= \cs\DB::instance();
 $users_db_id	= $Config->module('System')->db('users');
-$result			= $db->$users_db_id->q(
+$result		= $db->$users_db_id->q(
 	"SELECT `login`
 	FROM `[prefix]users`"
 );
 ```
 #### meta/storage.json
-Contains array with identifiers for storage, similarly to *meta/db.json*. This allows to use different storages for different data.
+Contains array with identifiers for storage, similarly to `meta/db.json`. This allows to use different storages for different data.
 
 Index of configured storage may be obtained from system object `$Config`. Example for module *System*:
 ```php
@@ -172,26 +178,26 @@ $users_storage_id	= $Config->module('System')->storage('images');
 $result			= $Storage->$users_storage_id->file_put_contents('test', 123);
 ```
 #### meta/update
-Contains php files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). These files are executed during updating process.
+Contains php files with names, that corresponds to versions of module from `versions.json` (see at the end of this article). These files are executed during updating process.
 
 Example of files structure:
 * meta/update/1.0.2.php
 
-Where 1.0.2 - module version from *versions.json* file.
+Where 1.0.2 - module version from `versions.json` file.
 
 #### meta/update_db
-Contains sql files with names, that corresponds to versions of module from *versions.json* (see at the end of this article). Queries from these files are executed during updating process after php files.
+Contains sql files with names, that corresponds to versions of module from `versions.json` (see at the end of this article). Queries from these files are executed during updating process after php files.
 
 Example of files structure:
 * meta/update_db/posts/1.0.2/MySQLi.sql
 
-Where 1.0.2 - module version from *versions.json* file.
+Where 1.0.2 - module version from `versions.json` file.
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.
 
 #### index.php
-Usually is used for simple pages. It is included after *prepare.php* (just like *admin/prepare.php*, see below).
+Usually is used for simple pages. It is included after `prepare.php` (just like `admin/prepare.php`, see below).
 
 #### license.html / license.txt
 License file, may be of txt or html format.
@@ -209,7 +215,6 @@ Main description file of module. A little bit extended in comparison with the sa
 	"website"		: "cleverstyle.org/cms",
 	"license"		: "MIT License",
 	"db_support"		: [
-		"MySQL",
 		"MySQLi"
 	],
 	"provide"		: [
@@ -252,7 +257,6 @@ Specify plugins and/or modules, that conflicts with this plugin.
 Format:
 * `"Plugin_name=>1.1"` - means, that module conflicts with component *Plugin_name* with version => 1.1
 * `["Plugin_name=>1.1", "Some_module"]` - conflicts with *Plugin_name* with version => 1.1 and any version of *Some_module*
-* `[["Plugin_name", "=>", "1.1"], "Some_module"]` - the same as previous but name, version and condition of first component are specified separately
 
 ##### require
 Specifies plugins and/or modules, that are needed for module workability. Format of parameter the same as for *conflict*.

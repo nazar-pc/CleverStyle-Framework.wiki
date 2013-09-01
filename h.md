@@ -482,7 +482,6 @@ Such attributes are not rendered as regular attributes, but they are used to mak
 * in
 * level
 * data-title
-* data-dialog
 * no-label
 * quote
 * insert
@@ -549,23 +548,6 @@ results
 	<p class="cs-info" data-title="Tooltip">
 		Text
 	</p>
-
-#### data-dialog
-Is used for creation of dialogs with jQuery UI Dialog widget (usually in pair with regular *title* attribute). Actually, after some preprocessing it will be present in resulting HTML, also class *cs-dialog* will be added automatically:
-
-	h::div(
-		'Text',
-		[
-			'data-dialog'	=> '{"autoOpen":false,"height":"75","hide":"puff","modal":true,"show":"scale","width":"250"}',
-			'title'			=> 'Title'
-		]
-	)
-
-results
-
-	<div class="cs-dialog" data-dialog="{&quot;autoOpen&quot;:false,&quot;height&quot;:&quot;75&quot;,&quot;hide&quot;:&quot;puff&quot;,&quot;modal&quot;:true,&quot;show&quot;:&quot;scale&quot;,&quot;width&quot;:&quot;250&quot;}" title="Title">
-		Text
-	</div>
 
 #### no-label
 Allows to cancel wrapping of checkboxes with &lt;label&gt;

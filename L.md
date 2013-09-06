@@ -46,7 +46,7 @@ Translation string should be formatted according to [sprintf()](http://www.php.n
 Also there is simplified way to get formatted string - to get it as result of calling of object function:
 ```javascript
 L	= cs.Language;
-L.installation_of_module('Super')
+L.hello('my friend')
 ```
 
 This way is more natural. You can specify as much arguments as you need.

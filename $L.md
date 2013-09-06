@@ -1,4 +1,4 @@
-`$L` - is system object, that provides multilingual functionality, instance can be obtained in such way:
+`$L` - is system object, that provides multilingual interface functionality, instance can be obtained in such way:
 ```php
 <?php
 $L	= \cs\Language::instance();
@@ -26,6 +26,11 @@ Method for initialization, is used by system.
 
 #### string get($item : string, $language = false : bool|string)
 Get translation.
+```php
+<?php
+$L		= \cs\Language::instance();
+$module_name	= $L->get('module_name');
+```
 
 Also there is simplified way to get translation - to get it as property of object:
 ```php
@@ -37,7 +42,7 @@ $module_name	= $L->module_name;
 #### set($item :array|string, $value = null : null|string)
 Method is used to set translation.
 
-#### string format($name : string, $arguments : array)
+#### string format($name : string, $arguments : string[])
 Method is used for formatted translation. Example:
 
 translation (in json file)

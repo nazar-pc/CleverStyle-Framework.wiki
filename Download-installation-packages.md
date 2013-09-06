@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.320 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.320_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.321 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.321_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.320 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.320_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.321 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.321_Full.phar.php) - Core with all components mentioned below
 
 [CleverStyle CMS 0.287 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.287_Core.phar.php) - Compatible with 0.286-
 

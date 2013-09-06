@@ -9,21 +9,21 @@ Here you can find all useful information:
 * [Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)
 * [Nginx config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx-config-sample)
 
-### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure)
+### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure) [Backend] [dev]
 
-### Core
+### Core [Backend] [dev]
 * [Classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes)
 * [Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Engines)
 * [Languages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Languages)
 * [Templates](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Templates)
 * [Themes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Themes)
 
-### Components
+### Components [Backend] [dev]
 * [Blocks](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Blocks)
 * [Modules](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Modules)
 * [Plugins](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Plugins)
 
-### Quick start [dev]
+### Quick start [Backend] [Frontend] [dev]
 * [Simplest block](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Simplest-block)
 * [Simplest module](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Simplest-module)
 * [Simplest plugin](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Simplest-plugin)
@@ -36,10 +36,10 @@ Here you can find all useful information:
  * [Running](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
  * [System triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-system_triggers)
 
-### Specific features [dev]
+### Specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
 
-### System objects (PHP) [dev]
+### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#wiki-methods)
@@ -95,7 +95,13 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-triggers)
  * [\cs\User\Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties-class)
 
-### System classes (static, PHP) [dev]
+### System objects [Frontend] [dev]
+Some global system objects in Frontend
+* [L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L) (from Language)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#wiki-methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#wiki-properties)
+
+### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.
 * [h](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-methods)
@@ -105,7 +111,7 @@ Some classes are used without objects creation, and contain static methods. Anyw
  * [Pseudo-tags](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-pseudo-tags)
  * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-constants)
 
-### System traits (PHP)
+### System traits [Backend] [dev]
 * [Singleton](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton#wiki-methods)
 

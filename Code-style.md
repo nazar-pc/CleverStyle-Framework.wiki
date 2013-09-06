@@ -14,6 +14,7 @@
 * `$Class_name` - usually, variable with instance of object should have the same name as class.
 * `$class_property`
 * `true`, `false`, `null`
+* CSS ids and classes use `-` as separator instead of `_`: `cs-dialog`
 
 #### Maximum Line Length
 Up to 160 symbols. More and more people have displays with high resolution, and it should not be a problem to have such length of line.
@@ -27,10 +28,10 @@ Comments with less importance may be one-line comments started with `//`, but it
 	/**
 	 * Comment here
 	 */
-When writing documentation, please use [PHPDocumentor’s syntax](http://www.phpdoc.org/docs/latest/for-users/phpdoc-reference.html).
+When writing documentation, please use [PHPDocumentor’s](http://www.phpdoc.org/docs/latest/for-users/phpdoc-reference.html) or [JSDoc](https://en.wikipedia.org/wiki/JSDoc) syntax.
 
 #### Spaces and wrapping
-Indentation should consist of 1 tab. 1 tab = 4 spaces (should be configured in you editor's settings). 
+Indentation should consist of 1 tab. 1 tab = 4 spaces (should be configured in you editor's settings).
 
 Symbol of equality `=` for every assignment on the same code level should be aligned:
 ```php
@@ -66,7 +67,7 @@ $str	= str_replace(
 	'adiabatic'
 );
 ```
-Function (method) name on declaration is followed by space, but doesn't during calling:
+Function (method) name is followed by space on declaration, but doesn't during calling:
 ```php
 <?php
 function foo () {
@@ -99,6 +100,7 @@ class Example {
 }
 ```
 #### Namespaces
+#####PHP
 For components:
 
 	\cs\modules\Module_name
@@ -116,8 +118,18 @@ If several classes from other namespaces are used, get them by one `use` with al
 	use	\cs\modules\Blogs\Blogs,
 		\cs\modules\Test\Test;
 
+##### JavaScript
+System functions/variables are defined inside `window.cs` and `$.cs()` (for jQuery).
+Components must create namespace inside `window.cs` namespace, for example `window.cs.plupload`.
+
+##### CSS
+All ids and classes must start with `cs`, components must add their namespace inside:
+* `cs-dialog`
+* `cs-blogs-post-latest`
+
 #### Classes and functions vs. plain code
-Try to separate classes and functions declaration from other code, that use them. This is because classes and functions are relatively autonomous units, and such separation usually is a good practice.
+Try to separate classes and functions declaration from other code, that use them.
+This is because classes and functions are relatively autonomous units, and such separation usually is a good practice.
 
 #### SQL queries
 All SQL keywords must be in uppercase:

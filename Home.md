@@ -101,6 +101,10 @@ Some global system objects in Frontend
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#wiki-methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#wiki-properties)
 
+### [Useful css classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Useful-css-classes) [Frontend] [dev]
+
+### [JavaScript helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/JavaScript-helpers) [Frontend] [dev]
+
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.
 * [h](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h)

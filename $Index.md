@@ -40,9 +40,12 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 `$Index` object has next public properties:
 
 * Content
-* menu_auto
-* submenu_auto
-* menumore_auto
+* main_menu_auto
+* main_sub_menu_auto
+* main_menu_more_auto
+* main_menu
+* main_sub_menu
+* main_menu_more
 * savefile
 * form
 * file_upload
@@ -63,14 +66,140 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 #### Content
 String with main page content, which may be added with `$Index->content()` method.
 
-#### menu_auto
+#### main_menu_auto
 Boolean value, if set to `true` (default) - menu will be generated automatically.
 
-#### submenu_auto
+#### main_sub_menu_auto
 Boolean value, if set to `true` (default is `false`) - sub menu (under main menu, second level) will be generated automatically.
 
-#### menumore_auto
+#### main_menu_more_auto
 Boolean value, if set to `true` (default is `false`) - more menu (under sub menu, third level) will be generated automatically.
+
+#### main_menu
+May contain array (generated automatically or customized by components) of data for main menu generation in the form:
+```json
+[
+  [
+    "A",
+    {
+      "href": "admin",
+      "data-title": "Administration"
+    }
+  ],
+  [
+    "Home",
+    {
+      "href": "\/",
+      "title": "Home"
+    }
+  ],
+  [
+    "Blogs",
+    {
+      "href": "Blogs",
+      "title": "Blogs"
+    }
+  ],
+  [
+    "Feedback",
+    {
+      "href": "Feedback",
+      "title": "Feedback"
+    }
+  ],
+  [
+    "Photo gallery",
+    {
+      "href": "Photo gallery",
+      "title": "Photo gallery"
+    }
+  ],
+  [
+    "Test",
+    {
+      "href": "Test",
+      "title": "Test"
+    }
+  ]
+]
+```
+
+#### main_sub_menu
+May contain array (generated automatically or customized by components) of data for main sub menu generation in the form:
+```json
+[
+  [
+    "General",
+    {
+      "href": "admin\/System\/general",
+      "class": "uk-active"
+    }
+  ],
+  [
+    "Components",
+    {
+      "href": "admin\/System\/components",
+      "class": ""
+    }
+  ],
+  [
+    "Users",
+    {
+      "href": "admin\/System\/users",
+      "class": ""
+    }
+  ]
+]
+```
+
+#### main_menu_more
+May contain array (generated automatically or customized by components) of data for main menu more generation in the form:
+```json
+[
+  [
+    "Site info",
+    {
+      "href": "admin\/System\/general\/site_info",
+      "class": "uk-active"
+    }
+  ],
+  [
+    "System",
+    {
+      "href": "admin\/System\/general\/system",
+      "class": ""
+    }
+  ],
+  [
+    "Optimization",
+    {
+      "href": "admin\/System\/general\/optimization",
+      "class": ""
+    }
+  ],
+  [
+    "Appearance",
+    {
+      "href": "admin\/System\/general\/appearance",
+      "class": ""
+    }
+  ],
+  [
+    "Languages",
+    {
+      "href": "admin\/System\/general\/languages",
+      "class": ""
+    }
+  ],
+  [
+    "About server",
+    {
+      "href": "admin\/System\/general\/about_server",
+      "class": ""
+    }
+  ]
+]
+```
 
 #### savefile
 String name of save file for admin pages. Default value is *save*

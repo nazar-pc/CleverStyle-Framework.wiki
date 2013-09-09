@@ -108,9 +108,9 @@ Is called automatically before destruction, runs final page generation.
 * Head
 * pre_Body
 * Header
-* mainmenu
-* mainsubmenu
-* menumore
+* main_menu
+* main_sub_menu
+* main_menu_more
 * Left
 * Top
 * Right
@@ -124,7 +124,7 @@ Is called automatically before destruction, runs final page generation.
 * head_prefix
 * no_head
 
-#### Content, pre_Html, Html, Keywords, Description, Title, Head, pre_Body, Header, mainmenu, mainsubmenu, menumore, Left, Top, Right, Bottom, Footer, post_Body
+#### Content, pre_Html, Html, Keywords, Description, Title, Head, pre_Body, Header, main_menu, main_sub_menu, main_menu_more, Left, Top, Right, Bottom, Footer, post_Body
 All this properties are used to store generated data, and substituting into template. If there is need to add some not foreseen tags or modify - these properties may be used.
 
 #### level
@@ -134,9 +134,9 @@ This is array with code intending values for each elements, that will be substit
 		'Head'			=> 0,
 		'pre_Body'		=> 0,
 		'Header'		=> 2,
-		'mainmenu'		=> 2,
-		'mainsubmenu'		=> 2,
-		'menumore'		=> 2,
+		'main_menu'		=> 2,
+		'main_sub_menu'		=> 2,
+		'main_menu_more'	=> 2,
 		'header_info'		=> 3,
 		'debug_info'		=> 1,
 		'Left'			=> 2,
@@ -154,7 +154,7 @@ Values may be redefined if it is needed.
 If *false* - page interface will not be displayed, just content (typical example - API responses).
 
 #### user_avatar_image
-Stores user avatar in form `url(/includes/img/guest.gif)`, may be redefined with trigger *System/Page/get_header_info*.
+Stores user avatar in form `/includes/img/guest.gif`, may be redefined with trigger *System/Page/get_header_info*.
 
 #### header_info
 Stores information in user header block, may be redefined with trigger *System/Page/get_header_info*.

@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.324 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.324_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.325 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.325_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.324 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.324_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.325 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.325_Full.phar.php) - Core with all components mentioned below
 
 [CleverStyle CMS 0.287 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.287_Core.phar.php) - Compatible with 0.286-
 
@@ -18,7 +18,7 @@ Modules:
 * [Static pages 0.032](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.032.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
-* [Admin_default_theme 0.004](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.004.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
+* [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
 * [Fotorama 4.3.4.1-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.3.4.1-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
 * [TinyMCE 4.0.5-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.5-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing

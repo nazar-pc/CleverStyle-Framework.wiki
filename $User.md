@@ -21,6 +21,7 @@ $User	= \cs\User::instance();
 * bot()
 * system()
 * get_id()
+* avatar()
 * username()
 * search_users()
 * get_user_permission()
@@ -112,6 +113,9 @@ Is system
 
 #### bool|int get_id($login_hash : string)
 Get user id by login or email hash (sha224) (hash from lowercase string)
+
+#### string avatar($size = null : int|null, $user = false : bool|int)
+Get user avatar, if no one present - uses Gravatar
 
 #### string username($user = false : bool|int)
 Get user name or login or email, depending on existing information
@@ -413,6 +417,7 @@ This is abstract class, that is used for simplified access for various informati
 This class has next public methods:
 * get()
 * set()
+* avatar()
 * username()
 * get_data()
 * set_data()

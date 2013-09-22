@@ -9,7 +9,7 @@ Modules:
 * [Feedback 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.005.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs27](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs27.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentification and contacts detection
 * [OAuth2 0.019](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.019.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Photo gallery 0.010](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.010.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
+* [Photo gallery 0.011](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.011.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 1.5.7-cs10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_1.5.7-cs10.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Static pages 0.033](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.033.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 

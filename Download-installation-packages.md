@@ -15,6 +15,6 @@ Modules:
 
 Plugins:
 * [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
-* [Fotorama 4.3.4.1-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.3.4.1-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
+* [Fotorama 4.4.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.4.3-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
-* [TinyMCE 4.0.5-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.5-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+* [TinyMCE 4.0.6-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.6-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing

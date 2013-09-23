@@ -6,7 +6,7 @@ $Cache	= \cs\Cache::instance();
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
-### [Methods](#methods) [Engines](#engines) [Examples](#examples)
+### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\Prefix class](#prefix-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -86,3 +86,9 @@ $two			= $Cache->{'dir/item2'};
 $Cache->del('dir/item1');
 unset($Cache->dir);
 ```
+
+<a id="prefix-class" />
+###[Up](#wrapper) \cs\Cache\Prefix class
+
+This class is used for simplified work with cache, when using common prefix.
+It includes methods for getting/setting/deletion of cache items just like `cs\Cache` class, but automatically adds prefix specified in constructor to every item.

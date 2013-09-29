@@ -16,7 +16,6 @@ This object allow to get store/get/delete any number, string or array value in c
 * cache_state()
 * disable()
 * get()
-* get_wrapper()
 * set()
 * del()
 * clean()
@@ -30,15 +29,14 @@ Method returns boolean value, `true` if cache enabled, and `false` otherwise.
 #### disable()
 Disable cache for current session.
 
-#### bool|mixed get($item : string)
+#### bool|mixed get($item : string, $closure = null : Closure|null)
 Get value of specified item from cache. Returns stored value, or boolean `false` otherwise.
 
 Also there is simplified way to get item - to get it as property of object. (see example)
 
-#### bool|mixed get_wrapper($item : string, $closure : Closure)
-Tries to get item, and if item not found - calls closure, set returned value for specified item, and returns it as if it was found.
+If item not found and $closure parameter specified - closure must return value for item. This value will be set for current item, and returned.
 
-Allows to replace construction like:
+This allows to replace construction like:
 
 ```php
 <?php
@@ -57,7 +55,7 @@ by
 ```php
 <?php
 function foo () {
-	return Cache::instance()->get_wrapper('long_item', function () {
+	return Cache::instance()->get('long_item', function () {
 		...
 		return $result;
 	}
@@ -106,7 +104,7 @@ FileSystem is fastest and most stable cache engine, and it is recommended for pr
 ```php
 <?php
 $Cache			= \cs\Cache::instance();
-//Seting
+//Setting
 $Cache->set('dir/item1', 1);
 $Cache->{'dir/item2'}	= 2;
 //Getting

@@ -15,7 +15,8 @@ This object allow to get store/get/delete any number, string or array value in c
 * init()
 * cache_state()
 * disable()
-* add()
+* get()
+* get_wrapper()
 * set()
 * del()
 * clean()
@@ -33,6 +34,35 @@ Disable cache for current session.
 Get value of specified item from cache. Returns stored value, or boolean `false` otherwise.
 
 Also there is simplified way to get item - to get it as property of object. (see example)
+
+#### bool|mixed get_wrapper($item : string, $closure : Closure)
+Tries to get item, and if item not found - calls closure, set returned value for specified item, and returns it as if it was found.
+
+Allows to replace construction like:
+
+```php
+<?php
+function foo () {
+	$Cache	= Cache::instance();
+	if (($result = $Cache->long_item) === false) {
+		...
+		$Cache->long_item	= $result;
+	}
+	return $result;
+}
+```
+
+by
+
+```php
+<?php
+function foo () {
+	return Cache::instance()->get_wrapper('long_item', function () {
+		...
+		return $result;
+	}
+}
+```
 
 #### bool set($item : string, $data : mixed)
 Stores some data in cache, like get() also works with items as properties (see example).

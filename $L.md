@@ -89,8 +89,7 @@ Get all translations in JSON format
 * time
 * clanguage_en*
 * clang*
-* content_language*
-* locale*
+* cregion*
 * _datetime_long*
 * _datetime*
 * _date*
@@ -114,22 +113,16 @@ English lowercase variant of language name:
 * ukrainian
 
 #### clang
-Short English lowercase variant of language name:
+ISO 639-1 language code:
 * en
 * ru
 * uk
 
-#### content_language
-Short English lowercase variant of content language name (is used for *Content-Language* header):
-* en
+#### cregion
+ISO 3166-1 Alpha-2 region code:
+* us
 * ru
-* uk
-
-#### locale
-Locale:
-* en_US
-* ru_RU
-* uk_UA
+* ua
 
 #### _datetime_long
 Long format of date and time for `date()` PHP function
@@ -164,8 +157,7 @@ This trigger is running at language changing to allow third-party components add
 	[
 		'clanguage'			=> clanguage
 		'clang'				=> clang
+		'cregion'			=> cregion
 		'clanguage_en'		=> clanguage_en
-		'content_language'	=> content_language
-		'locale'			=> locale
 	]
 is set as parameter for trigger, all necessary language and locale aspects are given with trigger to determine exact translation.

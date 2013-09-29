@@ -62,6 +62,8 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * generate_auto
 * title_auto
 * stop
+* route_path
+* route_ids
 
 #### Content
 String with main page content, which may be added with `$Index->content()` method.
@@ -251,6 +253,12 @@ Boolean, allows to control automatic title generation, `true` by default.
 #### stop
 Boolean, gives the ability to stop further processing, `false` by default.
 
+#### route_path
+Like Config::$route property, but excludes numerical items
+
+#### route_ids
+Like Config::$route property, but only includes numerical items (opposite to route_path property)
+
 <a id="constants" />
 ###[Up](#wrapper) Constants
 
@@ -280,7 +288,7 @@ This trigger is used for custom rendering (or even rendering skipping) for certa
 is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean `false` to stop further block rendering.
 
 #### System/Index/mainmenu
-This trigger is used for preprocessing of modules, displayed in main menu.  Array:
+This trigger is used for preprocessing of modules items, displayed in main menu.  Array:
 
 	[
 		'path'	=> &$path,

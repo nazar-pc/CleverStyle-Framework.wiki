@@ -6,7 +6,7 @@ $L	= \cs\Language::instance();
 
 `$L` is used only because it is short for frequent usage
 
-### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers)
+### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Constants](#constants) [Triggers](#triggers)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -19,7 +19,6 @@ $L	= \cs\Language::instance();
 * time()
 * to_locale()
 * change()
-* get_json()
 
 #### init($active_languages : string[], $language : string)
 Method for initialization, is used by system.
@@ -77,9 +76,6 @@ Converts date (only date as for now) obtained with *date()* PHP function to loca
 #### bool change($language : string)
 Method for language changing (usually is called by system automatically, and set language to user specific).
 
-#### string get_json()
-Get all translations in JSON format
-
 <a id="properties" />
 ###[Up](#wrapper) Properties
 
@@ -135,6 +131,14 @@ Short format of date for `date()` PHP function
 
 #### _time
 Short format of time for `date()` PHP function
+
+<a id="interfaces" />
+###[Up](#wrapper) Interfaces
+
+* JsonSerializable
+
+#### JsonSerializable
+Object implements `JsonSerializable` interface and allows getting of all translations of current language in JSON format (it is used by system in order to have access to translations in JavaScript).
 
 <a id="constants" />
 ###[Up](#wrapper) Constants

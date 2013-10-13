@@ -150,9 +150,9 @@ if (!\cs\Trigger::instance()->run_trigger(
 * System/User/del_user/before
 * System/User/del_user/after
 * System/User/add_bot
-* System/User/add_group
-* System/User/del_group/before
-* System/User/del_group/after
+* System/User/Group/add
+* System/User/Group/del/before
+* System/User/Group/del/after
 * System/User/get_contacts
 * System/User/del_session/before
 * System/User/del_session/after

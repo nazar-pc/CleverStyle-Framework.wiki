@@ -1,4 +1,4 @@
-`$User` - is system object, that provides users/groups/permissions manipulating interface, instance can be obtained in such way:
+`$User` - is system object, that provides users manipulating interface, instance can be obtained in such way:
 ```php
 <?php
 $User	= \cs\User::instance();
@@ -24,26 +24,14 @@ $User	= \cs\User::instance();
 * avatar()
 * username()
 * search_users()
-* get_user_permission()
-* set_user_permission()
-* del_user_permission()
-* get_user_permissions()
-* del_user_permissions_all()
-* get_user_groups()
-* set_user_groups()
-* add_group()
-* get_group()
-* set_group()
-* del_group()
-* get_groups_list()
-* get_group_permissions()
-* set_group_permissions()
-* del_group_permissions_all()
-* get_permissions_table()
-* add_permission()
 * get_permission()
 * set_permission()
 * del_permission()
+* get_permissions()
+* set_permissions()
+* del_permissions_all()
+* get_groups()
+* set_groups()
 * get_session()
 * get_session_user()
 * add_session()
@@ -123,70 +111,31 @@ Get user name or login or email, depending on existing information
 #### int[]|bool search_users($search_phrase : string)
 Search keyword in login, username and email
 
-#### bool get_user_permission($group : string, $label : string, $user = false : bool|int)
+#### bool get_permission($group : string, $label : string, $user = false : bool|int)
 Get permission state for specified user.
 
 Group - usually module name, or module name plus some section. Label - usually page route (without module), id of some item or section + id. Such structure is made for simpler managing of permissions.
 
-#### bool set_user_permission($group : string, $label : string, $value : int, $user = false : bool|int)
+#### bool set_permission($group : string, $label : string, $value : int, $user = false : bool|int)
 Set permission state for specified user.
 
-#### bool del_user_permission($group : string, $label : string, $user = false : bool|int)
+#### bool del_permission($group : string, $label : string, $user = false : bool|int)
 Delete permission state for specified user.
 
-#### array|bool get_user_permissions($user : false : bool|int)
+#### array|bool get_permissions($user : false : bool|int)
 Get array of all permissions states for specified user
 
-#### bool set_user_permissions($data : array, $user = false : bool|int)
+#### bool set_permissions($data : array, $user = false : bool|int)
 Set user's permissions according to the given array
 
-#### bool del_user_permissions_all($user = false : bool)
+#### bool del_permissions_all($user = false : bool)
 Delete all user's permissions
 
-#### array|bool get_user_groups($user = false : bool|int)
+#### array|bool get_groups($user = false : bool|int)
 Get user groups
 
-#### bool set_user_groups($data : array, $user : bool|int)
+#### bool set_groups($data : array, $user : bool|int)
 Set user groups
-
-#### bool|int add_group($title : string, $description : string)
-Add new group
-
-#### array|bool|mixed get_group($group : int, $item = false : bool|string)
-Get group data
-
-#### bool set_group($data : array, $group : int)
-Set group data
-
-#### bool del_group($group : int)
-Delete group
-
-#### array|bool get_groups_list()
-Get list of all groups
-
-#### array get_group_permissions($group : int)
-Get group permissions
-
-#### bool set_group_permissions($data : array, $group : int)
-Set group permissions
-
-#### bool del_group_permissions_all($group : int)
-Delete all permissions of specified group
-
-#### array get_permissions_table()
-Returns array of all permissions grouped by permissions groups
-
-#### bool|int add_permission($group : string, $label : string)
-Add permission
-
-#### array|bool get_permission($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string)
-Get permission data
-
-#### bool set_permission($id : int, $group : string, $label : string)
-Set permission
-
-#### bool del_permission($id : int|int[])
-Deletion of permission or array of permissions
 
 #### bool|string get_session()
 Returns current session id
@@ -299,12 +248,9 @@ All properties are accessed through "magic" methods. Every property have PhpDoc 
 * System/User/registration/after
 * System/User/registration/confirmation/before
 * System/User/registration/confirmation/after
-* System/User/del_user/before
-* System/User/del_user/after
+* System/User/del/before
+* System/User/del/after
 * System/User/add_bot
-* System/User/add_group
-* System/User/del_group/before
-* System/User/del_group/after
 * System/User/get_contacts
 * System/User/del_session/before
 * System/User/del_session/after
@@ -344,14 +290,14 @@ Is running after registration confirmation, `return false` stops and cancels reg
 		'id'	=> user_id
 	]
 
-#### System/User/del_user/before
+#### System/User/del/before
 Is running before user (and bot) deletion. Parameters array:
 
 	[
 		'id'	=> user_id	//id or array of ids
 	]
 
-#### System/User/del_user/after
+#### System/User/del/after
 Is running after user (and bot) deletion. Parameters array:
 
 	[
@@ -363,27 +309,6 @@ Is running after successful bot addition. Parameters array:
 
 	[
 		'id'	=> bot_id
-	]
-
-#### System/User/add_group
-Is running after successful group addition. Parameters array:
-
-	[
-		'id'	=> group_id
-	]
-
-#### System/User/del_group/before
-Is running before group deletion. Parameters array:
-
-	[
-		'id'	=> group_id
-	]
-
-#### System/User/del_group/after
-Is running after group deletion. Parameters array:
-
-	[
-		'id'	=> group_id
 	]
 
 #### System/User/get_contacts

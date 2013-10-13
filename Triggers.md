@@ -147,8 +147,8 @@ if (!\cs\Trigger::instance()->run_trigger(
 * System/User/registration/after
 * System/User/registration/confirmation/before
 * System/User/registration/confirmation/after
-* System/User/del_user/before
-* System/User/del_user/after
+* System/User/del/before
+* System/User/del/after
 * System/User/add_bot
 * System/User/Group/add
 * System/User/Group/del/before

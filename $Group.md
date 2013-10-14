@@ -4,7 +4,7 @@
 $Group	= \cs\Group::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers)
+### [Methods](#methods) [Triggers](#triggers)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods

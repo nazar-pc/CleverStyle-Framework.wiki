@@ -4,7 +4,7 @@
 $Permission	= \cs\Permission::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\Permission\All trait(#all-trait)
+### [Methods](#methods) [\cs\Permission\All trait](#all-trait)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods

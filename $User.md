@@ -143,7 +143,7 @@ Returns current session id
 #### int get_session_user($session_id : null|string)
 Find the session by id as applies it, and return id of owner (user), updates last_login, last_ip and last_online information
 
-#### bool add_session($user : int, $delete_current_session = true : bool)
+#### bool add_session($user = false : bool|int, $delete_current_session = true : bool)
 Create the session for the user with specified id
 
 #### bool del_session($session_id = null : null|string)

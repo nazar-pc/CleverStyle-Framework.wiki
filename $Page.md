@@ -12,6 +12,7 @@ $Page	= \cs\Page::instance();
 `$Page` object has next public methods:
 * content()
 * title()
+* success()
 * notice()
 * warning()
 * error()
@@ -36,11 +37,14 @@ Is used to add content on page.
 #### cs\Page title($add : text, $replace = false : bool)
 Is used to add (or replace) page title.
 
+#### cs\Page success($success_text : string)
+Display success message on the top of page.
+
 #### cs\Page notice($notice_text : string)
-Is used for warning of the top of page.
+Display notice message on the top of page.
 
 #### cs\Page warning($warning_text : string)
-Is used for notification of the top of page.
+Display warning message on the top of page.
 
 #### error($custom_text = null : null|string, $json = false : bool)
 Is used to display error page, and stop further execution, if constant *ERROR_CODE* is defined - value will be used as HTTP error code, otherwise *500* assumed.

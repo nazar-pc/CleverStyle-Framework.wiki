@@ -35,6 +35,7 @@ Here you can find all useful information:
  * [Registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration)
  * [Running](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-running)
  * [System triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-system_triggers)
+* [Classes autoloading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes-autoloading)
 
 ### Specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)

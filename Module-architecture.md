@@ -99,8 +99,6 @@ system will try to find and include file `general.php` in the `admin` directory.
 
 Both files are optional, and are included after `admin/save.php` file (see below).
 
-Also `index.json` is used for creation of initial permission properties for every specified section, that allows to restrict access for different users. Anyway, if you want - you can delete that properties or add them manually.
-
 #### admin/index.php
 Usually is used for simple administration page. It is included after `admin/prepare.php` (see below).
 

@@ -51,7 +51,7 @@ Currently styling applies automatically to next form elements:
 ### Functional css classes
 * `cs-no-resize`
 * `EDITOR, SIMPLE_EDITOR`
-* `INLINE_EDITOR`
+* `INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR`
 * `cs-info`
 * `cs-tabs`
 * `cs-dialog`
@@ -64,8 +64,8 @@ Prevents automatic increasing of `textarea` size with jQuery plugin when content
 #### EDITOR, SIMPLE_EDITOR
 Applies WYSIWYG editor plugin (if any installed) to specified `textarea` in default or simplified form.
 
-#### INLINE_EDITOR
-Applies inline WYSIWYG editor plugin (if any installed) to specified element.
+#### INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR
+Applies inline WYSIWYG editor plugin (if any installed) to specified element in default, simplified or simplest form.
 
 #### cs-info
 Elements with this class will obtain tooltips. Tooltip content must be stored in `data-title` or `title` attribute.

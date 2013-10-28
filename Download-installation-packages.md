@@ -1,9 +1,9 @@
-[CleverStyle CMS 0.363 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.363_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.364 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.364_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.363 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.363_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.364 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.364_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.067](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.067.phar.php) - simple blogging functionality
+* [Blogs 0.068](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.068.phar.php) - simple blogging functionality
 * [Comments 0.020](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.020.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Disqus 1.0.1+build-2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-2.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules

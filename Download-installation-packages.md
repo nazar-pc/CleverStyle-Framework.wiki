@@ -1,9 +1,9 @@
-[CleverStyle CMS 0.362 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.362_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.363 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.363_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.362 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.362_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.363 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.363_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.066](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.066.phar.php) - simple blogging functionality
+* [Blogs 0.067](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.067.phar.php) - simple blogging functionality
 * [Comments 0.020](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.020.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Disqus 1.0.1+build-2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-2.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
@@ -18,4 +18,4 @@ Plugins:
 * [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
 * [Fotorama 4.4.6-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.4.6-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
-* [TinyMCE 4.0.9-cs2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.9-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+* [TinyMCE 4.0.9-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.9-cs3.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing

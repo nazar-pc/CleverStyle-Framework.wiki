@@ -6,7 +6,7 @@ $L	= \cs\Language::instance();
 
 `$L` is used only because it is short for frequent usage
 
-### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Constants](#constants) [Triggers](#triggers)
+### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Constants](#constants) [Triggers](#triggers) [\cs\Language\Prefix class](#prefix-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -165,3 +165,17 @@ This trigger is running at language changing to allow third-party components add
 		'clanguage_en'		=> clanguage_en
 	]
 is set as parameter for trigger, all necessary language and locale aspects are given with trigger to determine exact translation.
+
+<a id="prefix-class" />
+###[Up](#wrapper) \cs\Language\Prefix class
+
+This class is used for simplified work with languages, when using common prefix.
+It includes methods for getting of translations just like `cs\Language` class, but automatically adds prefix specified in constructor to every item.
+Next methods are available:
+
+* get
+* format
+* time *
+* to_locale *
+
+\* prefixes are not added because there is no need for that.

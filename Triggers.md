@@ -139,7 +139,7 @@ if (!\cs\Trigger::instance()->run_trigger(
 * System/Page/pre_display
 * System/Page/get_header_info
 * System/Page/rebuild_cache
-* System/Page/external_login_list
+* System/Page/external_sign_in_list
 * System/User/construct/before
 * System/User/construct/after
 * System/User/del_all_sessions trigger

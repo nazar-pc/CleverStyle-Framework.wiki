@@ -77,7 +77,7 @@ These two types can have 3 forms of writing:
 `text` and `html` are both processed by `xap()` function, but `$html` argument in first case is `text` and in second `true`.
 
 #### Closure
-If instead of `Closure` was specified - it will be called with single parameter and must return processed value:
+If `Closure` was specified - it will be called with single parameter and must return processed value:
 
 ```php
 <?php

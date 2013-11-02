@@ -59,8 +59,8 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$db](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db) (from Database)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-properties)
- * [\cs\DB\Accessor class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-accessor-class)
  * [\cs\DB\\_Abstract class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-abstract-class)
+ * [\cs\DB\Accessor trait](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#wiki-accessor-trait)
 * [$Encryption](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Encryption)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Encryption#wiki-methods)
 * [$Error](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Error)
@@ -101,6 +101,7 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$User](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties)
+ * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-constants)
  * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-triggers)
  * [\cs\User\Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#wiki-properties-class)
 
@@ -127,6 +128,10 @@ Some classes are used without objects creation, and contain static methods. Anyw
 ### System traits [Backend] [dev]
 * [Singleton](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton#wiki-methods)
+ * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton#wiki-example)
+* [CRUD](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#wiki-methods)
+ * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#wiki-example)
 
 [dev] - means for developers, not for regular users
 

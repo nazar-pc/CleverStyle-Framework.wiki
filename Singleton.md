@@ -1,6 +1,6 @@
 Singleton - special system trait, that adds to other classes realization of singleton pattern.
 
-### [Methods](#methods)
+### [Methods](#methods) [Example](#example)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -18,7 +18,8 @@ If `$check == true` - then instead of object, boolean result will be returned: `
 
 If class need constructor - it is possible to add it by defining `protected` method `construct()` (as `__construct` is already defined as `final` in this trait).
 
-Example:
+<a id="example" />
+###[Up](#wrapper) Example
 
 ```php
 <?php

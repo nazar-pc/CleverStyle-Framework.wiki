@@ -4,7 +4,7 @@
 $User	= \cs\User::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\User\Properties class](#properties-class)
+### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers) [\cs\User\Properties class](#properties-class)
 
 <a id="methods" />
 ###[Up](#wrapper) Methods
@@ -237,6 +237,43 @@ Returns array of user id, that are associated as contacts
 * client_ip
 
 All properties are accessed through "magic" methods. Every property have PhpDoc section, so, type and format you can see there. All properties have simple scalar values.
+
+<a id="constants" />
+###[Up](#wrapper) Constants
+
+`User` class has several constants:
+* GUEST_ID
+* ROOT_ID
+* ADMIN_GROUP_ID
+* USER_GROUP_ID
+* BOT_GROUP_ID
+* STATUS_ACTIVE
+* STATUS_INACTIVE
+* STATUS_NOT_ACTIVATED
+
+#### GUEST_ID
+Id of system guest user
+
+#### ROOT_ID
+Id of first, primary system administrator
+
+#### ADMIN_GROUP_ID
+Id of system group for administrators
+
+#### USER_GROUP_ID
+Id of system group for users
+
+#### BOT_GROUP_ID
+Id of system group for bots
+
+#### STATUS_ACTIVE
+Status of active user
+
+#### STATUS_INACTIVE
+Status of inactive user
+
+#### STATUS_NOT_ACTIVATED
+Status of not activated user
 
 <a id="triggers" />
 ###[Up](#wrapper) Triggers

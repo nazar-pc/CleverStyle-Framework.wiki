@@ -104,9 +104,6 @@ Property with most general configuration properties. Example for newly installed
 	"multilingual": "0",
 	"db_balance": "0",
 	"maindb_for_write": "0",
-	"active_themes": [
-	"CleverStyle"
-	],
 	"active_languages": [
 		"English",
 		"Русский"

@@ -215,7 +215,6 @@ Returns array of user id, that are associated as contacts
 * email
 * email_hash
 * language
-* theme
 * timezone
 * reg_date
 * reg_ip
@@ -225,12 +224,7 @@ Returns array of user id, that are associated as contacts
 * last_login
 * last_ip
 * last_online
-* gender
-* birthday
 * avatar
-* website
-* skype
-* about
 * user_agent
 * ip
 * forwarded_for
@@ -396,7 +390,6 @@ This class has next public properties:
 * email
 * email_hash
 * language
-* theme
 * timezone
 * reg_date
 * reg_ip
@@ -406,12 +399,7 @@ This class has next public properties:
 * last_login
 * last_ip
 * last_online
-* gender
-* birthday
 * avatar
-* website
-* skype
-* about
 * user_agent
 * ip
 * forwarded_for

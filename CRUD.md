@@ -33,11 +33,11 @@ All items names should coincide with corresponding names of columns in DB table.
 Items are keys of array, values are types of keys.
 
 ```json
-[
+{
 	"id"		: "int",
 	"title"		: "text",
 	"content"	: "html"
-]
+}
 ```
 
 There are 5 types:
@@ -57,12 +57,12 @@ These two types can have 3 forms of writing:
 `{min}` and `{min}:{max}` allows to limit range of possible values
 
 ```json
-[
+{
 	"id"		: "int",
 	"user"		: "int:1",
 	"status"	: "int:0..1",
 	"score"		: "float"
-]
+}
 ```
 
 #### text, html

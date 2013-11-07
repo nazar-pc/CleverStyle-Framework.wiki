@@ -1,3 +1,5 @@
+
+
 [CleverStyle CMS 0.380 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.380_Core.phar.php) - Core without built-in components
 
 [CleverStyle CMS 0.380 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.380_Full.phar.php) - Core with all components mentioned below
@@ -19,3 +21,13 @@ Plugins:
 * [Fotorama 4.4.6-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.4.6-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
 * [TinyMCE 4.0.10-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.10-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+
+### TROUBLESHOOTING:
+
+If instead of file downloading you see some weird symbols - make right mouse click on link and choose something like "Download as...".
+
+If you get error like
+
+	Parse error: syntax error, unexpected '~' in ../../CleverStyle_CMS.phar.php on line 123
+
+This means you have old version of PHP, please upgrade to 5.4 or better to 5.5.

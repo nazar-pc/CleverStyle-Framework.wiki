@@ -1,14 +1,13 @@
+[CleverStyle CMS 0.382 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.382_Core.phar.php) - Core without built-in components
 
-
-[CleverStyle CMS 0.380 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.380_Core.phar.php) - Core without built-in components
-
-[CleverStyle CMS 0.380 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.380_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.382 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.382_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.071](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.071.phar.php) - simple blogging functionality
 * [Comments 0.021](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.021.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Disqus 1.0.1+build-2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-2.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
+* [Deferred tasks 0.1.0+build-3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.0+build-3.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Feedback 0.006](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.006.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs32](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs32.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.031](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.031.phar.php) - provides realization of OAuth 2 authorization protocol (server side)

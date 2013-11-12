@@ -28,7 +28,7 @@ All items, that are now described in model will be skipped.
 Method is for deletion of items. `$arguments` should contain only one element `id`.
 
 #### create_simple, read_simple, update_simple, delete_simple
-There 4 methods are similar to the methods above with one simple difference - they do not have `$table` and `$data_model` methods - they are expected to be a properties of class
+There 4 methods are similar to the methods above with one simple difference - they do not have `$table` and `$data_model` arguments - they are expected to be a properties of class
 
 <a id="data-model" />
 ###[Up](#wrapper) Data model

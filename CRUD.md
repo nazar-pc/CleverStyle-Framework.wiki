@@ -5,7 +5,7 @@ CRUD - special system trait, that provides create/read/update/delete methods for
 <a id="methods" />
 ###[Up](#wrapper) Methods
 
-CRUD defines next 4 obvious methods as `protected`:
+CRUD defines next 4 obvious methods and 4 additional as `protected`:
 
 * create
 * read

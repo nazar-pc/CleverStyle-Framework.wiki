@@ -11,20 +11,24 @@ CRUD defines next 4 obvious methods as `protected`:
 * read
 * update
 * delete
+* create_simple, read_simple, update_simple, delete_simple
 
-#### create($table : string, $data_model : Closure[]|string[], $arguments : array)
+#### bool|int create($table : string, $data_model : Closure[]|string[], $arguments : array)
 Method is for creation of new items. `$arguments` should contain all elements of `$data_model` except first one `id`.
 All items, that are now described in model will be skipped.
 
-#### read($table : string, $data_model : Closure[]|string[], $arguments : array)
+#### array|bool read($table : string, $data_model : Closure[]|string[], $id : int|int[])
 Method is for reading of items. `$arguments` should contain only one element `id`.
 
-#### update($table : string, $data_model : Closure[]|string[], $arguments : array)
+#### bool update($table : string, $data_model : Closure[]|string[], $arguments : array)
 Method is for updating of items. `$arguments` should contain all elements of `$data_model`.
 All items, that are now described in model will be skipped.
 
-#### delete($table : string, $data_model : Closure[]|string[], $arguments : array)
+#### bool delete($table : string, $id : int|int[])
 Method is for deletion of items. `$arguments` should contain only one element `id`.
+
+#### create_simple, read_simple, update_simple, delete_simple
+There 4 methods are similar to the methods above with one simple difference - they do not have `$table` and `$data_model` methods - they are expected to be a properties of class
 
 <a id="data-model" />
 ###[Up](#wrapper) Data model
@@ -98,7 +102,7 @@ use		cs\CRUD,
 		cs\Singleton;
 class News {
 	use	CRUD,
-		Singleton;;
+		Singleton;
 	/**
 	 * News data model
 	 */
@@ -108,24 +112,71 @@ class News {
 		'content'	=> 'html'
 	];
 	/**
+	 * Table name
+	 */
+	protected $table = '[prefix]news';
+	/**
 	 * Required because \cs\CRUD trait uses trait \cs\DB\Accessor
 	 */
 	protected cdb () {
 		return Config::instance()->module('News')->db('news');
 	}
 	function add ($title, $content) {
-		return $this->create('[prefix]news', $this->data_model, func_get_args());
+		return $this->create($this->table, $this->data_model, func_get_args());
 	}
 	function get ($id) {
-		return $this->read('[prefix]news', $this->data_model, func_get_args());
+		return $this->read($this->table, $this->data_model, $id);
 	}
 	function set ($id, $title, $content) {
-		return $this->update('[prefix]news', $this->data_model, func_get_args());
+		return $this->update($this->table, $this->data_model, func_get_args());
 	}
 	function del ($id) {
-		return $this->delete('[prefix]news', $this->data_model, func_get_args());
+		return $this->delete($this->table, $id);
 	}
 }
 ```
 
 Usually, `func_get_args()` is used for `$arguments` argument.
+
+Simpler case when using methods with `_simple` suffixes:
+
+```php
+<?php
+namespace	cs\modules\News;
+use		cs\CRUD,
+		cs\Singleton;
+class News {
+	use	CRUD,
+		Singleton;
+	/**
+	 * News data model
+	 */
+	protected $data_model = [
+		'id'		=> 'int',
+		'title'		=> 'text:255',
+		'content'	=> 'html'
+	];
+	/**
+	 * Table name
+	 */
+	protected $table = '[prefix]news';
+	/**
+	 * Required because \cs\CRUD trait uses trait \cs\DB\Accessor
+	 */
+	protected cdb () {
+		return Config::instance()->module('News')->db('news');
+	}
+	function add ($title, $content) {
+		return $this->create_simple(func_get_args());
+	}
+	function get ($id) {
+		return $this->read_simple($id);
+	}
+	function set ($id, $title, $content) {
+		return $this->update_simple(func_get_args());
+	}
+	function del ($id) {
+		return $this->delete_simple($id);
+	}
+}
+```

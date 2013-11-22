@@ -1,17 +1,17 @@
-[CleverStyle CMS 0.402 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.402_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.404 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.404_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.402 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.402_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.404 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.404_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.071](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.071.phar.php) - simple blogging functionality
-* [Comments 0.021](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.021.phar.php) - adds comments functionality to other modules
+* [Blogs 0.072](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.072.phar.php) - simple blogging functionality
+* [Comments 0.022](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.022.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-2.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.0.1+build-2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-2.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.006](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.006.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs37](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs37.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.031](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.031.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Photo gallery 0.017](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.017.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
+* [Photo gallery 0.018](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.018.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.0.0-cs2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_2.0.0-cs2.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Static pages 0.038](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.038.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 

@@ -49,4 +49,4 @@ h class doesn't defines global constants by itself, but uses some optional const
 * XHTML_TAGS_STYLE
 
 #### XHTML_TAGS_STYLE
-If this constant can be set in `config/main.php` file.
+If this constant can be set in `config/main.php`If this constant can be set in `config/main.php` file.

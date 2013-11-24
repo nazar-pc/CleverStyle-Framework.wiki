@@ -1,9 +1,9 @@
-[CleverStyle CMS 0.404 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.404_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.408 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.408_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.404 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.404_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.408 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.408_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.072](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.072.phar.php) - simple blogging functionality
+* [Blogs 0.073](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.073.phar.php) - simple blogging functionality
 * [Comments 0.022](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.022.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-2.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later

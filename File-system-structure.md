@@ -8,6 +8,7 @@
 * **config** - low level system configuration (DB connection, caching engine, etc.)
 * **core**
 	* **classes** - basic and supplementary classes
+		* **thirdparty** - third party classes
 	* **engines** - engines, subdirectories names corresponds to the names of classes, that uses them
 		* **Cache**
 		* **DB**

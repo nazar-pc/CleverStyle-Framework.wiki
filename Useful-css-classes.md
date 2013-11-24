@@ -52,7 +52,6 @@ Currently styling applies automatically to next form elements:
 * `cs-no-resize`
 * `EDITOR, SIMPLE_EDITOR`
 * `INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR`
-* `cs-info`
 * `cs-tabs`
 * `cs-dialog`
 
@@ -66,10 +65,6 @@ Applies WYSIWYG editor plugin (if any installed) to specified `textarea` in defa
 
 #### INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR
 Applies inline WYSIWYG editor plugin (if any installed) to specified element in default, simplified or simplest form.
-
-#### cs-info
-Elements with this class will obtain tooltips. Tooltip content must be stored in `data-title` or `title` attribute.
-[h PHP class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h) adds `cs-info` class automatically if `data-title` attribute is specified.
 
 #### cs-tabs
 Convert element into tabs with [UIkit](http://getuikit.com). Requires such html markup:
@@ -101,3 +96,9 @@ Converts element into modal dialog with [UIkit](http://getuikit.com). Required h
 If `.cs-dialog > *` is not present (if just plain text inside), content will be wrapped with `div` automatically.
 
 Also, if `.cs-table` or `.cs-table > *` have `title` attribute - its value will be wrapped with `h3` and putted inside dialog as its title.
+
+## Other
+* `[data-title]`
+
+#### [data-title]
+Is not class, but elements with `data-title` attribute will obtain tooltips. Tooltip content must be stored in `data-title` attribute.

@@ -118,10 +118,6 @@ Some global system objects in Frontend
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.
 * [h](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h)
- * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-methods)
- * [Tags rendering](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-tags-rendering)
- * [Special processing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-special processing)
- * [Pseudo-attributes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-pseudo-attributes)
  * [Pseudo-tags](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-pseudo-tags)
  * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#wiki-constants)
 

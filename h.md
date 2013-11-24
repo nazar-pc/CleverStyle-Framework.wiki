@@ -6,10 +6,10 @@
 ###[Up](#wrapper) Methods
 
 h class has several general-purpose methods besides other "magic":
-* url
+* prepare_url
 * level
 
-#### string url($url : string, $absolute = false : bool)
+#### string url($prepare_url : string, $absolute = false : bool)
 Adds, if necessary, slash or domain at the beginning of the url, provides correct absolute/relative url
 
 #### string level($in : string, $level = 1 : int)

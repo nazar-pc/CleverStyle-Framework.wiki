@@ -11,6 +11,7 @@ $Text	= \cs\Text::instance();
 
 `$Text` object has next public methods:
 * get()
+* search()
 * set()
 * del()
 * process()
@@ -21,6 +22,9 @@ Group - usually module name, or module name plus some section. Label - usually i
 
 #### bool|string get($database : int, $group : string, $label : string, $id = null : int|null, $auto_translation = true : bool, $store_in_cache = false : bool)
 Get text by group and label or id. In most cases it is not needed because of `$Text->process()` method.
+
+#### array[]|bool search($database : int, $group : string, $label : string, $text : string)
+Search for text regardless language.
 
 #### bool|string set($database : int, $group : string, $label : string, $text : string)
 Set text for specified group and label.

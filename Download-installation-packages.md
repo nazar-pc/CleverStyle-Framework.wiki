@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.415 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.415_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.417 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.417_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.415 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.415_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.417 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.417_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.073](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.073.phar.php) - simple blogging functionality
@@ -11,7 +11,7 @@ Modules:
 * [Feedback 0.006](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.006.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs37](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs37.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.031](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.031.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Photo gallery 0.018](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.018.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
+* [Photo gallery 0.019](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.019.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.0.0-cs2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_2.0.0-cs2.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Static pages 0.038](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.038.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 

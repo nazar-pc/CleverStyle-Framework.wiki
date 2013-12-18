@@ -7,7 +7,8 @@ Here you can find all useful information:
 ### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)
 * [Download installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Download-installation-packages)
 * [Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)
-* [Nginx config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx-config-sample)
+* [Nginx + PHP-FPM config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx+PHP-FPM-config-sample)
+* [Nginx + HHVM config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx+HHVM-config-sample)
 
 ### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure) [Backend] [dev]
 

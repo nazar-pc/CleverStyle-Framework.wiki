@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.425 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.425_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.430 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.430_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.425 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.425_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.430 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.430_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.080](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.080.phar.php) - simple blogging functionality
@@ -13,7 +13,7 @@ Modules:
 * [OAuth2 0.032](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/OAuth2_0.032.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.020](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.020.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.0.0-cs2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Plupload_2.0.0-cs2.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
-* [Static pages 0.039](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.039.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
+* [Static pages 0.040](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Static_pages_0.040.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
 * [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel

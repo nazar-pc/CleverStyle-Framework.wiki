@@ -40,9 +40,11 @@ Sample of Nginx config file for configuration Nginx + PHP-FPM on Ubuntu:
 		location ~ \.php$ {
 			return 404;
 		}
-		# Deny access to .htaccess/.htpasswd/.htpassword
-		location ~ /\.ht(access|passwd|password)$ {
-			return 404;
+		# Deny access to hidden files
+		location ~ /\. {
+			deny all;
+			access_log off;
+			log_not_found off;
 		}
 		# Deny access to directories config,core,storage/cache
 		location ~ /(config|core|storage/cache|templates) {

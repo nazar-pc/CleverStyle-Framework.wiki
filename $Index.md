@@ -264,9 +264,13 @@ Like Config::$route property, but only includes numerical items (opposite to rou
 
 `$Index` object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * ERROR_CODE
+* IN_ADMIN
 
 #### ERROR_CODE
 If defined - further processing is stopped, and specified error code will be used for error displaying to the user (for example, you can define it with 403 code if access is denied, and this is all you need).
+
+#### IN_ADMIN
+`true` if current page is administration and user is admin.
 
 <a id="triggers" />
 ###[Up](#wrapper) Triggers

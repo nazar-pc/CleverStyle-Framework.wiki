@@ -30,8 +30,10 @@ $User	= \cs\User::instance();
 * get_permissions()
 * set_permissions()
 * del_permissions_all()
+* add_groups()
 * get_groups()
 * set_groups()
+* del_groups()
 * get_session()
 * get_session_user()
 * add_session()
@@ -131,11 +133,17 @@ Set user's permissions according to the given array
 #### bool del_permissions_all($user = false : bool)
 Delete all user's permissions
 
-#### array|bool get_groups($user = false : bool|int)
-Get user groups
+#### bool add_groups($group : int|int[], $user = false : bool|int)
+Add user's groups
+
+#### bool|int[] get_groups($user = false : bool|int)
+Get user's groups
 
 #### bool set_groups($data : array, $user : bool|int)
-Set user groups
+Set user's groups
+
+#### bool del_groups($group : int|int[], $user = false : bool|int)
+Delete user's groups
 
 #### bool|string get_session()
 Returns current session id

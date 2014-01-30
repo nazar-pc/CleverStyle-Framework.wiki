@@ -1,4 +1,4 @@
-To install CleverStyle CMS you need to have installation package, which has extention **\*.phar.php**.
+To install CleverStyle CMS you have to have installation package, which has extension **\*.phar.php**.
 
 Latest build of installer may be found on [downloads page](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Download-installation-packages) of this repository or you can [prepare your own](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder) installation package.
 

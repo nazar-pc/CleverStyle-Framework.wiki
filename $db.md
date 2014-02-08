@@ -136,6 +136,31 @@ Similar to `f()` with `$array = true` and `$single_column = true`
 #### array|bool|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
 Combination of `q()` and `f()`. `$query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
 
+For example:
+```php
+<?php
+$db	= \cs\DB::instance();
+$query	= $db->qf([
+	"SELECT `id`
+	FROM `[prefix]users`
+	WHERE `login`	= '%s'
+	LIMIT %d",
+	$login,
+	1
+]);
+```
+Notice, that in this case we specify all arguments related to `$query` as array, elements of which will be used for `::q()` call.
+
+If there is only one argument - array can be omitted:
+```php
+<?php
+$db	= \cs\DB::instance();
+$query	= $db->qf(
+	"SELECT COUNT(`id`) as `count`
+	FROM `[prefix]users`"
+);
+```
+
 #### array|bool|string qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
 Combination of `q()` and `fa()`
 
@@ -150,6 +175,36 @@ Returns id of last inserted row
 
 #### bool insert($query : string, $params : array[], $join = true : bool)
 Method for simplified inserting of several rows
+
+For example:
+```php
+<?php
+$db	= \cs\DB::instance();
+$result	= $db->insert(
+	"INSERT INTO `[prefix]table`
+	(
+		`id`,
+		`value`
+	) VALUES (
+		'%s',
+		'%s'
+	)",
+	[
+		[
+			1,
+			'Value 1'
+		],
+		[
+			2,
+			'Value 2'
+		],
+		[
+			3,
+			'Value 3'
+		]
+	]
+);
+```
 
 #### int affected()
 Returns number of row affected by last query

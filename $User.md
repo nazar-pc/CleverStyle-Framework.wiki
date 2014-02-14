@@ -56,6 +56,7 @@ $User	= \cs\User::instance();
 * get_users_columns()
 * dnt()
 * get_contacts()
+* disable_memory_cache()
 
 #### bool|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : bool|int)
 Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
@@ -208,8 +209,11 @@ Returns array of users columns, available for getting of data
 #### bool dnt()
 Do not track checking
 
-#### int[] get_contacts ($user = false : bool|int)
+#### int[] get_contacts($user = false : bool|int)
 Returns array of user id, that are associated as contacts
+
+#### disable_memory_cache ()
+Disable memory cache to decrease RAM usage when working with large number of users.
 
 <a id="properties" />
 ###[Up](#wrapper) Properties

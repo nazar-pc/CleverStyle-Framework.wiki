@@ -43,3 +43,6 @@
 | \cs\Permission\All           | trait has several protected methods and is used by `cs\Group` and `cs\User` classes.                                   |
 
 **h** class is used as static, other basic classes are used as singletons
+
+Classes in `cs` namespace can be redefined without change by placing class with the same interface into namespace `cs\custom`. This means, that custom class
+can even inherit system one. Usually such classes are placed into separate files into `custom` directory, in order to be included before first usage.

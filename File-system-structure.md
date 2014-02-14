@@ -17,6 +17,7 @@
 	* **languages** - multilingual user interface translation of core and System module
 		* **aliases** - additional aliases for languages
 	* **traits** - basic traits used by system core
+* **custom** - contains files that are used for system classes customization; can be used for custom system builds; can be created manually for by components
 * **includes** - css/js/images/fonts
 	* **css**
 	* **img**

@@ -127,7 +127,7 @@ The only difference if that php files also may have suffixes of http methods lik
 Usually is used for simple api. It is included after `api/prepare.php` (just like `admin/prepare.php`, see above).
 
 #### api/index.{http_method_lowercase}.php
-May be one or several files (like `api/index.get.php`, `api/index.post.php`, `api/index.put.php`, `api/index.delete.php`) that corresponds to request with different http methods. Methods can be standartized or custom, but always lowercased.
+May be one or several files (like `api/index.get.php`, `api/index.post.php`, `api/index.put.php`, `api/index.delete.php`) that corresponds to request with different http methods. Methods can be standardized or custom, but always lowercase.
 Every is included after `api/index.php` only for its http method.
 
 #### api/prepare.php

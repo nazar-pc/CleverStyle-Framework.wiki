@@ -39,6 +39,7 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 		location ~ /storage/temp/.*\.php$ {}
 		# Deny access to all *.php files
 		location ~ \.php$ {
+			error_page 404 = /index.php;
 			return 404;
 		}
 		# Deny access to .htaccess/.htpasswd/.htpassword

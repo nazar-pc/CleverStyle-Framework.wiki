@@ -29,10 +29,12 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 			location ~ \.css {
 				add_header Content-Encoding gzip;
 				add_header Content-Type text/css;
+				add_header Cache-Control "max-age=2592000, public";
 			}
 			location ~ \.js {
 				add_header Content-Encoding gzip;
 				add_header Content-Type application/javascript;
+				add_header Cache-Control "max-age=2592000, public";
 			}
 		}
 		# Exclude files inside temp directory from next rule

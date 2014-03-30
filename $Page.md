@@ -185,46 +185,7 @@ This trigger is used for adding scripts, styles and some modifications with cont
 Is used for manual redefining of properties *user_avatar_image* and *header_info*.
 
 #### System/Page/rebuild_cache
-Is used for rebuilding of JavaScript/CSS cache. Parameters array:
-
-	[
-		'key'	=> &$key	//Reference to the key, that will be appended to all css and js files, can be changed to reflect JavaScript and CSS changes
-	]
-
-Key is generated on the base of content, to force reloading of JavaScript/CSS by browser when they where changed. Example from Blogs module:
-```php
-\cs\Trigger::instance()->register(
-	'System/Page/rebuild_cache',
-	function () {
-		if (file_exists(PCACHE.'/module.Blogs.js') && file_exists(PCACHE.'/module.Blogs.css')) {
-			return;
-		}
-		rebuild_pcache();
-	}
-);
-function rebuild_pcache (&$data = null) {
-	$key	= [];
-	file_put_contents(
-		PCACHE.'/module.Blogs.js',
-		$key[]	= gzencode(
-			file_get_contents(MODULES.'/Blogs/includes/js/general.js'),
-			9
-		),
-		LOCK_EX | FILE_BINARY
-	);
-	file_put_contents(
-		PCACHE.'/module.Blogs.css',
-		$key[]	= gzencode(
-			file_get_contents(MODULES.'/Blogs/includes/css/general.css'),
-			9
-		),
-		LOCK_EX | FILE_BINARY
-	);
-	if ($data !== null) {
-		$data['key']	.= md5(implode('', $key));
-	}
-}
-```
+Is used for rebuilding of JavaScript/CSS cache, executed after system cache generation.
 
 #### System/Page/external_sign_in_list
 Is used for integration of external login ways (for example, through social networks) into system login form. Parameters array:

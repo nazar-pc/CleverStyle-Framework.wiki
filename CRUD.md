@@ -44,11 +44,12 @@ Items are keys of array, values are types of keys.
 }
 ```
 
-There are 5 types:
+There are 6 types:
 * int
 * float
 * text
 * html
+* set
 * Closure
 
 #### int, float
@@ -79,6 +80,16 @@ These two types can have 3 forms of writing:
 `{length}` and `{length}:{ending}` allows to limit maximum possible length of string, and optionally specify ending which will be added after cutting (`...` by default).
 
 `text` and `html` are both processed by `xap()` function, but `$html` argument in first case is `text` and in second `true`.
+
+#### set
+This type allows you to enumerate all possible values, and if given argument doesn't match any of mentioned here - first specified value will be taken.
+Syntax:
+
+* set:{first value},{second value},{third value}
+
+`{first value}`, `{second value}` and `{third value}` are possible values, you can write as many of them as you need, separated with `,`.
+
+If you'll try to pass `5` here, then as it doesn't match any of mentioned - `{first value}` will be taken as default.
 
 #### Closure
 If `Closure` was specified - it will be called with single parameter and must return processed value:

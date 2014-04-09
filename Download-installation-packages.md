@@ -1,10 +1,10 @@
-[CleverStyle CMS 0.490 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.490_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.499 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.499_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.490 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.490_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.499 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.499_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.089](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.089.phar.php) - simple blogging functionality
-* [Comments 0.025](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.025.phar.php) - adds comments functionality to other modules
+* [Blogs 0.090](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.090.phar.php) - simple blogging functionality
+* [Comments 0.026](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.026.phar.php) - adds comments functionality to other modules
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-2.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.0.1+build-3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-3.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules

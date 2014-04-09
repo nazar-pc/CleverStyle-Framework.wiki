@@ -12,6 +12,10 @@ Every described below element is optional, even empty directory in `components/m
 	* index.php
 	* index.{http_method_lowercase}.php
 	* prepare.php
+* includes
+	* css
+	* js
+	* map.json
 * meta
 	* install_db
 	* uninstall_db
@@ -132,6 +136,28 @@ Every is included after `api/index.php` only for its http method.
 
 #### api/prepare.php
 First file of module, which will be called on any api request. Usually is used to make some preparation procedures. Similarly to `admin/prepare.php`.
+
+#### includes/css includes/js
+CSS/JS files in these directories will be automatically included on all pages of website, and compressed (if was chosen in configuration)
+
+#### includes/map.json
+Not all CSS/JS files need to be included on all pages of website. This file allows to specify which files and where should be included.
+This file affects compressed version of CSS/JS files, and naturally accounts components dependencies before inclusion on pages.
+
+Example:
+```json
+{
+	"admin/Blogs"	: [
+		"admin.css"
+	],
+	"Blogs"			: [
+		"general.css",
+		"general.js"
+	]
+}
+```
+
+There is no need to mention `css` and `js` directories because files location is obvious from extension.
 
 #### meta/install_db
 This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in `meta/db.json` file (see below). Files are called correspondingly to the names of database engines, supported by module with extension \*.sql, for example:

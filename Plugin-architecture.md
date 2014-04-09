@@ -1,6 +1,10 @@
 Every described below element is optional, even empty directory in **components/plugins** will be considered as plugin. You are free to use only features you need.
 
 ### File system structure of plugin
+* includes
+	* css
+	* js
+	* map.json
 * meta
 	* update
 * fs.json
@@ -10,6 +14,28 @@ Every described below element is optional, even empty directory in **components/
 * readme.html / readme.txt
 * trigger.php
 * versions.json
+
+#### includes/css includes/js
+CSS/JS files in these directories will be automatically included on all pages of website, and compressed (if was chosen in configuration)
+
+#### includes/map.json
+Not all CSS/JS files need to be included on all pages of website. This file allows to specify which files and where should be included.
+This file affects compressed version of CSS/JS files, and naturally accounts components dependencies before inclusion on pages.
+
+Example:
+```json
+{
+	"admin/Blogs"	: [
+		"admin.css"
+	],
+	"Blogs"			: [
+		"general.css",
+		"general.js"
+	]
+}
+```
+
+There is no need to mention `css` and `js` directories because files location is obvious from extension.
 
 #### meta/update
 Contains php files with names, that corresponds to versions of plugin from *versions.json* (see at the end of this article). These files are executed during updating process.

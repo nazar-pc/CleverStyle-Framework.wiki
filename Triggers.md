@@ -137,6 +137,7 @@ if (!\cs\Trigger::instance()->run_trigger(
 * System/Index/postload
 * System/general/languages/load
 * System/Page/pre_display
+* System/Page/display
 * System/Page/get_header_info
 * System/Page/rebuild_cache
 * System/Page/external_sign_in_list

@@ -81,10 +81,6 @@ Convert element into tabs with [UIkit](http://getuikit.com). Requires such html 
 
 `ul` tag for tabs is not required, it can be any element, that contains children elements with tabs titles, and is followed with container of tabs contents.
 
-If `.cs-dialog > *` is not present (if just plain text inside), content will be wrapped with `div` automatically.
-
-Also, if `.cs-table` or `.cs-table > *` have `title` attribute - its value will be wrapped with `h3` and putted inside dialog as its title.
-
 ## Other
 * `[data-title]`
 

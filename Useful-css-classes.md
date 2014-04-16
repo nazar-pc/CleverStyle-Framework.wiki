@@ -53,7 +53,6 @@ Currently styling applies automatically to next form elements:
 * `EDITOR, SIMPLE_EDITOR`
 * `INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR`
 * `cs-tabs`
-* `cs-dialog`
 
 Some of these classes are connected with (transformed by) [JavaScript helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/JavaScript-helpers) and/or with [UIkit](http://getuikit.com), so may be used with corresponding JavaScript methods and events.
 
@@ -81,17 +80,6 @@ Convert element into tabs with [UIkit](http://getuikit.com). Requires such html 
 ```
 
 `ul` tag for tabs is not required, it can be any element, that contains children elements with tabs titles, and is followed with container of tabs contents.
-
-#### cs-dialog
-Converts element into modal dialog with [UIkit](http://getuikit.com). Required html markup:
-
-```html
-<div class="cs-dialog">
-	<div>
-		Content here
-	</div>
-</div>
-```
 
 If `.cs-dialog > *` is not present (if just plain text inside), content will be wrapped with `div` automatically.
 

@@ -14,7 +14,7 @@
 * `$Class_name` - usually, variable with instance of object should have the same name as class.
 * `$class_property`
 * `true`, `false`, `null`
-* CSS ids and classes use `-` as separator instead of `_`: `cs-dialog`
+* CSS ids and classes use `-` as separator instead of `_`: `cs-left`
 
 #### Maximum Line Length
 Up to 160 symbols. More and more people have displays with high resolution, and it should not be a problem to have such length of line.
@@ -124,7 +124,7 @@ Components must create namespace inside `window.cs` namespace, for example `wind
 
 ##### CSS
 All ids and classes must start with `cs`, components must add their namespace inside:
-* `cs-dialog`
+* `cs-left`
 * `cs-blogs-post-latest`
 
 #### Classes and functions vs. plain code

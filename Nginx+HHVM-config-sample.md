@@ -62,12 +62,6 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 
 Change `example.com` and `/path/to/example.com/` to desired values.
 
-`9000` is the port on which `HHVM` was started.
-
-You can start `HHVM` in following way:
-```bash
-cd /path/to/example.com/
-hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
-```
+`9000` is default port on which `HHVM` starting.
 
 Installation in this configuration was not tested.

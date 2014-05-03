@@ -24,7 +24,7 @@ Method is for reading of items. `$arguments` should contain only one element `id
 Method is for updating of items. `$arguments` should contain all elements of `$data_model`.
 All items, that are now described in model will be skipped.
 
-#### bool delete($table : string, $id : int|int[])
+#### bool delete($table : string, $data_model : Closure[]|string[], $id : int|int[])
 Method is for deletion of items. `$arguments` should contain only one element `id`.
 
 #### create_simple, read_simple, update_simple, delete_simple

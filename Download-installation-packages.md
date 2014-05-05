@@ -1,12 +1,13 @@
-[CleverStyle CMS 0.502.5+build-516 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.502.5+build-516_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.505.1+build-526 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.505.1+build-526_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.502.5+build-516 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.502.5+build-516_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.505.1+build-526 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.505.1+build-526_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.091.0-build-91](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.091.0-build-91.phar.php) - simple blogging functionality
+* [Blogs 0.091.0+build-91](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.091.0+build-91.phar.php) - simple blogging functionality
 * [Comments 0.026](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Comments_0.026.phar.php) - adds comments functionality to other modules
+* [Content 0.6.0+build-7](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.6.0+build-7.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks
-* [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-2.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
+* [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-5.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.0.1+build-3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-3.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.008.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs40](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs40.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection

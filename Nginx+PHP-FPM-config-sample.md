@@ -25,19 +25,19 @@ Sample of Nginx config file for configuration Nginx + PHP-FPM on Ubuntu:
 		#}
 		# Add necessary headers
 		location /storage/pcache {
-			location ~ \.css {
+			location ~ \.css$ {
 				add_header Content-Encoding gzip;
 				add_header Content-Type text/css;
 				add_header Cache-Control "max-age=2592000, public";
 			}
-			location ~ \.js {
+			location ~ \.js$ {
 				add_header Content-Encoding gzip;
 				add_header Content-Type application/javascript;
 				add_header Cache-Control "max-age=2592000, public";
 			}
 		}
 		# Exclude files inside temp directory from next rule
-		location ~ /storage/temp/.*\.php$ {}
+		location ~ ^/storage/temp/.*\.php$ {}
 		# Deny access to all *.php files
 		location ~ \.php$ {
 			error_page 404 = /index.php;
@@ -50,11 +50,11 @@ Sample of Nginx config file for configuration Nginx + PHP-FPM on Ubuntu:
 			log_not_found off;
 		}
 		# Deny access to directories config,core,storage/cache
-		location ~ /(config|core|storage/cache|templates) {
+		location ~ ^/(config|core|storage/cache|templates) {
 			return 404;
 		}
 		# Deny access to *.json,*.html,*.txt files inside components directory
-		location ~ /components/.*\.(json|html|txt) {
+		location ~ ^/components/.*\.(json|html|txt)$ {
 			return 404;
 		}
 	}

@@ -22,6 +22,10 @@ Plugins:
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
 * [TinyMCE 4.0.20-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.20-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
+Themes:
+* [DarkEnergy](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.0.1+build-2.phar.php) - Dark theme used on CleverStyle.org
+* [Tenebris](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_0.1.2+build-3.phar.php) - Another dark theme designed by Dmitry Kirsanov
+
 ### TROUBLESHOOTING:
 
 If instead of file downloading you see some weird symbols - make right mouse click on link and choose something like "Download as...".

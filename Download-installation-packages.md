@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.508.1+build-537 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.508.1+build-537_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.509.0+build-538 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.509.0+build-538_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.508.1+build-537 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.508.1+build-537_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.509.0+build-538 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.509.0+build-538_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.091.0+build-91](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Blogs_0.091.0+build-91.phar.php) - simple blogging functionality
@@ -10,7 +10,7 @@ Modules:
 * [Deferred tasks 0.1.2+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Deferred_tasks_0.1.2+build-5.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.0.1+build-3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Disqus_1.0.1+build-3.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.008.phar.php) - simple feedback module, sends message to admin's email
-* [HybridAuth 2.1.1-cs40](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/HybridAuth_2.1.1-cs40.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
+* [HybridAuth 2.1.1-cs42](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.1.1-cs42.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.034.0+build-35](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.034.0+build-35.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.026.0](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Photo_gallery_0.026.0.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.1-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.1-cs4.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
@@ -20,7 +20,7 @@ Plugins:
 * [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel
 * [Fotorama 4.5.1-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/Fotorama_4.5.1-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
-* [TinyMCE 4.0.20-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/TinyMCE_4.0.20-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+* [TinyMCE 4.0.20-cs2](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.0.20-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:
 * [DarkEnergy](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.0.1+build-2.phar.php) - Dark theme used on CleverStyle.org

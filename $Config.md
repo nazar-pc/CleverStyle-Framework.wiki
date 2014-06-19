@@ -180,10 +180,6 @@ Property with most general configuration properties. Example for newly installed
 	],
 	"simple_admin_mode": "1",
 	"cookie_sync": "1",
-	"auto_translation": "0",
-	"auto_translation_engine": {
-		"name": ""
-	},
 	"default_module": "System",
 	"footer_text": "",
 	"show_footer_info": "1",

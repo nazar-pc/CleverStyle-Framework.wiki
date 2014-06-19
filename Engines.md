@@ -2,9 +2,8 @@ Engines are of several types:
 * Cache
 * DB
 * Storage
-* Text
 
-They are created to provide simple unified interfaces for working with different Cache/DataBase/Storage/Translation types.
+They are created to provide simple unified interfaces for working with different Cache/DataBase/Storage types.
 
 For example if you want to get some item from cache you can just write:
 ```php

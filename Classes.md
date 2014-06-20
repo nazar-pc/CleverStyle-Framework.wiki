@@ -9,7 +9,6 @@
 | \cs\Core                     | low level system configuration, provides encryption, sending API requests                                              |
 | \cs\DB                       | Databases interface                                                                                                    |
 | \cs\DB\Accessor              | abstract class, is used for simplifying work with db                                                                   |
-| \cs\Error                    | processes occurred errors, supports errors logging                                                                     |
 | \cs\Group                    | all work with groups                                                                                                   |
 | h                            | interface for html generation (inherits everything from `h\Base` class)                                                |
 | h\Base                       | inherits basic functionality from `nazarpc\BananaHTML` and customizes it for CleverStyle CMS                           |

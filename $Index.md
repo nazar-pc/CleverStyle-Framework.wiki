@@ -14,6 +14,7 @@ $Index	= \cs\Index::instance();
 * apply()
 * cancel()
 * content()
+* in_admin()
 * __finish()
 
 #### bool save($result = null : bool|null)
@@ -30,6 +31,9 @@ Is used to display cancel message, if `$system = true`, will also run `$Config->
 #### cs\Index content($add : string, $level = false : bool|int)
 Is used to add content on page, uses another level of abstraction, than `$Page->comment()` (for instance, automatically adds form if configured).
 Step-wise code indentation levels may be added with the help of `$level` parameter by specifying of integer number with indentation level.
+
+#### bool in_admin()
+Whether current page is administration and user is admin
 
 #### __finish()
 Is called automatically before destruction, runs execution of modules, plugins, blocks execution, menus generation and others important actions.

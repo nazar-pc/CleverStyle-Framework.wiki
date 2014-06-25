@@ -14,7 +14,7 @@ Modules:
 * [OAuth2 0.035.1+build-39](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.035.1+build-39.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.027.4+build-32](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.027.4+build-32.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.1-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.1-cs4.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
-* [Static pages 0.043.2+build-45](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.043.2+build-45.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
+* [Static pages 0.043.3+build-46](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.043.3+build-46.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
 * [Admin default theme 0.005](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Admin_default_theme_0.005.phar.php) - Forces default CleverStyle theme in all administration pages, that is helpful, because there is no need to adapt custom theme for admin panel

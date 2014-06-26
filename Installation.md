@@ -13,3 +13,13 @@ For example:
 * That's it! You have installed CleverStyle CMS
 
 If you are using Nginx - here is [Nginx config sample](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Nginx-config-sample) with necessary configuration for installation and usage.
+
+### TROUBLESHOOTING:
+
+If after successful installation you go to website and get *Internal Server Error* - most likely you have disabled "rewrite" module in Apache2 web-server.
+
+On Ubuntu you can enable it by typing in terminal:
+```bash
+sudo a2enmod rewrite
+```
+If you are using shared hosting - ask support to enable `rewrite` module.

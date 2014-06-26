@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.524.5+build-571 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.524.5+build-571_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.525.0+build-573 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.525.0+build-573_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.524.5+build-571 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.524.5+build-571_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.525.0+build-573 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.525.0+build-573_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.092.3+build-97](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.092.3+build-97.phar.php) - simple blogging functionality
@@ -12,7 +12,7 @@ Modules:
 * [Feedback 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Feedback_0.008.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs44](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.1.1-cs44.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.035.1+build-39](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.035.1+build-39.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Photo gallery 0.027.4+build-32](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.027.4+build-32.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
+* [Photo gallery 0.028.0+build-33](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.028.0+build-33.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.1-cs4](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.1-cs4.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Static pages 0.043.3+build-46](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.043.3+build-46.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 

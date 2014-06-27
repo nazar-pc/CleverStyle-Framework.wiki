@@ -3,7 +3,7 @@
 [CleverStyle CMS 0.525.0+build-573 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.525.0+build-573_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.092.3+build-97](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.092.3+build-97.phar.php) - simple blogging functionality
+* [Blogs 0.094.1+build-100](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.094.1+build-100.phar.php) - simple blogging functionality
 * [Comments 0.026.1+build-27](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.026.1+build-27.phar.php) - adds comments functionality to other modules
 * [Content 0.8.1+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.8.1+build-10.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/Cron_0.008.phar.php) - provides GUI for crontab, scheduled tasks

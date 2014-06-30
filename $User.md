@@ -6,8 +6,8 @@ $User	= \cs\User::instance();
 
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers) [\cs\User\Properties class](#properties-class)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$User` object has next public methods:
 * get()
@@ -215,8 +215,8 @@ Returns array of user id, that are associated as contacts
 #### disable_memory_cache ()
 Disable memory cache to decrease RAM usage when working with large number of users.
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `$User` object has next public properties:
 * id
@@ -244,8 +244,8 @@ Disable memory cache to decrease RAM usage when working with large number of use
 
 All properties are accessed through "magic" methods. Every property have PhpDoc section, so, type and format you can see there. All properties have simple scalar values.
 
-<a id="constants" />
-###[Up](#wrapper) Constants
+<a name="constants" />
+###[Up](#) Constants
 
 `User` class has several constants:
 * GUEST_ID
@@ -281,8 +281,8 @@ Status of inactive user
 #### STATUS_NOT_ACTIVATED
 Status of not activated user
 
-<a id="triggers" />
-###[Up](#wrapper) Triggers
+<a name="triggers" />
+###[Up](#) Triggers
 
 `$User` object supports next triggers:
 * System/User/construct/before
@@ -377,8 +377,8 @@ Trigger is running before deleting of all sessions. Parameters array:
 		'id'	=> user_id
 	]
 
-<a id="properties-class" />
-###[Up](#wrapper) \cs\User\Properties class
+<a name="properties-class" />
+###[Up](#) \cs\User\Properties class
 
 This is abstract class, that is used for simplified access for various information about particular user.
 

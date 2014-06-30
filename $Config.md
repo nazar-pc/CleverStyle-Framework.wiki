@@ -7,8 +7,8 @@ This object allow to get configuration of any module/plugin/block, and also gene
 
 ### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers) [\cs\Config\Module_Properties class](#module-properties-class)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Config` object has next public methods:
 * base_url()
@@ -70,8 +70,8 @@ Is used by system module, updates list of installed themes and their color schem
 #### \cs\Config\Module_Properties module($module_name : string)
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class `\cs\Config\Module_Properties`.
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `$Config` object has next public properties (they are not defined directly, but accessed through magic methods):
 
@@ -435,8 +435,8 @@ Property contains array with information about type of protocol (http/https), ho
 #### can_be_admin
 Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).
 
-<a id="constants" />
-###[Up](#wrapper) Constants
+<a name="constants" />
+###[Up](#) Constants
 
 At creation `$Config` object defines several global constants:
 * ADMIN
@@ -456,8 +456,8 @@ If true - current page is home page.
 #### MODULE
 Constant contains name of module, that corresponds to current page.
 
-<a id="triggers" />
-###[Up](#wrapper) Triggers
+<a name="triggers" />
+###[Up](#) Triggers
 
 *$Config* object supports next triggers:
 * System/Config/routing_replace
@@ -485,8 +485,8 @@ Real example, allows to open module by localized module name in url:
 #### System/Config/pre_routing_replace
 Completely similar to *System/Config/routing_replace*, but executes earlier, and is used for special cases with highest priority.
 
-<a id="module-properties-class" />
-###[Up](#wrapper) \cs\Config\Module_Properties class
+<a name="module-properties-class" />
+###[Up](#) \cs\Config\Module_Properties class
 
 This class has next public methods:
 * get()

@@ -2,8 +2,8 @@ CRUD - special system trait, that provides create/read/update/delete methods for
 
 ### [Methods](#methods) [Data model](#data-model) [Example](#example)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 CRUD defines next 4 obvious methods and 4 additional as `protected`:
 
@@ -30,8 +30,8 @@ Method is for deletion of items. `$arguments` should contain only one element `i
 #### create_simple, read_simple, update_simple, delete_simple
 There 4 methods are similar to the methods above with one simple difference - they do not have `$table` and `$data_model` arguments - they are expected to be a properties of class
 
-<a id="data-model" />
-###[Up](#wrapper) Data model
+<a name="data-model" />
+###[Up](#) Data model
 Data model is an array with first required item `id` (which corresponds to `id` autoincrement column in DB table) and one or more other items.
 All items names should coincide with corresponding names of columns in DB table.
 Items are keys of array, values are types of keys.
@@ -103,8 +103,8 @@ function ($string) {
 
 This allows to provide custom, more complex processing of input data.
 
-<a id="example" />
-###[Up](#wrapper) Example
+<a name="example" />
+###[Up](#) Example
 
 ```php
 <?php

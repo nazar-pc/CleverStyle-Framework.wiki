@@ -6,8 +6,8 @@ $Mail	= \cs\Mail::instance();
 
 ### [Methods](#methods)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Mail` object has only one public method:
 * send_to()

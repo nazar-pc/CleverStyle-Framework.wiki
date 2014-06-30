@@ -6,8 +6,8 @@ $Group	= \cs\Group::instance();
 
 ### [Methods](#methods) [Triggers](#triggers)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Group` object has next public methods:
 * add()
@@ -43,8 +43,8 @@ Set group permissions
 #### bool del_permissions_all($group : int)
 Delete all permissions of specified group
 
-<a id="triggers" />
-###[Up](#wrapper) Triggers
+<a name="triggers" />
+###[Up](#) Triggers
 
 `$Group` object supports next triggers:
 * System/Group/Group/add

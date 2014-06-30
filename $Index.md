@@ -6,8 +6,8 @@ $Index	= \cs\Index::instance();
 
 ### [Methods](#methods) [Properties](#properties) [Triggers](#triggers)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Index` object has next public methods:
 * save()
@@ -38,8 +38,8 @@ Whether current page is administration and user is admin
 #### __finish()
 Is called automatically before destruction, runs execution of modules, plugins, blocks execution, menus generation and others important actions.
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `$Index` object has next public properties:
 
@@ -263,8 +263,8 @@ Like Config::$route property, but excludes numerical items
 #### route_ids
 Like Config::$route property, but only includes numerical items (opposite to route_path property)
 
-<a id="triggers" />
-###[Up](#wrapper) Triggers
+<a name="triggers" />
+###[Up](#) Triggers
 
 `$Index` object supports next triggers:
 * System/Index/block_render

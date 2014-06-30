@@ -6,8 +6,8 @@ $Key	= \cs\Key::instance();
 
 ### [Methods](#methods)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 *$Key* object has next public methods:
 * add()

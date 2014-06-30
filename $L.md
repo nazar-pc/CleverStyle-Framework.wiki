@@ -8,8 +8,8 @@ $L	= \cs\Language::instance();
 
 ### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Constants](#constants) [Triggers](#triggers) [\cs\Language\Prefix class](#prefix-class)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$L` object has next public methods:
 * init()
@@ -76,8 +76,8 @@ Converts date (only date as for now) obtained with *date()* PHP function to loca
 #### bool change($language : string)
 Method for language changing (usually is called by system automatically, and set language to user specific).
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `$L` object has next public properties:
 
@@ -132,16 +132,16 @@ Short format of date for `date()` PHP function
 #### _time
 Short format of time for `date()` PHP function
 
-<a id="interfaces" />
-###[Up](#wrapper) Interfaces
+<a name="interfaces" />
+###[Up](#) Interfaces
 
 * JsonSerializable
 
 #### JsonSerializable
 Object implements `JsonSerializable` interface and allows getting of all translations of current language in JSON format (it is used by system in order to have access to translations in JavaScript).
 
-<a id="constants" />
-###[Up](#wrapper) Constants
+<a name="constants" />
+###[Up](#) Constants
 
 `$L` object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * FIXED_LANGUAGE
@@ -149,8 +149,8 @@ Object implements `JsonSerializable` interface and allows getting of all transla
 #### FIXED_LANGUAGE
 If defined as true - `$L->change()` method will work only once, and language will be as it is set in basic configuration in *config/main.json* file.
 
-<a id="triggers" />
-###[Up](#wrapper) Triggers
+<a name="triggers" />
+###[Up](#) Triggers
 
 `$L` object supports only one trigger:
 * System/general/languages/load
@@ -166,8 +166,8 @@ This trigger is running at language changing to allow third-party components add
 	]
 is set as parameter for trigger, all necessary language and locale aspects are given with trigger to determine exact translation.
 
-<a id="prefix-class" />
-###[Up](#wrapper) \cs\Language\Prefix class
+<a name="prefix-class" />
+###[Up](#) \cs\Language\Prefix class
 
 This class is used for simplified work with languages, when using common prefix.
 It includes methods for getting of translations just like `cs\Language` class, but automatically adds prefix specified in constructor to every item.

@@ -8,8 +8,8 @@ This object allow to get store/get/delete any number, string or array value in c
 
 ### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\Prefix class](#prefix-class)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Cache` object has next public methods:
 * init()
@@ -82,8 +82,8 @@ Also, if you will try to delete item, that may be considered as directory, for e
 
 This will delete directory, and all subdirectories with items inside.
 
-<a id="engines" />
-###[Up](#wrapper) Engines
+<a name="engines" />
+###[Up](#) Engines
 
 Cache system is based on engines. They may be different, but provides the same external interface.
 
@@ -98,8 +98,8 @@ First uses APC (Alternative PHP Cache) as storage for cache values, actually it 
 FileSystem is fastest and most stable cache engine, and it is recommended for production usage as for now.
 
 
-<a id="examples" />
-###[Up](#wrapper) Examples
+<a name="examples" />
+###[Up](#) Examples
 
 ```php
 <?php
@@ -115,8 +115,8 @@ $Cache->del('dir/item1');
 unset($Cache->dir);
 ```
 
-<a id="prefix-class" />
-###[Up](#wrapper) \cs\Cache\Prefix class
+<a name="prefix-class" />
+###[Up](#) \cs\Cache\Prefix class
 
 This class is used for simplified work with cache, when using common prefix.
 It includes methods for getting/setting/deletion of cache items just like `cs\Cache` class, but automatically adds prefix specified in constructor to every item.

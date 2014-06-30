@@ -4,8 +4,8 @@ It is based on [BananaHTML](https://github.com/nazar-pc/BananaHTML), so you can 
 
 ### [Pseudo-tags](#pseudo-tags) [Constants](#constants)
 
-<a id="pseudo-tags" />
-###[Up](#wrapper) Pseudo tags
+<a name="pseudo-tags" />
+###[Up](#) Pseudo tags
 
 Such tags in fact are shortcuts for more complicated specific structures:
 * icon
@@ -42,8 +42,8 @@ results
 ```
 Where *Section path* from `$L->section_path` and *Section path info* from `$L->section_path_info`.
 
-<a id="constants" />
-###[Up](#wrapper) Constants
+<a name="constants" />
+###[Up](#) Constants
 
 h class doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
 * XHTML_TAGS_STYLE

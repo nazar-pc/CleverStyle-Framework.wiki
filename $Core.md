@@ -8,8 +8,8 @@ Object provides loading of base system configuration, API requests sending.
 
 ### [Methods](#methods) [Constants](#constants)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Core` object has next public methods:
 * get()
@@ -44,8 +44,8 @@ $Core	= \cs\Core::instance();
 $Core->api_request('System/admin/cache/clean_pcache/api');
 ```
 
-<a id="constants" />
-###[Up](#wrapper) Constants
+<a name="constants" />
+###[Up](#) Constants
 
 At creation `$Core` object defines several global constants:
 * DOMAIN

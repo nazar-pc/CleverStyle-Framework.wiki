@@ -6,8 +6,8 @@ $Permission	= \cs\Permission::instance();
 
 ### [Methods](#methods) [\cs\Permission\All trait](#all-trait)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Permission` object has next public methods:
 * add()
@@ -31,7 +31,7 @@ Deletion of permission or array of permissions
 #### array get_all()
 Returns array of all permissions grouped by permissions groups
 
-<a id="all-trait" />
-###[Up](#wrapper) \cs\Permission\All
+<a name="all-trait" />
+###[Up](#) \cs\Permission\All
 
 This trait has several protected methods and is used by `cs\Group` and `cs\User` classes. Usually there is no need to use it somewhere else.

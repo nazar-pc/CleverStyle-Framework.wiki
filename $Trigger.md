@@ -6,8 +6,8 @@ $Trigger	= \cs\Trigger::instance();
 
 ### [Methods](#methods)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$Trigger` object has next public methods:
 * register()

@@ -6,8 +6,8 @@ $Storage	= \cs\Storage::instance();
 
 ### [Methods](#methods) [\cs\Storage\\_Abstract class](#abstract-class)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 *$Storage* object has next public methods:
 * storage()
@@ -37,8 +37,8 @@ Is used for getting of successful and failed connections.
 #### bool test($data : array|string)
 Is used for testing of connections.
 
-<a id="abstract-class" />
-###[Up](#wrapper) \cs\Storage\\_Abstract class
+<a name="abstract-class" />
+###[Up](#) \cs\Storage\\_Abstract class
 
 This is abstract class is used as base for storage engine classes. It is described here because it shows major methods of storage abstraction.
 

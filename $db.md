@@ -6,8 +6,8 @@ $db	= \cs\DB::instance();
 
 ### [Methods](#methods) [Properties](#properties) [\cs\DB\\_Abstract class](#abstract-class) [\cs\DB\Accessor class](#accessor-trait)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `$db` object has next public methods:
 * db()
@@ -49,8 +49,8 @@ Is used for getting of successful, failed and mirror connections.
 #### bool test($data : array|string)
 Is used for testing of connections.
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `$db` object has next public properties:
 
@@ -63,8 +63,8 @@ Total number of queries performed to all databases.
 #### time
 Time taken to perform all queries to all databases.
 
-<a id="abstract-class" />
-###[Up](#wrapper) \cs\DB\\_Abstract class
+<a name="abstract-class" />
+###[Up](#) \cs\DB\\_Abstract class
 
 This is abstract class is used as base for database engine classes. It is described here because it shows major methods of database abstraction.
 
@@ -251,8 +251,8 @@ Total working time (including connection, queries execution and other delays)
 #### int connecting_time()
 Connecting time
 
-<a id="accessor-trait" />
-###[Up](#wrapper) \cs\DB\Accessor trait
+<a name="accessor-trait" />
+###[Up](#) \cs\DB\Accessor trait
 
 This is trait, that is used by other classes in order to simplify work with database.
 

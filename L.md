@@ -9,8 +9,8 @@ Object contains is similar to [$L](https://github.com/nazar-pc/CleverStyle-CMS/w
 
 ### [Methods](#methods) [Properties](#properties)
 
-<a id="methods" />
-###[Up](#wrapper) Methods
+<a name="methods" />
+###[Up](#) Methods
 
 `L` object has next public methods:
 * get()
@@ -51,8 +51,8 @@ L.hello('my friend')
 
 This way is more natural. You can specify as much arguments as you need.
 
-<a id="properties" />
-###[Up](#wrapper) Properties
+<a name="properties" />
+###[Up](#) Properties
 
 `L` object has next public properties:
 

@@ -1,13 +1,13 @@
-<a id="up" />
+<a name="up" />
 Trigger - special feature of CleverStyle CMS, that allows to change behaviour of some system processes, or react on them.
 
-### [Naming](#naming) [Registration](#registration) [Running](#running) [System triggers](#system_triggers)
+### [Naming](#naming) [Registration](#registration) [Running](#running) [System triggers](#system-triggers)
 
 General workflow:
 * trigger is registered somewhere in code (even several times)
 * trigger is runned from another place
 
-<a id="naming" />
+<a name="naming" />
 ###[Up](#up) Triggers naming
 
 All triggers are named like paths in file system (sometimes it corresponds to the page, on which this trigger is called), this allows to determine easily for what purpose by what component of system this trigger is used:
@@ -31,7 +31,7 @@ It is a good practice to put into file, that runns trigger such comment section:
 	 *  ]</code>
 	 */
 
-<a id="registration" />
+<a name="registration" />
 ###[Up](#up) Registration of trigger
 
 Triggers are registered with help of method `Trigger::instance()->register()`. Method accepts 3 parameters: first - trigger name, second - closure, that will be called at trigger running, third - allows to replace already registered closures for specified trigger.
@@ -73,7 +73,7 @@ Parameter `$data` in closure is used to put some addition information of context
 ```
 In this case, `$data['name']` contains name of installable module, and module can perform some additional operations when it installs, for example, set default configuration parameters.
 
-<a id="running" />
+<a name="running" />
 ###[Up](#up) Running of trigger
 
 Triggers running is performed by method `Trigger::instance()->run()`, and it is quite simple too:
@@ -107,7 +107,7 @@ if (!\cs\Trigger::instance()->run_trigger(
 ```
 `\cs\Trigget->run()` returns `false` only if closure returns boolean `false`, otherwise `true` will be returned. Also, if there are several closures, that registered to the same trigger, and one of them returns `false` - next closures will not be running.
 
-<a id="system_triggers" />
+<a name="system-triggers" />
 ###[Up](#up) List of system triggers
 
 * System/robots.txt

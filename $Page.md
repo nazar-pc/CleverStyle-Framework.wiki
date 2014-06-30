@@ -47,7 +47,7 @@ Display notice message on the top of page.
 Display warning message on the top of page.
 
 #### error($custom_text = null : null|string, $json = false : bool)
-Is used to display error page, and stop further execution, if constant *ERROR_CODE* is defined - value will be used as HTTP error code, otherwise *500* assumed.
+Is used to display error page, and stop further execution, if error code was given with `error_code()` function - that value will be used as HTTP error code, otherwise *500* assumed.
 
 #### cs\Page canonical_url($url : string)
 Is used for manual specifying of canonical url of page.

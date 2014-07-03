@@ -65,7 +65,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * init_auto
 * generate_auto
 * title_auto
-* stop
 * route_path
 * route_ids
 
@@ -253,9 +252,6 @@ Boolean, allows to control generation (module page generation, menus rendering, 
 
 #### title_auto
 Boolean, allows to control automatic title generation, `true` by default.
-
-#### stop
-Boolean, gives the ability to stop further processing, `false` by default.
 
 #### route_path
 Like Config::$route property, but excludes numerical items

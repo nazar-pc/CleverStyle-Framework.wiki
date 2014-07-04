@@ -5,7 +5,7 @@
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
-### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers) [\cs\Config\Module_Properties class](#module-properties-class)
+### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\Config\Module_Properties class](#module-properties-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -434,27 +434,6 @@ Property contains array with information about type of protocol (http/https), ho
 
 #### can_be_admin
 Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).
-
-<a name="constants" />
-###[Up](#) Constants
-
-At creation `$Config` object defines several global constants:
-* ADMIN
-* API
-* HOME
-* MODULE
-
-#### ADMIN
-If constant is true - this is admin section.
-
-#### API
-If constant is true - this is api section.
-
-#### HOME
-If true - current page is home page.
-
-#### MODULE
-Constant contains name of module, that corresponds to current page.
 
 <a name="triggers" />
 ###[Up](#) Triggers

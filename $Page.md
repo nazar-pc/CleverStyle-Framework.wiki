@@ -19,8 +19,10 @@ $Page	= \cs\Page::instance();
 * canonical_url()
 * json()
 * css()
+* html()
 * js()
 * css_includes_processing()
+* html_includes_processing()
 * link()
 * atom()
 * rss()
@@ -68,8 +70,34 @@ $Page->css(
 );
 ```
 
+#### cs\Page html($add : string|string[], $mode = 'file' : string)
+Is used to add css to page, can add links to css files and add inline css styles:
+```php
+<?php
+$Page	= \cs\Page::instance();
+$Page->html(
+	'themes/CleverStyle/html/general.html'
+);
+```
+
+#### cs\Page js($add : string|string[], $mode = 'file' : string)
+Is used to add css to page, can add links to css files and add inline css styles:
+```php
+<?php
+$Page	= \cs\Page::instance();
+$Page->js(
+	'themes/CleverStyle/js/general.js'
+)->js(
+	'var test_var = "value";',
+	'code'
+);
+```
+
 #### cs\Page css_includes_processing(&$data : string, $file : string)
 Is used to process css files and embed css imports, images, fonts into one resulting css file. It is used to minimize number of requests to server, also, resulting file may be compressed with gzip.
+
+#### cs\Page html_includes_processing(&$data : string, $file : string, $base_filename_without_extension : string)
+Is used to process html files with Web Components and analyses file for scripts and styles, combines them into resulting files in order to optimize loading process.
 
 #### cs\Page link($data : array)
 Is used for adding `<link>` tags.

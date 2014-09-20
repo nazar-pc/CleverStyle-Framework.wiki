@@ -23,3 +23,12 @@ On Ubuntu you can enable it by typing in terminal:
 sudo a2enmod rewrite
 ```
 If you are using shared hosting - ask support to enable `rewrite` module.
+
+If after installation you see page without styles and JavaScript not working (page looks broken and sign in doesn't work) most likely you are using Apache2 and have in virtual host such line:
+```
+AllowOverride None
+```
+To get system working allow CleverStyle CMS override some parameter by changing above line to:
+```
+AllowOverride All
+```

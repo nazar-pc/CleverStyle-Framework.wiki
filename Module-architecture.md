@@ -35,6 +35,7 @@ Every described below element is optional, even empty directory in `components/m
 #### admin/index.json
 Describes module routing for administration pages. May have:
 * one level
+
 	```json
 	[
 		"latest_posts",
@@ -46,7 +47,9 @@ Describes module routing for administration pages. May have:
 		"drafts"
 	]
 	```
+
 * two levels
+
 	```json
 	{
 		"general"	: [
@@ -66,7 +69,9 @@ Describes module routing for administration pages. May have:
 		]
 	}
 	```
+
 * mixed
+
 	```json
 	{
 		"blank"		: [],
@@ -79,6 +84,7 @@ Describes module routing for administration pages. May have:
 		"robots.txt"	: []
 	}
 	```
+
 For example, if module name is *System* (real example), then url's will look as following:
 * System/admin/general/site_info
 * System/admin/general/system

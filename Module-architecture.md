@@ -226,6 +226,9 @@ Where 1.0.2 - module version from `versions.json` file.
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.
 
+#### index.json
+The same as `admin/index.json`
+
 #### index.php
 Usually is used for simple pages. It is included after `prepare.php` (just like `admin/prepare.php`, see below).
 

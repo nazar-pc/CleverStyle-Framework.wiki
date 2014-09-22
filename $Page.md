@@ -4,7 +4,7 @@
 $Page	= \cs\Page::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers)
+### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\Page\Includes_processing class](#includes-processing-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -21,8 +21,6 @@ $Page	= \cs\Page::instance();
 * css()
 * html()
 * js()
-* css_includes_processing()
-* html_includes_processing()
 * link()
 * atom()
 * rss()
@@ -92,12 +90,6 @@ $Page->js(
 	'code'
 );
 ```
-
-#### cs\Page css_includes_processing(&$data : string, $file : string)
-Is used to process css files and embed css imports, images, fonts into one resulting css file. It is used to minimize number of requests to server, also, resulting file may be compressed with gzip.
-
-#### cs\Page html_includes_processing(&$data : string, $file : string, $base_filename_without_extension : string)
-Is used to process html files with Web Components and analyses file for scripts and styles, combines them into resulting files in order to optimize loading process.
 
 #### cs\Page link($data : array)
 Is used for adding `<link>` tags.
@@ -286,3 +278,18 @@ Is used for integration of external login ways (for example, through social netw
 	}
 );
 ```
+
+<a name="includes-processing-class" />
+###[Up](#) \cs\Page\Includes_processing class
+Class includes few methods used for processing CSS and HTML files before putting into cache. Is used by `cs\Page` and most of times there is no need to use it manually.
+
+This class has next public static methods:
+* css()
+* html()
+
+#### string css($data : string, $file : string)
+Is used to process css files and embed css imports, images, fonts into one resulting css file. It is used to minimize number of requests to server, also, resulting file may be compressed with gzip.
+
+#### string html($data : string, $file : string, $base_filename : string, $destination : bool|string)
+Is used to process html files with Web Components and analyses file for scripts and styles, combines them into resulting files in order to optimize loading process.
+Optionally vulcanization can be used.

@@ -3,6 +3,7 @@ Every described below element is optional, even empty directory in **components/
 ### File system structure of plugin
 * includes
 	* css
+	* html
 	* js
 	* map.json
 * meta
@@ -15,12 +16,12 @@ Every described below element is optional, even empty directory in **components/
 * trigger.php
 * versions.json
 
-#### includes/css includes/js
-CSS/JS files in these directories will be automatically included on all pages of website, and compressed (if was chosen in configuration)
+#### includes/css includes/html includes/js
+CSS/Web Components (Polymer elements)/JS files in these directories will be automatically included on necessary pages of website (including dependencies between components), and compressed (if was chosen in configuration)
 
 #### includes/map.json
-Not all CSS/JS files need to be included on all pages of website. This file allows to specify which files and where should be included.
-This file affects compressed version of CSS/JS files, and naturally accounts components dependencies before inclusion on pages.
+Not all CSS/HTML/JS files need to be included on all pages of website. This file allows to specify which files and where should be included.
+This file affects compressed version of CSS/HTML/JS files, and naturally accounts components dependencies before inclusion on pages.
 
 Example:
 ```json
@@ -30,12 +31,15 @@ Example:
 	],
 	"Blogs"			: [
 		"general.css",
-		"general.js"
+		"general.js",
+		"my-component/index.html"
 	]
 }
 ```
 
-There is no need to mention `css` and `js` directories because files location is obvious from extension.
+There is no need to mention `css`, `html` and `js` directories because files location is obvious from extension.
+
+Please, note, that also there is no need to mention css and JS files in `html` directory that are used by Web Components (Polymer elements), since they will be included automatically.
 
 #### meta/update
 Contains php files with names, that corresponds to versions of plugin from *versions.json* (see at the end of this article). These files are executed during updating process.

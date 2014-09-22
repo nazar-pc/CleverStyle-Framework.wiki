@@ -18,8 +18,9 @@
 		* **aliases** - additional aliases for languages
 	* **traits** - basic traits used by system core
 * **custom** - contains files that are used for system classes customization; can be used for custom system builds; can be created manually for by components
-* **includes** - css/js/images/fonts
+* **includes** - css/web components/js/images/fonts
 	* **css**
+	* **html**
 	* **img**
 	* **js**
 * **install** [dev] - installation instruments

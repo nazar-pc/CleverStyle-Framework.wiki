@@ -501,7 +501,7 @@ $module_conf->get('posts_per_page', 10);
 
 $module_conf->posts_per_page	= 10;
 
-// Set several parameters together
+// Set several parameters at once
 $module_conf->set(
 	'pests_per_page'	=> 10,
 	'alow_comments'		=> 1,

@@ -50,7 +50,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * main_menu
 * main_sub_menu
 * main_menu_more
-* savefile
 * form
 * file_upload
 * form_attributes
@@ -205,9 +204,6 @@ May contain array (generated automatically or customized by components) of data 
   ]
 ]
 ```
-
-#### savefile
-String name of save file for admin pages. Default value is *save*
 
 #### form
 Whether or not wrap content in form tag. By default `false` for all pages excluding admin.

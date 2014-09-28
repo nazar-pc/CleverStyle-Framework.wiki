@@ -69,7 +69,7 @@ $Page->css(
 ```
 
 #### cs\Page html($add : string|string[], $mode = 'file' : string)
-Is used to add css to page, can add links to css files and add inline css styles:
+Is used to add Web Component (Polymer elements) to page, can add links to html files and add inline html code:
 ```php
 <?php
 $Page	= \cs\Page::instance();
@@ -79,7 +79,7 @@ $Page->html(
 ```
 
 #### cs\Page js($add : string|string[], $mode = 'file' : string)
-Is used to add css to page, can add links to css files and add inline css styles:
+Is used to add js to page, can add links to js files and add inline js code:
 ```php
 <?php
 $Page	= \cs\Page::instance();

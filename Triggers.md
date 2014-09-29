@@ -126,12 +126,12 @@ if (!\cs\Trigger::instance()->run_trigger(
 * admin/System/components/modules/storage/process
 * admin/System/components/plugins/enable
 * admin/System/components/plugins/disable
+* admin/System/Menu
 * System/profile/info
 * System/profile/settings
 * System/Config/pre_routing_replace
 * System/Config/routing_replace
 * System/Index/block_render
-* System/Index/mainmenu
 * System/Index/construct
 * System/Index/preload
 * System/Index/postload

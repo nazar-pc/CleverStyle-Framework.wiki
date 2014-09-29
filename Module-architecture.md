@@ -4,7 +4,6 @@ Every described below element is optional, even empty directory in `components/m
 * admin
 	* index.json
 	* index.php
-	* index_simple.json
 	* prepare.php
 	* save.php
 * api
@@ -120,9 +119,6 @@ will be changed into
 > System/admin/general/site_info
 
 (see second half of `admin/index.json` section above).
-
-#### admin/index_simple.json
-CleverStyle CMS allows to use one of two administration modes. One is simple (by default), another is full. Simple mode is used in order to hide some advanced settings from not a very experienced administrator. If `index_simple.json` file is present - it will be used in simple administration mode instead of `index.json`. File syntax and usage is completely the same. It just allows to hide some menu entries.
 
 #### admin/prepare.php
 First file of module, which will be called on any administration page. Usually is used to make some preparation procedures.

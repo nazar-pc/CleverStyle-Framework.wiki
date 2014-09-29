@@ -12,7 +12,7 @@
 | \cs\Group                    | all work with groups                                                                                                   |
 | h                            | interface for html generation (inherits everything from `h\Base` class)                                                |
 | h\Base                       | inherits basic functionality from `nazarpc\BananaHTML` and customizes it for CleverStyle CMS                           |
-| \cs\Index                    | modules execution, blocks generating, automatic generating of menus                                                    |
+| \cs\Index                    | modules execution, blocks generating                                                                                   |
 | \cs\Key                      | generating/getting/setting/checking of keys, keys may be stored with some attached information                         |
 | \cs\Language                 | multilingual user interface                                                                                            |
 | \cs\Mail                     | mail sending functionality, inherits PHPMailer                                                                         |

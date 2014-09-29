@@ -1,4 +1,4 @@
-`$Index` - is system object, that provides functionality of modules running, plugins, blocks, admin/api pages, menus generation, etc., and also allow to control this process, instance can be obtained in such way:
+`$Index` - is system object, that provides functionality of modules running, plugins, blocks, admin/api pages, etc., and also allow to control this process, instance can be obtained in such way:
 ```php
 <?php
 $Index	= \cs\Index::instance();
@@ -36,7 +36,7 @@ Step-wise code indentation levels may be added with the help of `$level` paramet
 Whether current page is administration and user is admin
 
 #### __finish()
-Is called automatically before destruction, runs execution of modules, plugins, blocks execution, menus generation and others important actions.
+Is called automatically before destruction, runs execution of modules, plugins, blocks execution and others important actions.
 
 <a name="properties" />
 ###[Up](#) Properties
@@ -44,12 +44,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 `$Index` object has next public properties:
 
 * Content
-* main_menu_auto
-* main_sub_menu_auto
-* main_menu_more_auto
-* main_menu
-* main_sub_menu
-* main_menu_more
 * form
 * file_upload
 * form_attributes
@@ -69,141 +63,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 
 #### Content
 String with main page content, which may be added with `$Index->content()` method.
-
-#### main_menu_auto
-Boolean value, if set to `true` (default) - menu will be generated automatically.
-
-#### main_sub_menu_auto
-Boolean value, if set to `true` (default is `false`) - sub menu (under main menu, second level) will be generated automatically.
-
-#### main_menu_more_auto
-Boolean value, if set to `true` (default is `false`) - more menu (under sub menu, third level) will be generated automatically.
-
-#### main_menu
-May contain array (generated automatically or customized by components) of data for main menu generation in the form:
-```json
-[
-  [
-    "A",
-    {
-      "href": "admin",
-      "data-title": "Administration"
-    }
-  ],
-  [
-    "Home",
-    {
-      "href": "\/",
-      "title": "Home"
-    }
-  ],
-  [
-    "Blogs",
-    {
-      "href": "Blogs",
-      "title": "Blogs"
-    }
-  ],
-  [
-    "Feedback",
-    {
-      "href": "Feedback",
-      "title": "Feedback"
-    }
-  ],
-  [
-    "Photo gallery",
-    {
-      "href": "Photo gallery",
-      "title": "Photo gallery"
-    }
-  ],
-  [
-    "Test",
-    {
-      "href": "Test",
-      "title": "Test"
-    }
-  ]
-]
-```
-
-#### main_sub_menu
-May contain array (generated automatically or customized by components) of data for main sub menu generation in the form:
-```json
-[
-  [
-    "General",
-    {
-      "href": "admin\/System\/general",
-      "class": "uk-active"
-    }
-  ],
-  [
-    "Components",
-    {
-      "href": "admin\/System\/components",
-      "class": ""
-    }
-  ],
-  [
-    "Users",
-    {
-      "href": "admin\/System\/users",
-      "class": ""
-    }
-  ]
-]
-```
-
-#### main_menu_more
-May contain array (generated automatically or customized by components) of data for main menu more generation in the form:
-```json
-[
-  [
-    "Site info",
-    {
-      "href": "admin\/System\/general\/site_info",
-      "class": "uk-active"
-    }
-  ],
-  [
-    "System",
-    {
-      "href": "admin\/System\/general\/system",
-      "class": ""
-    }
-  ],
-  [
-    "Optimization",
-    {
-      "href": "admin\/System\/general\/optimization",
-      "class": ""
-    }
-  ],
-  [
-    "Appearance",
-    {
-      "href": "admin\/System\/general\/appearance",
-      "class": ""
-    }
-  ],
-  [
-    "Languages",
-    {
-      "href": "admin\/System\/general\/languages",
-      "class": ""
-    }
-  ],
-  [
-    "About server",
-    {
-      "href": "admin\/System\/general\/about_server",
-      "class": ""
-    }
-  ]
-]
-```
 
 #### form
 Whether or not wrap content in form tag. By default `false` for all pages excluding admin.
@@ -244,7 +103,7 @@ String, allows to add custom buttons after save/apply/cancel/reset button.
 Boolean, allows to control initialization (loading of module structure, including of necessary module files, inclusion of save file), `true` by default, and in most cases there is no need to disable this.
 
 #### generate_auto
-Boolean, allows to control generation (module page generation, menus rendering, blocks processing, adding of form with save/apply/cancel/reset and/or custom users buttons), `true` by default, and in most cases there is no need to disable this.
+Boolean, allows to control generation (module page generation, blocks processing, adding of form with save/apply/cancel/reset and/or custom users buttons), `true` by default, and in most cases there is no need to disable this.
 
 #### title_auto
 Boolean, allows to control automatic title generation, `true` by default.
@@ -260,7 +119,6 @@ Like Config::$route property, but only includes numerical items (opposite to rou
 
 `$Index` object supports next triggers:
 * System/Index/block_render
-* System/Index/mainmenu
 * System/Index/construct
 * System/Index/preload
 * System/Index/postload
@@ -274,21 +132,11 @@ This trigger is used for custom rendering (or even rendering skipping) for certa
 	]
 is set as parameter for trigger. *&$blocks_array* reference is used for storing of rendered blocks, so, rendered block should be as added to corresponding position element of this array (in html string form). Also after custom rendering closure for trigger should return boolean `false` to stop further block rendering.
 
-#### System/Index/mainmenu
-This trigger is used for preprocessing of modules items, displayed in main menu.  Array:
-
-	[
-		'path'	=> &$path,
-		'title'	=> &$title,
-		'hide'	=> &$hide
-	]
-is set as parameter for trigger. `&$path` is path to module index page, usually is set to localized module name processed by `path()` function, but can be changed, displayed module name can be changed by changing `&$title`, and finally, if module should not be displayed in menu –  set`&$hide` to false.
-
 #### System/Index/construct
 This trigger is used mainly by modules, and executes in constructor right before plugins inclusion and running of *prepare.php* of current module.
 
 #### System/Index/preload
-This trigger is used mainly by plugins, and executes before current module, blocks, menus processing.
+This trigger is used mainly by plugins, and executes before current module, blocks.
 
 #### System/Index/postload
-This trigger is used mainly by plugins, and executes after current module, blocks, menus processing.
+This trigger is used mainly by plugins, and executes after current module, blocks.

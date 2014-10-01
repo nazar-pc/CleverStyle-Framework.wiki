@@ -16,6 +16,7 @@
 | \cs\Key                      | generating/getting/setting/checking of keys, keys may be stored with some attached information                         |
 | \cs\Language                 | multilingual user interface                                                                                            |
 | \cs\Mail                     | mail sending functionality, inherits PHPMailer                                                                         |
+| \cs\Menu                     | menu class is used in administration for generating second and third level of menu                                     |
 | \cs\Page                     | resulting page generation                                                                                              |
 | \cs\Permission               | all work with permissions                                                                                              |
 | \cs\Storage                  | files storing interface                                                                                                |

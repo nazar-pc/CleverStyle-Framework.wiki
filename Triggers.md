@@ -13,7 +13,7 @@ General workflow:
 All triggers are named like paths in file system (sometimes it corresponds to the page, on which this trigger is called), this allows to determine easily for what purpose by what component of system this trigger is used:
 
 * admin/System/components/plugins/disable
-* System/Page/get_header_info
+* System/Page/rebuild_cache
 
 Usually, system triggers are stated with *System/*, other components (modules and plugins) similarly starts with component name. Triggers, that are used in admin section are prefixed by *admin*, for api with *api*.
 
@@ -79,7 +79,7 @@ In this case, `$data['name']` contains name of installable module, and module ca
 Triggers running is performed by method `Trigger::instance()->run()`, and it is quite simple too:
 ```php
 <?php
-\cs\Trigger::instance()->run('System/Page/get_header_info');
+\cs\Trigger::instance()->run('System/Page/rebuild_cache');
 ```
 Trigger with parameter:
 ```php
@@ -138,7 +138,6 @@ if (!\cs\Trigger::instance()->run_trigger(
 * System/general/languages/load
 * System/Page/pre_display
 * System/Page/display
-* System/Page/get_header_info
 * System/Page/rebuild_cache
 * System/Page/external_sign_in_list
 * System/User/construct/before

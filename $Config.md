@@ -179,10 +179,7 @@ Property with most general configuration properties. Example for newly installed
 
 	],
 	"simple_admin_mode": "1",
-	"cookie_sync": "1",
 	"default_module": "System",
-	"footer_text": "",
-	"show_footer_info": "1",
 	"og_support": "1"
 }
 ```
@@ -399,7 +396,7 @@ Property contains array of current page url paths. For page *admin/System/genera
 Module name and prefix *admin/api* is not accounted.
 
 #### server
-Property contains array with information about type of protocol (http/https), host, url of page without modifications, referer, and some others (JSON only for presentation, property returns regular php array):
+Property contains array with information about type of protocol (http/https), host, url of page without modifications (JSON only for presentation, property returns regular php array):
 ```json
 {
 	"raw_relative_address": "admin\/System\/general\/system",
@@ -416,19 +413,9 @@ Property contains array with information about type of protocol (http/https), ho
 
 	]
 	},
-	"referer": {
-		"url": "",
-		"host": "",
-		"protocol": "",
-		"local": false
-	},
-	"ajax": false,
 	"mirror_index": -1
 }
 ```
-*ajax* - true, when page was opened through AJAX.
-
-*referer.local* - if page referer was from current web site mirrors.
 
 *mirror_index* - index in system configuration, not in $Page->server['mirrors']. If *-1* - current domain is not mirror, but the main domain.
 

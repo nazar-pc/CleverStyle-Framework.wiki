@@ -9,7 +9,7 @@ Modules:
 * [Cron 0.009.0+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Cron_0.009.0+build-9.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.2.0+build-7](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Deferred_tasks_0.2.0+build-7.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.1.0+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Disqus_1.1.0+build-5.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
-* [Feedback 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/mosule_Feedback_0.008.phar.php) - simple feedback module, sends message to admin's email
+* [Feedback 0.008](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Feedback_0.008.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.1.1-cs48](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.1.1-cs48.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.038.0+build-42](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.038.0+build-42.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.031.1+build-39](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.031.1+build-39.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components

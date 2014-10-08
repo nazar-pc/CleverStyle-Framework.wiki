@@ -126,24 +126,21 @@ Is called automatically before destruction, runs final page generation.
 * Content
 * pre_Html
 * Html
-* Keywords
 * Description
 * Title
 * Head
 * pre_Body
-* Header
 * Left
 * Top
 * Right
 * Bottom
-* Footer
 * post_Body
 * level
 * interface
 * head_prefix
 * no_head
 
-#### Content, pre_Html, Html, Keywords, Description, Title, Head, pre_Body, Header, Left, Top, Right, Bottom, Footer, post_Body
+#### Content, pre_Html, Html, Description, Title, Head, pre_Body, Left, Top, Right, Bottom, post_Body
 All this properties are used to store generated data, and substituting into template. If there is need to add some not foreseen tags or modify - these properties may be used.
 
 #### level
@@ -152,13 +149,11 @@ This is array with code intending values for each elements, that will be substit
 	$level = [
 		'Head'		=> 0,
 		'pre_Body'	=> 0,
-		'Header'	=> 2,
 		'Left'		=> 2,
 		'Top'		=> 2,
 		'Content'	=> 3,
 		'Bottom'	=> 2,
 		'Right'		=> 2,
-		'Footer'	=> 1,
 		'post_Body'	=> 0
 	]
 

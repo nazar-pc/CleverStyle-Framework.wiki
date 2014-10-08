@@ -21,6 +21,7 @@ $Page	= \cs\Page::instance();
 * css()
 * html()
 * js()
+* config()
 * link()
 * atom()
 * rss()
@@ -89,6 +90,17 @@ $Page->js(
 	'var test_var = "value";',
 	'code'
 );
+```
+
+#### cs\Page config($config_structure : mixed, $target : string)
+Add config on page to make it available on frontend:
+```php
+<?php
+<?php
+$Page	= \cs\Page::instance();
+$Page->config([
+	'max_file_size'	=> $Config->module('Plupload')->max_file_size
+], 'cs.plupload');
 ```
 
 #### cs\Page link($data : array)

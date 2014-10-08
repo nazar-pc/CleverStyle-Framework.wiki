@@ -50,11 +50,13 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 			access_log off;
 			log_not_found off;
 		}
-		# Deny access to directories config,core,storage/cache
+		# Deny access to directories config, core, storage/cache
 		location ~ ^/(config|core|storage/cache|templates) {
 			return 404;
 		}
-		# Deny access to *.json,*.html,*.txt files inside components directory
+		# Exclude html imports (for Web Components) from next rule
+		location ~ ^/components/.*includes/html/.*\.html$ {}
+		# Deny access to other *.json, *.html, *.txt files inside components directory
 		location ~ ^/components/.*\.(json|html|txt)$ {
 			return 404;
 		}

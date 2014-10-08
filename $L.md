@@ -6,7 +6,7 @@ $L	= \cs\Language::instance();
 
 `$L` is used only because it is short for frequent usage
 
-### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Constants](#constants) [Triggers](#triggers) [\cs\Language\Prefix class](#prefix-class)
+### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Triggers](#triggers) [\cs\Language\Prefix class](#prefix-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -139,15 +139,6 @@ Short format of time for `date()` PHP function
 
 #### JsonSerializable
 Object implements `JsonSerializable` interface and allows getting of all translations of current language in JSON format (it is used by system in order to have access to translations in JavaScript).
-
-<a name="constants" />
-###[Up](#) Constants
-
-`$L` object doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
-* FIXED_LANGUAGE
-
-#### FIXED_LANGUAGE
-If defined as true - `$L->change()` method will work only once, and language will be as it is set in basic configuration in *config/main.json* file.
 
 <a name="triggers" />
 ###[Up](#) Triggers

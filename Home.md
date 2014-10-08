@@ -75,7 +75,6 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) (from Language)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#properties)
- * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#constants)
  * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#triggers)
  * [\cs\Language\Prefix class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#prefix-class)
 * [$Mail](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Mail)

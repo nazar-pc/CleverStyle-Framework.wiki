@@ -12,7 +12,7 @@ To do that, you can use installed CleverStyle CMS or even non-installed.
 
 2\. Make sure, that `phar.readonly` option in `php.ini` is set to `Off` (this is needed in order to create installation package, that is phar file)
 
-3\. Allow opening of *build.php* file directly, for example by adding next lines into *.htaccess* file in root directory of the site:
+3a\. Allow opening of *build.php* file directly, for example by adding next lines into *.htaccess* file in root directory of the site:
 
 	<Files build.php>
 		RewriteEngine Off
@@ -26,6 +26,8 @@ On this page you can make installer of CleverStyle CMS. There are several possib
 * Plugin: the same as module, but for plugins
 
 Select desired mode and click **Build**.
+
+3b\. Alternatively, instead of web interface you can use command line interface: `php build.php`, and read further instructions.
 
 That's it! Created package corresponding name will appear in root directory of website.
 

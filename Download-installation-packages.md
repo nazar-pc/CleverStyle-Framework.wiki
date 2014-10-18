@@ -1,6 +1,6 @@
-[CleverStyle CMS 0.580.1+build-680 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.580.1+build-680_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.580.2+build-681 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.580.2+build-681_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.580.1+build-680 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.580.1+build-680_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.580.2+build-681 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.580.2+build-681_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.097.0+build-107](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.097.0+build-107.phar.php) - simple blogging functionality
@@ -23,7 +23,7 @@ Plugins:
 * [TinyMCE 4.1.0-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.0-cs3.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:
-* [DarkEnergy 1.2.0+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.2.0+build-5.phar.php) - Dark theme used on CleverStyle.org
+* [DarkEnergy 1.2.1+build-6](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.2.1+build-6.phar.php) - Dark theme used on CleverStyle.org
 * [Tenebris 1.5.0+build-11](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.5.0+build-11.phar.php) - Another dark theme designed by Dmitry Kirsanov
 
 ### TROUBLESHOOTING:

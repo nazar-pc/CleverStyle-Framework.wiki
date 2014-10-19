@@ -36,6 +36,11 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 				add_header Content-Type application/javascript;
 				add_header Cache-Control "max-age=2592000, public";
 			}
+			location ~ \.html$ {
+				add_header Content-Encoding gzip;
+				add_header Content-Type htxt/html;
+				add_header Cache-Control "max-age=2592000, public";
+			}
 		}
 		# Exclude files inside temp directory from next rule
 		location ~ ^/storage/temp/.*\.php$ {}

@@ -2,8 +2,6 @@ This page contains css classes that CleverStyle CMS consider as special, and may
 
 ### General purpose styling
 * `cs-pointer`
-* `cs-table`
-* `cs-table-borderless`
 * `cs-button`
 * `cs-button-compact`
 * `cs-left` `cs-center` `cs-right`
@@ -13,18 +11,6 @@ This page contains css classes that CleverStyle CMS consider as special, and may
 
 #### cs-pointer
 Adds style `cursor: pointer` to element, useful for clickable icons and other elements.
-
-#### cs-table
-Applies `uk-table uk-table-condensed uk-table-hover` [UIkit](http://getuikit.com) classes to element.
-
-#### cs-table-borderless
-Applies 100% width to table element.
-
-#### cs-button
-Applies `uk-button` [UIkit](http://getuikit.com) classes to element, makes it look like button.
-
-#### cs-button-compact
-Applies `uk-button` [UIkit](http://getuikit.com) classes to element, makes it look like button, and decreases padding size to make button smaller.
 
 #### cs-left cs-center cs-right
 These classes applies corresponding text alignment to element
@@ -39,19 +25,16 @@ Similar to previous, but for odd cells.
 Combination of 2 previous.
 In additional regardless element tag applies `text-align : {side} !important;` style.
 
-### Form elements styling
-In general, forms and inputs are styled automatically, using [UIkit](http://getuikit.com) front-end framework.
-If some elements should not be styled automatically, `cs-no-ui` class may be added, and such elements will be skipped.
-Currently styling applies automatically to next form elements:
-* `input[type=radio]` - as switcher with several positions
-* `input[type=checkbox]` - like previous, may be either stand-alone checkbox or group of checkboxes
-* `button, input[type=button], input[type=submit]` - styled as buttons, similarly to applying of `cs-button` class, but `cs-button-compact` may be used here as well
-* `input, select, textarea` - other inputs types are styled similarly to each other and does not change much (background, border, rounded corners)
+### Elements modifications
+In some cases elements may be modified in some way by system.
+If some elements should not be modified automatically, `cs-no-ui` class may be added, and such elements will be skipped, or, alternatively, it is possible to extend jQuery selector in `window.no_ui_selector` variable.
+Currently modifications applies automatically to next elements:
+* `textarea` - [autosize](http://www.jacklmoore.com/autosize) plugin automatically applies to all textarea elements, and increases textarea size on demand when there are more information than fits into it without scrolling. 
 
 ### Functional css classes
 * `cs-no-resize`
 * `EDITOR, SIMPLE_EDITOR`
-* `INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR`
+* `INLINE_EDITOR, SIMPLE_INLINE_EDITOR`
 * `cs-tabs`
 
 Some of these classes are connected with (transformed by) [JavaScript helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/JavaScript-helpers) and/or with [UIkit](http://getuikit.com), so may be used with corresponding JavaScript methods and events.
@@ -62,7 +45,7 @@ Prevents automatic increasing of `textarea` size with jQuery plugin when content
 #### EDITOR, SIMPLE_EDITOR
 Applies WYSIWYG editor plugin (if any installed) to specified `textarea` in default or simplified form.
 
-#### INLINE_EDITOR, SIMPLE_INLINE_EDITOR, SIMPLEST_INLINE_EDITOR
+#### INLINE_EDITOR, SIMPLE_INLINE_EDITOR
 Applies inline WYSIWYG editor plugin (if any installed) to specified element in default, simplified or simplest form.
 
 #### cs-tabs

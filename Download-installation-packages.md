@@ -18,7 +18,7 @@ Modules:
 * [Static pages 0.050.0+build-53](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.050.0+build-53.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
-* [Fotorama 4.1.0-cs4](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Fotorama_4.1.0-cs4.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
+* [Fotorama 4.5.1-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Fotorama_4.5.1-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
 * [TinyMCE 4.1.0-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.0-cs3.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 

@@ -47,6 +47,8 @@ $User	= \cs\User::instance();
 * registration()
 * registration_confirmation()
 * registration_cancel()
+* set_password()
+* validate_password()
 * restore_password()
 * restore_password_confirmation()
 * del_user()
@@ -184,6 +186,12 @@ Confirmation of registration process
 
 #### registration_cancel()
 Canceling of bad/failed registration
+
+#### bool set_password($new_password : string, $user = false : bool, $already_prepared = false : bool)
+Proper password setting without any need to deal with low-level implementation
+
+#### bool validate_password($new_password : string, $user = false : bool, $already_prepared = false : bool)
+Proper password validation without any need to deal with low-level implementation
 
 #### bool|string restore_password($user : int)
 Restoring of password

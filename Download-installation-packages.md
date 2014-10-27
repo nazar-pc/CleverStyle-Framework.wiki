@@ -1,18 +1,18 @@
-[CleverStyle CMS 0.591.0+build-695 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.591.0+build-695_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 0.594.2+build-700 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.594.2+build-700_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 0.591.0+build-695 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.591.0+build-695_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 0.594.2+build-700 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.594.2+build-700_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.103.0+build-113](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.103.0+build-113.phar.php) - simple blogging functionality
-* [Comments 0.030.0+build-32](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.030.0+build-32.phar.php) - adds comments functionality to other modules
+* [Blogs 0.103.1+build-114](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.103.1+build-114.phar.php) - simple blogging functionality
+* [Comments 0.030.1+build-33](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.030.1+build-33.phar.php) - adds comments functionality to other modules
 * [Content 0.13.0+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.13.0+build-16.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.009.0+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Cron_0.009.0+build-9.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.3.1+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Deferred_tasks_0.3.1+build-9.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.1.0+build-5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Disqus_1.1.0+build-5.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.010+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Feedback_0.010+build-10.phar.php) - simple feedback module, sends message to admin's email
-* [HybridAuth 2.2.2+git-cs5](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs5.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
+* [HybridAuth 2.2.2+git-cs6](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs6.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.042.0+build-47](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.042.0+build-47.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
-* [Photo gallery 0.037.0+build-46](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.037.0+build-46.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
+* [Photo gallery 0.037.1+build-47](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.037.1+build-47.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.2-cs6](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs6.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Polls 1.5.0+build-7](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Polls_1.5.0+build-7.phar.php) - provides polls functionality to other modules
 * [Static pages 0.050.0+build-53](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.050.0+build-53.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification

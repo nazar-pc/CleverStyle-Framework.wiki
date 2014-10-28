@@ -65,7 +65,7 @@ Is used by system module, updates list of installed languages.
 Load and save clangs of all languages in cache for multilingual functionality. Used by system
 
 #### reload_themes()
-Is used by system module, updates list of installed themes and their color schemes.
+Is used by system module, updates list of installed themes.
 
 #### \cs\Config\Module_Properties module($module_name : string)
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class `\cs\Config\Module_Properties`.
@@ -112,15 +112,7 @@ Property with most general configuration properties. Example for newly installed
 	"themes": [
 	"CleverStyle"
 	],
-	"color_schemes": {
-	"CleverStyle": [
-		"Green (default)",
-		"Green (strict)"
-	]
-	},
-	"color_scheme": "Green (strict)",
 	"language": "English",
-	"allow_change_language": "0",
 	"multilingual": "0",
 	"db_balance": "0",
 	"maindb_for_write": "0",
@@ -179,8 +171,7 @@ Property with most general configuration properties. Example for newly installed
 
 	],
 	"simple_admin_mode": "1",
-	"default_module": "System",
-	"og_support": "1"
+	"default_module": "System"
 }
 ```
 Most of properties should be understandable from names, some properties are used by system only.

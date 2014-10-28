@@ -27,7 +27,6 @@ $Page	= \cs\Page::instance();
 * rss()
 * init()
 * set_theme()
-* set_color_scheme()
 * replace()
 * __finish()
 
@@ -111,14 +110,11 @@ Is used for simple adding of atom feed (actually, wrapper for `$Page->link()` me
 #### cs\Page rss($href : string, $title = 'RSS Feed' : string)
 Is used for simple adding of rss feed (actually, wrapper for `$Page->link()` method)
 
-#### cs\Page init($title : string, $keywords : string, $description : string, $theme : string, $color_scheme : string)
+#### cs\Page init($title : string, $theme : string)
 Method for initialization (reinitialization), is used by system.
 
 #### cs\Page set_theme($theme : string)
 Is used for theme changing (in most cases there is no need to use this method directly).
-
-#### cs\Page set_color_scheme($color_scheme : string)
-Is used for color scheme changing (in most cases there is no need to use this method directly).
 
 #### cs\Page replace($search : string|string[], $replace = '' : string|string[])
 Is used for replacing anything in source code of finally generated page. Supports regular expressions.

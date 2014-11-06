@@ -55,8 +55,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * cancel_button_back
 * reset_button
 * post_buttons
-* init_auto
-* title_auto
 * route_path
 * route_ids
 
@@ -97,12 +95,6 @@ Boolean, shows reset button under the form, `true` by default.
 
 #### post_buttons
 String, allows to add custom buttons after save/apply/cancel/reset button.
-
-#### init_auto
-Boolean, allows to control initialization (loading of module structure, including of necessary module files, inclusion of save file), `true` by default, and in most cases there is no need to disable this.
-
-#### title_auto
-Boolean, allows to control automatic title generation, `true` by default.
 
 #### route_path
 Like Config::$route property, but excludes numerical items

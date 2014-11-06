@@ -5,7 +5,6 @@ Every described below element is optional, even empty directory in `components/m
 	* index.json
 	* index.php
 	* prepare.php
-	* save.php
 * api
 	* index.json
 	* index.php
@@ -107,7 +106,7 @@ For example, for route
 
 system will try to find and include file `general.php` in the `admin` directory. Then system will try to find and include file `site_info.php` in the `admin/general`.
 
-Both files are optional, and are included after `admin/save.php` file (see below).
+Both files are optional.
 
 #### admin/index.php
 Usually is used for simple administration page. It is included after `admin/prepare.php` (see below).
@@ -122,9 +121,6 @@ will be changed into
 
 #### admin/prepare.php
 First file of module, which will be called on any administration page. Usually is used to make some preparation procedures.
-
-#### admin/save.php
-Usually, it is used to save some changes. This file is included after index.php. If you have changed some field in settings form and click "save", changes will be saved before next form generation, for example in file `general.php` (see `admin/index.json` section above).
 
 #### api/index.json
 Completely the same as for `admin/index.json`, but for API.

@@ -394,7 +394,6 @@ Property contains array with information about type of protocol (http/https), ho
 	"host": "cscms.org",
 	"relative_address": "admin\/System\/general\/system",
 	"protocol": "http",
-	"base_url": "http:\/\/cscms.org",
 	"mirrors": {
 	"count": 1,
 	"http": [
@@ -404,11 +403,11 @@ Property contains array with information about type of protocol (http/https), ho
 
 	]
 	},
-	"mirror_index": -1
+	"mirror_index": 0
 }
 ```
 
-*mirror_index* - index in system configuration, not in $Page->server['mirrors']. If *-1* - current domain is not mirror, but the main domain.
+*mirror_index* - index in system configuration, not in `$Config->server['mirrors']`.
 
 #### can_be_admin
 Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).

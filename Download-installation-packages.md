@@ -24,7 +24,7 @@ Plugins:
 
 Themes:
 * [DarkEnergy 1.2.4+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.2.4+build-9.phar.php) - Dark theme used on CleverStyle.org
-* [Tenebris 1.7.0+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.5.0+build-11.phar.php) - Another dark theme designed by Dmitry Kirsanov
+* [Tenebris 1.7.0+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.7.0+build-16.phar.php) - Another dark theme designed by Dmitry Kirsanov
 
 ### TROUBLESHOOTING:
 

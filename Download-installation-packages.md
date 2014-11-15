@@ -3,7 +3,7 @@
 [CleverStyle CMS 0.605.0+build-717 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_0.605.0+build-717_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.104.0+build-115](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.104.0+build-115.phar.php) - simple blogging functionality
+* [Blogs 0.105.0+build-116](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.105.0+build-116.phar.php) - simple blogging functionality
 * [Comments 0.030.1+build-33](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.030.1+build-33.phar.php) - adds comments functionality to other modules
 * [Content 0.13.0+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.13.0+build-16.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.010.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Cron_0.010.0+build-10.phar.php) - provides GUI for crontab, scheduled tasks
@@ -13,14 +13,14 @@ Modules:
 * [HybridAuth 2.2.2+git-cs9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs9.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 0.044.0+build-49](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.044.0+build-49.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.038.0+build-48](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.038.0+build-48.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
-* [Plupload 2.1.2-cs8](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs8.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
+* [Plupload 2.1.2-cs9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs9.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Polls 1.7.0+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Polls_1.7.0+build-9.phar.php) - provides polls functionality to other modules
 * [Static pages 0.051.0+build-54](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.051.0+build-54.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:
 * [Fotorama 4.5.1-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Fotorama_4.5.1-cs1.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
-* [TinyMCE 4.1.0-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.0-cs3.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
+* [TinyMCE 4.1.6-cs1](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.6-cs1.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:
 * [DarkEnergy 1.2.4+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.2.4+build-9.phar.php) - Dark theme used on CleverStyle.org

@@ -33,7 +33,7 @@ When writing documentation, please use [PHPDocumentor’s](http://www.phpdoc.org
 #### Spaces and wrapping
 Indentation should consist of 1 tab. 1 tab = 4 spaces (should be configured in you editor's settings).
 
-Symbol of equality `=` for every assignment on the same code level should be aligned:
+Symbol of equality `=` for every assignment on the same code level may be aligned to improve readability:
 ```php
 <?php
 $current_page	= 1;
@@ -48,9 +48,8 @@ $array	= [
 	'another_key'	=> 'value'
 ];
 ```
-If assignment is not inside function parameter or as condition for *if* or *while*, then tab symbol should be before `=` and 1 space after.
 
-If number of function parameters is great, or parameters are not variables, but result of other functions, you can write parameters in several lines with alignment:
+If number of function parameters is large, or parameters are not variables, but result of other functions, you can write parameters in several lines with alignment to improve readability:
 ```php
 <?php
 $str	= str_replace(
@@ -111,12 +110,14 @@ For engines, following namespaces are used (derivative from names of core classe
 	\cs\Cache\Engine_name
 	\cs\DB\Engine_name
 	\cs\Storage\Engine_name
-	\cs\Text\Engine_name
 
 If several classes from other namespaces are used, get them by one `use` with alignment of each class on new line:
 
-	use	\cs\modules\Blogs\Blogs,
+	use
+		\cs\modules\Blogs\Blogs,
 		\cs\modules\Test\Test;
+
+Following this convention will allow to use built-in class autoloader, for instance, `\cs\modules\Module_name\Class_name` class intended to be in `components/modules/Module_name/Class_name.php`.
 
 ##### JavaScript
 System functions/variables are defined inside `window.cs` and `$.cs()` (for jQuery).
@@ -130,6 +131,13 @@ All ids and classes must start with `cs`, components must add their namespace in
 #### Classes and functions vs. plain code
 Try to separate classes and functions declaration from other code, that use them.
 This is because classes and functions are relatively autonomous units, and such separation usually is a good practice.
+
+#### Web Components
+Names of Web Components elements should start with `cs-` also and contain component name in logs or short form, or use some other prefix without `cs-`:
+* `cs-blogs-post-latest`
+* `e-profile-select`
+
+General names like `list-item` are not welcomed.
 
 #### SQL queries
 All SQL keywords must be in uppercase:
@@ -148,5 +156,3 @@ LIMIT 1`
 ```
 
 Also, every field/table name must be escaped with `` ` ``
-
-More details, coming soon, stay tuned...

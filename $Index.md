@@ -52,7 +52,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * save_button
 * apply_button
 * cancel_button_back
-* reset_button
 * custom_buttons
 * route_path
 * route_ids
@@ -85,9 +84,6 @@ Boolean, shows apply and cancel buttons button under the form, `true` by default
 Boolean, changes behavior of cancel button to work as "back" button, `false` by default. Ignores properties:
 * buttons
 * cancel_button
-
-#### reset_button
-Boolean, shows reset button under the form, `true` by default.
 
 #### custom_buttons
 String, allows to add custom buttons after save/apply/cancel/reset button.

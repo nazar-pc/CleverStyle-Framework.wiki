@@ -18,12 +18,6 @@ Sample of Nginx config file for configuration Nginx + HHVM (HipHop Virtual Machi
 			fastcgi_index	index.php;
 			fastcgi_param	SCRIPT_FILENAME $document_root$fastcgi_script_name;
 		}
-		# For installation, uncomment to allow installing
-		#location ~ (.*\.phar\.php) {
-		#	include			fastcgi_params;
-		#	fastcgi_pass	unix:/var/run/php5-fpm.sock;
-		#	fastcgi_param	SCRIPT_FILENAME $document_root$1;
-		#}
 		# Add necessary headers
 		location /storage/pcache {
 			location ~ \.css$ {

@@ -33,7 +33,6 @@
 | PHPMailer                    | [PHPMailer](https://github.com/Synchro/PHPMailer) class used for mail sending                                          |
 | smtp                         | additional class for PHPMailer for SMTP support                                                                        |
 | nazarpc\BananaHTML           | [BananaHTML](https://github.com/nazar-pc/BananaHTML) class is inherited by `h\Base` class and used for HTML generation |
-| nazarpc\CSTester             | [CSTester](https://github.com/nazar-pc/CSTester) class used for testing                                                |
 
 ### Traits
 

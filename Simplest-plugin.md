@@ -29,5 +29,3 @@ Steps to create the simplest plugin:
 7. That's it! You have created plugin for CleverStyle CMS
 
 Usually, plugins are used to subscribe to some system triggers, but you can use them, for example, to collect statistics of visitors. Usage is not limited in any way.
-
-[Short video tutorial](https://www.youtube.com/watch?v=n40WkSF68Ck)

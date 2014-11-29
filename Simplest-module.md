@@ -16,5 +16,3 @@ $Page	= \cs\Page::instance();
 $Page->content('Some content here');
 ```
 Any other output will be ignored.
-
-[Short video tutorial](https://www.youtube.com/watch?v=EOLLODLv-FQ)

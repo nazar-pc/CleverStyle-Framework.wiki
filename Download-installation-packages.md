@@ -1,6 +1,6 @@
-[CleverStyle CMS 1.0.0+build-749 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.0.0+build-749_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.1.3+build-757 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.1.3+build-757_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.0.0+build-749 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.0.0+build-749_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.1.3+build-757 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.1.3+build-757_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.105.1+build-117](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.105.1+build-117.phar.php) - simple blogging functionality
@@ -11,7 +11,7 @@ Modules:
 * [Disqus 1.2.0+build-6](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Disqus_1.2.0+build-6.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.010+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Feedback_0.010+build-10.phar.php) - simple feedback module, sends message to admin's email
 * [HybridAuth 2.2.2+git-cs9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs9.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
-* [OAuth2 0.044.0+build-49](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_0.044.0+build-49.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
+* [OAuth2 1.0.0+build-51](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_1.0.0+build-51.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.038.0+build-48](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.038.0+build-48.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.2-cs11](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs11.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Polls 1.7.0+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Polls_1.7.0+build-9.phar.php) - provides polls functionality to other modules

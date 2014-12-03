@@ -39,6 +39,7 @@ Here you can find all useful information:
 * [Classes autoloading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes-autoloading)
 * [Page title and content](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-title-and-content)
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
+* [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
 
 ### Specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)

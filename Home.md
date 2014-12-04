@@ -41,6 +41,9 @@ Here you can find all useful information:
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
 * [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
 
+### Advanced [Backend] [dev]
+* [Testing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Testing)
+
 ### Specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
 

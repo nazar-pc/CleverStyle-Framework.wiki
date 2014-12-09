@@ -173,7 +173,7 @@ Combination of `q()` and `fas()`
 #### int id()
 Returns id of last inserted row
 
-#### bool insert($query : string, $params : array[], $join = true : bool)
+#### bool insert($query : string, $params : array|array[], $join = true : bool)
 Method for simplified inserting of several rows
 
 For example:

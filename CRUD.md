@@ -40,7 +40,7 @@ Items are keys of array, values are types of keys.
 {
 	"id"		: "int",
 	"title"		: "text",
-	"content"	: "html"
+	"content"	: "ml:html"
 }
 ```
 
@@ -50,6 +50,7 @@ There are 6 types:
 * text
 * html
 * set
+* `ml:` prefix and `$this->data_model_ml_group`
 * Closure
 
 #### int, float
@@ -90,6 +91,21 @@ Syntax:
 `{first value}`, `{second value}` and `{third value}` are possible values, you can write as many of them as you need, separated with `,`.
 
 If you'll try to pass `5` here, then as it doesn't match any of mentioned - `{first value}` will be taken as default.
+
+#### `ml:` prefix and `$this->data_model_ml_group`
+It is possible to prefix `text` and `html` types with `ml:` to specify that this field is multilingual.
+
+In such case this field will be automatically by `cs\Text` (about [cs\Text class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Text)).
+
+To work with this prefix `$this->data_model_ml_group` protected property should be created.
+
+Multilingual group and label are composed in such way:
+* `$group = $this->data_model_ml_group.'/'.$primary_key_field` - `$primary_key_field` very often is integer autoincrement `id`, but any others are supported as well
+* `$primary_key_field_value` - depending on situation may be integer autoincrement `id` or any other supported
+
+All this multilingual operations works on all methods (creation, reading, updating and deletion) of this trait.
+
+`[prefix]texts` and `[prefix]texts_data` tables are assumed to be present in the same DB returned by `$this->cdb()` method (about `$this->cdb()` in [cs\DB\Accessor trait](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#accessor-trait)).
 
 #### Closure
 If `Closure` was specified - it will be called with single parameter and must return processed value:

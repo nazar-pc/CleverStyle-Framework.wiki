@@ -416,8 +416,16 @@ Property is used by system, if false - user can't be admin, because it is restri
 ###[Up](#) Triggers
 
 *$Config* object supports next triggers:
+* System/Config/before_init
+* System/Config/after_init
 * System/Config/routing_replace
 * System/Config/pre_routing_replace
+
+#### System/Config/before_init
+This trigger is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
+
+#### System/Config/after_init
+This trigger is called right after system initialization (calling `cs\Config::init()` method)
 
 #### System/Config/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.

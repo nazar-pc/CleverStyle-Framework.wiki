@@ -129,6 +129,8 @@ if (!\cs\Trigger::instance()->run_trigger(
 * admin/System/Menu
 * System/profile/info
 * System/profile/settings
+* System/Config/before_init
+* System/Config/after_init
 * System/Config/pre_routing_replace
 * System/Config/routing_replace
 * System/Index/block_render

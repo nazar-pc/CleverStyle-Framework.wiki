@@ -44,6 +44,7 @@ Here you can find all useful information:
 ### Advanced [Backend] [dev]
 * [Testing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Testing)
 * [System classes extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/System-classes-extension)
+* [Components dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 
 ### Specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)

@@ -1,10 +1,10 @@
-[CleverStyle CMS 1.17.2+build-797 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.17.2+build-797_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.19.0+build-802 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.0+build-802_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.17.2+build-797 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.17.2+build-797_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.19.0+build-802 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.0+build-802_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.105.2+build-118](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.105.2+build-118.phar.php) - simple blogging functionality
-* [Comments 0.030.2+build-34](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.030.1+build-33.phar.php) - adds comments functionality to other modules
+* [Blogs 0.106.1+build-120](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.106.1+build-120.phar.php) - simple blogging functionality
+* [Comments 0.030.2+build-34](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_0.030.2+build-34.phar.php) - adds comments functionality to other modules
 * [Content 0.13.1+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.13.1+build-16.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.010.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Cron_0.010.0+build-10.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.4.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Deferred_tasks_0.4.0+build-10.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later

@@ -1,6 +1,6 @@
-[CleverStyle CMS 1.19.3+build-805 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.3+build-805_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.19.4+build-806 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.4+build-806_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.19.3+build-805 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.3+build-805_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.19.4+build-806 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.19.4+build-806_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.106.1+build-120](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.106.1+build-120.phar.php) - simple blogging functionality
@@ -20,6 +20,7 @@ Modules:
 Plugins:
 * [Fotorama 4.6.2-cs4](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Fotorama_4.6.2-cs4.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
+* [Prism 0.0.1-cs2](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Prism_0.0.1-cs2.phar.php) - integration of [Prism](http://prismjs.com/index.html) syntax highlighter into CleverStyle CMS
 * [TinyMCE 4.1.6-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.6-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:

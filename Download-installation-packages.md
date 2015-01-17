@@ -20,7 +20,7 @@ Modules:
 Plugins:
 * [Fotorama 4.6.2-cs4](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Fotorama_4.6.2-cs4.phar.php) - integration of [Fotorama](https://github.com/artpolikarpov/fotorama) jQuery gallery into CleverStyle CMS
 * [SimpleImage 2.5.3-cs1](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_SimpleImage_2.5.3-cs1.phar.php) - integration of [SimpleImage](https://github.com/claviska/SimpleImage) class into CleverStyle CMS
-* [Prism 0.0.1-cs2](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Prism_0.0.1-cs2.phar.php) - integration of [Prism](http://prismjs.com/index.html) syntax highlighter into CleverStyle CMS
+* [Prism 0.0.1-cs3](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/plugin_Prism_0.0.1-cs3.phar.php) - integration of [Prism](http://prismjs.com/index.html) syntax highlighter into CleverStyle CMS
 * [TinyMCE 4.1.6-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.6-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:

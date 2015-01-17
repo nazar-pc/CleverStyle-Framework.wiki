@@ -24,7 +24,7 @@ Plugins:
 * [TinyMCE 4.1.6-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.6-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:
-* [DarkEnergy 1.4.4+build-15](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.4.4+build-15.phar.php) - Dark theme used on CleverStyle.org
+* [DarkEnergy 1.4.5+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.4.5+build-16.phar.php) - Dark theme used on CleverStyle.org
 * [Tenebris 1.9.3+build-21](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.9.3+build-21.phar.php) - Another dark theme designed by Dmitry Kirsanov
 
 ### TROUBLESHOOTING:

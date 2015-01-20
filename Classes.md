@@ -2,6 +2,7 @@
 
 | namespace\class              | Description                                                                                                            |
 |------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| \cs\_SERVER                  | class is used to wrap `$_SERVER` superglobal variable                                                                  |
 | \cs\Cache                    | caching interface                                                                                                      |
 | \cs\Cache\Prefix             | class is used for simplified work with cache, when using common prefix                                                 |
 | \cs\Config                   | routing, modules defining, and configuration getting/setting                                                           |

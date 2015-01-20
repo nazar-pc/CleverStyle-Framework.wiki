@@ -39,7 +39,7 @@ Here you can find all useful information:
 * [Classes autoloading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes-autoloading)
 * [Page title and content](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-title-and-content)
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
-* [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
+* [$_SERVER](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$_SERVER)
 
 ### Advanced [Backend] [dev]
 * [Testing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Testing)
@@ -47,6 +47,7 @@ Here you can find all useful information:
 * [Components dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#backend)
 * [Routing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Routing)
+* [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
 
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)

@@ -1,17 +1,17 @@
-[CleverStyle CMS 1.22.2+build-811 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.22.2+build-811_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.25.0+build-822 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.25.0+build-822_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.22.2+build-811 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.22.2+build-811_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.25.0+build-822 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.25.0+build-822_Full.phar.php) - Core with all components mentioned below
 
 Modules:
-* [Blogs 0.107.1+build-122](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.107.1+build-122.phar.php) - simple blogging functionality
+* [Blogs 0.108.0+build-123](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.108.0+build-123.phar.php) - simple blogging functionality
 * [Comments 0.030.2+build-34](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Comments_0.030.2+build-34.phar.php) - adds comments functionality to other modules
 * [Content 0.13.2+build-17](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Content_0.13.2+build-17.phar.php) - simple content functionality. May be used by other components or stand-alone
 * [Cron 0.010.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Cron_0.010.0+build-10.phar.php) - provides GUI for crontab, scheduled tasks
 * [Deferred tasks 0.4.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Deferred_tasks_0.4.0+build-10.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.2.0+build-6](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Disqus_1.2.0+build-6.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.010+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Feedback_0.010+build-10.phar.php) - simple feedback module, sends message to admin's email
-* [HybridAuth 2.2.2+git-cs9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs9.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
-* [OAuth2 1.0.0+build-51](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_1.0.0+build-51.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
+* [HybridAuth 2.2.2+git-cs10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs10.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
+* [OAuth2 1.1.0+build-52](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_1.1.0+build-52.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.038.3+build-51](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.038.3+build-51.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components
 * [Plupload 2.1.2-cs13](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs13.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Polls 1.7.0+build-9](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Polls_1.7.0+build-9.phar.php) - provides polls functionality to other modules
@@ -24,8 +24,8 @@ Plugins:
 * [TinyMCE 4.1.6-cs3](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/plugin_TinyMCE_4.1.6-cs2.phar.php) - integration of [TinyMCE](https://github.com/tinymce/tinymce) WYSIWYG Editor for providing simpler content editing
 
 Themes:
-* [DarkEnergy 1.4.5+build-16](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.4.5+build-16.phar.php) - Dark theme used on CleverStyle.org
-* [Tenebris 1.9.3+build-21](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.9.3+build-21.phar.php) - Another dark theme designed by Dmitry Kirsanov
+* [DarkEnergy 1.5.0+build-18](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_DarkEnergy_1.4.5+build-16.phar.php) - Dark theme used on CleverStyle.org
+* [Tenebris 1.10.0+build-22](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/theme_Tenebris_1.10.0+build-22.phar.php) - Another dark theme designed by Dmitry Kirsanov
 
 ### TROUBLESHOOTING:
 

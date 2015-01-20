@@ -79,7 +79,7 @@ Trigger::instance()->register('System/User/construct/after', function () {
 });
 Language::instance();
 Index::instance();
-shutdown_function(false);
+shutdown_function(true);
 ```
 
-With `shutdown_function(false);` we simulated regular page rendering with all default output.
+With `shutdown_function(true);` we simulated regular page rendering with all default output, otherwise default rendering will not be called.

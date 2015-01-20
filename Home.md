@@ -46,6 +46,7 @@ Here you can find all useful information:
 * [System classes extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/System-classes-extension)
 * [Components dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#backend)
+* [Routing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Routing)
 
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)

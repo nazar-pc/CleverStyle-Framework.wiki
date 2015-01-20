@@ -2,10 +2,12 @@ Every described below element is optional, even empty directory in `components/m
 
 ### File system structure of module
 * admin
+	* Controller.php
 	* index.json
 	* index.php
 	* prepare.php
 * api
+	* Controller.php
 	* index.json
 	* index.php
 	* index.{http_method_lowercase}.php
@@ -22,6 +24,7 @@ Every described below element is optional, even empty directory in `components/m
 	* storage.json
 	* update
 	* update_db
+* Controller.php
 * fs.json
 * index.html / index.php
 * index.json
@@ -30,6 +33,9 @@ Every described below element is optional, even empty directory in `components/m
 * readme.html / readme.txt
 * trigger.php
 * versions.json
+
+#### admin/Controller.php
+Controller with static methods that is used in controller-based routing.
 
 #### admin/index.json
 Describes module routing for administration pages. May have:
@@ -121,6 +127,10 @@ will be changed into
 
 #### admin/prepare.php
 First file of module, which will be called on any administration page. Usually is used to make some preparation procedures.
+
+#### api/Controller.php
+Completely the same as for `admin/Controller.php`, but for API.
+The only difference if that methods also may have suffixes of http methods like `Controller::index_{http_method_lowercase}.php`.
 
 #### api/index.json
 Completely the same as for `admin/index.json`, but for API.
@@ -218,6 +228,9 @@ Example of files structure:
 * meta/update_db/posts/1.0.2/MySQLi.sql
 
 Where 1.0.2 - module version from `versions.json` file.
+
+#### api/Controller.php
+The same as `admin/Controller.php`.
 
 #### fs.json
 This file contains paths of all files of module. All paths are relative, relatively to the module directory. This file is used during module updating in order to make this process correct. File is created automatically during module building process.

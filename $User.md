@@ -245,10 +245,6 @@ Disable memory cache to decrease RAM usage when working with large number of use
 * last_ip
 * last_online
 * avatar
-* user_agent
-* ip
-* forwarded_for
-* client_ip
 
 All properties are accessed through "magic" methods. Every property have PhpDoc section, so, type and format you can see there. All properties have simple scalar values.
 
@@ -420,9 +416,5 @@ This class has next public properties:
 * last_ip
 * last_online
 * avatar
-* user_agent
-* ip
-* forwarded_for
-* client_ip
 
 All properties are accessed through "magic" methods. Every property have PhpDoc section, so, type and format you can see there. All properties have simple scalar values.

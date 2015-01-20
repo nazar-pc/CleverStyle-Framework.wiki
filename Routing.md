@@ -64,7 +64,7 @@ Rules about methods existence similar to files, controllers classes are differen
 Also, please, note that `\cs\Index::$route_ids` and `\cs\Index::$route_paths` are passed as arguments into methods for convenience (next section for details).
 
 ### `\cs\Config::$route`, `\cs\Index::$route_ids` and `\cs\Index::$route_paths`
-`\cs\Config::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements.
+`\cs\Config::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
 
 Later before actual including of files or calling on controller methods this array is separated on two:
 * `\cs\Index::$route_ids` - contains only parts that are integers

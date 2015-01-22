@@ -18,7 +18,6 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * cancel()
 * save()
 * reload_languages()
-* update_clangs()
 * reload_themes()
 * module()
 
@@ -60,9 +59,6 @@ Is used for saving changes in configuration.
 
 #### reload_languages()
 Is used by system module, updates list of installed languages.
-
-#### array update_clangs()
-Load and save clangs of all languages in cache for multilingual functionality. Used by system
 
 #### reload_themes()
 Is used by system module, updates list of installed themes.

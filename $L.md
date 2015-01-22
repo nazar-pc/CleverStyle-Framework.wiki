@@ -13,6 +13,7 @@ $L	= \cs\Language::instance();
 
 `$L` object has next public methods:
 * init()
+* url_language()
 * get()
 * set()
 * format()
@@ -20,8 +21,11 @@ $L	= \cs\Language::instance();
 * to_locale()
 * change()
 
-#### init($active_languages : string[], $language : string)
+#### init()
 Method for initialization, is used by system.
+
+#### bool|string url_language($url = false : bool|string)
+Does URL have language prefix. If there is language prefix - language will be returned, `false` otherwise.
 
 #### string get($item : string, $language = false : bool|string)
 Get translation.

@@ -31,7 +31,7 @@ Every described below element is optional, even empty directory in `components/m
 * license.html / license.txt
 * meta.json
 * readme.html / readme.txt
-* trigger.php
+* events.php
 * versions.json
 
 #### admin/Controller.php
@@ -306,8 +306,8 @@ Specifies plugins and/or modules, that are needed for module workability. Format
 #### readme.html / readme.txt
 Readme file with extended description of module and some other additional information.
 
-#### trigger.php
-This file is included on every page, even when module is not installed or enabled. It is used mainly for [triggers registration](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Triggers#wiki-registration), but also may be used for other purposes.
+#### events.php
+This file is included on every page, even when module is not installed or enabled. It is used mainly for [events subscribing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing), but also may be used for other purposes.
 
 #### versions.json
 Contains array of module versions, is used during update process.

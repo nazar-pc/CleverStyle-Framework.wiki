@@ -1,4 +1,4 @@
-`$Encryption` - is system object, that responses for encription functionality, instance can be obtained in such way:
+`$Encryption` - is system object, that responses for encryption functionality, instance can be obtained in such way:
 ```php
 <?php
 $Encryption	= \cs\Encryption::instance();

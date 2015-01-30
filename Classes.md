@@ -10,6 +10,8 @@
 | \cs\Core                     | low level system configuration, provides encryption, sending API requests                                              |
 | \cs\DB                       | Databases interface                                                                                                    |
 | \cs\DB\Accessor              | abstract class, is used for simplifying work with db                                                                   |
+| \cs\Encryption               | encryption functionality                                                                                               |
+| \cs\Event                    | events subscribing and dispatching                                                                                     |
 | \cs\Group                    | all work with groups                                                                                                   |
 | h                            | interface for html generation (inherits everything from `h\Base` class)                                                |
 | h\Base                       | inherits basic functionality from `nazarpc\BananaHTML` and customizes it for CleverStyle CMS                           |
@@ -22,7 +24,6 @@
 | \cs\Permission               | all work with permissions                                                                                              |
 | \cs\Storage                  | files storing interface                                                                                                |
 | \cs\Text                     | multilingual user content                                                                                              |
-| \cs\Trigger                  | triggers registration and running                                                                                      |
 | \cs\User                     | all work with users                                                                                                    |
 | \cs\User\Properties          | simplified access to user data                                                                                         |
 

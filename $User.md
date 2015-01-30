@@ -311,75 +311,93 @@ Trigger is running at the end of constructor
 
 #### System/User/registration/before
 Is running before registration, `return false` stops and cancels registration process. Parameters array:
-
-	[
-		'email'	=> email
-	]
+```
+[
+	'email'	=> email
+]
+```
 
 #### System/User/registration/after
 Is running after registration, `return false` stops and cancels registration process. Parameters array:
-
-	[
-		'id'	=> user_id
+```
+[
+	'id'	=> user_id
 	]
 
 #### System/User/registration/confirmation/before
 Is running before registration confirmation, `return false` stops and cancels registration process. Parameters array:
-
-	[
-		'reg_key'	=> reg_key
-	]
+```
+[
+	'reg_key'	=> reg_key
+]
+```
 
 #### System/User/registration/confirmation/after
 Is running after registration confirmation, `return false` stops and cancels registration process. Parameters array:
-
-	[
-		'id'	=> user_id
-	]
+```
+[
+	'id'	=> user_id
+]
+```
 
 #### System/User/del/before
 Is running before user (and bot) deletion. Parameters array:
-
-	[
-		'id'	=> user_id	//id or array of ids
-	]
+```
+[
+	'id'	=> user_id	//id or array of ids
+]
+```
 
 #### System/User/del/after
 Is running after user (and bot) deletion. Parameters array:
-
-	[
-		'id'	=> user_id	//id or array of ids
-	]
+```
+[
+	'id'	=> user_id	//id or array of ids
+]
+```
 
 #### System/User/add_bot
 Is running after successful bot addition. Parameters array:
-
-	[
-		'id'	=> bot_id
-	]
+```
+[
+	'id'	=> bot_id
+]
+```
 
 #### System/User/get_contacts
 Trigger is used by modules in order to determine contacts (friends) of specified user. Parameters array:
-
-	[
-		'id'		=> user_id,
-		'contacts'	=> &$contacts	//Array of user id
-	]
+```
+[
+	'id'		=> user_id,
+	'contacts'	=> &$contacts	//Array of user id
+]
+```
 
 `&$contacts` parameter contains list of unique users ids.
 
 #### System/User/del_session/before
 Trigger is running before session deletion
+```
+[
+	'id'	=> session_id
+]
+```
 
 #### System/User/del_session/after
 Trigger is running after session deletion
+```
+[
+	'id'	=> session_id
+]
+```
 
 #### System/User/del_all_sessions
 Trigger is running before deleting of all sessions. Parameters array:
-
-	[
-		'id'	=> user_id
-	]
+```
+[
+	'id'	=> user_id
+]
+```
 
 <a name="properties-class" />
 ###[Up](#) \cs\User\Properties class

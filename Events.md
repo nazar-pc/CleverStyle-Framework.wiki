@@ -49,7 +49,6 @@ Example:
 ```
 Parameter `$data` in callback is used to put some addition information of context into callback.
 In this case, `$data['name']` contains name of installable module, and module can perform some additional operations when it installs, for example, set default configuration parameters.
-Callback might have up to 10 arguments, each argument also might be passed by reference if needed.
 
 ###[Up](#up) Unsubscribing from event
 Sometimes it may be necessary to unsubscribe from event, this can be done with `::off()` method:

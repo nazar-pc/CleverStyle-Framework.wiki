@@ -46,7 +46,7 @@ server {
 		}
 		location ~ \.html$ {
 			add_header Content-Encoding gzip;
-			add_header Content-Type htxt/html;
+			add_header Content-Type text/html;
 			add_header Cache-Control "max-age=2592000, public";
 		}
 	}

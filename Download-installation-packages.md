@@ -1,6 +1,6 @@
-[CleverStyle CMS 1.40.2+build-853 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.40.2+build-853_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.41.2+build-856 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.41.2+build-856_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.40.2+build-853 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.40.2+build-853_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.41.2+build-856 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.41.2+build-856_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.109.1+build-126](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.109.1+build-126.phar.php) - simple blogging functionality
@@ -16,7 +16,7 @@ Modules:
 * [Plupload 2.1.2-cs14](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Plupload_2.1.2-cs14.phar.php) - integration of [Plupload](https://github.com/moxiecode/plupload) for files uploading, adds files uploading functionality to other modules
 * [Polls 1.8.0+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Polls_1.8.0+build-10.phar.php) - provides polls functionality to other modules
 * [Shop 0.98.4+build-136](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Shop_0.98.4+build-136.phar.php) - provides simple, but highly extensible and customizable shopping functionality
-* [Static pages 0.053.0+build-56](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.053.0+build-56.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
+* [Static pages 0.053.1+build-57](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Static_pages_0.053.1+build-57.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 * [WebSockets 0.23.1+build-34](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_WebSockets_0.23.1+build-34.phar.php) - allows to create static pages like About page or pages without interface, for example for site owner verification
 
 Plugins:

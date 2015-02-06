@@ -3,7 +3,7 @@
 L	= window.cs.Language;
 ```
 
-Object contains is similar to [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) object on backend, but have less number of methods.
+Object is similar to [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) object on backend, but have less number of methods.
 
 `L` is used only because it is short for frequent usage
 

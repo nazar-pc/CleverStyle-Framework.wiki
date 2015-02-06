@@ -123,6 +123,8 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 
 ### System objects [Frontend] [dev]
 Some global system objects in Frontend
+* [Event](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Event)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Event#methods)
 * [L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L) (from Language)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#properties)

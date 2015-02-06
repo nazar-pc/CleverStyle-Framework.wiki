@@ -7,6 +7,8 @@ General workflow:
 * someone subscribe for event somewhere in code (even several times)
 * event is dispatched from another place
 
+NOTE: all examples will be shown for backend `\cs\Event` class, but are the same for frontend `cs.Event` object.
+
 <a name="naming" />
 ###[Up](#up) Events naming
 

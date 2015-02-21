@@ -40,6 +40,12 @@ Here you can find all useful information:
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
 * [$_SERVER](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$_SERVER)
 
+### CleverStyle CMS-specific features [Backend] [Frontend] [dev]
+* [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
+* [Superglobals](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Superglobals)
+* [exit/die](https://github.com/nazar-pc/CleverStyle-CMS/wiki/exit_die)
+* [Headers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Headers)
+
 ### Advanced [Backend] [dev]
 * [Testing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Testing)
 * [System classes extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/System-classes-extension)
@@ -51,9 +57,6 @@ Here you can find all useful information:
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#frontend)
-
-### Specific features [Backend] [Frontend] [dev]
-* [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
 
 ### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.

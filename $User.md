@@ -322,7 +322,8 @@ Is running after registration, `return false` stops and cancels registration pro
 ```
 [
 	'id'	=> user_id
-	]
+]
+```
 
 #### System/User/registration/confirmation/before
 Is running before registration confirmation, `return false` stops and cancels registration process. Parameters array:

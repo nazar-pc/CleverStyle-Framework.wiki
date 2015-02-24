@@ -53,6 +53,7 @@ Here you can find all useful information:
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#backend)
 * [Routing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Routing)
 * [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
+* [Cook UIkit theme](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cook-UIkit-theme)
 
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)

@@ -1,6 +1,6 @@
-[CleverStyle CMS 1.54.0+build-880 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.54.0+build-880_Core.phar.php) - Core without built-in components
+[CleverStyle CMS 1.54.1+build-881 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.54.1+build-881_Core.phar.php) - Core without built-in components
 
-[CleverStyle CMS 1.54.0+build-880 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.54.0+build-880_Full.phar.php) - Core with all components mentioned below
+[CleverStyle CMS 1.54.1+build-881 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.54.1+build-881_Full.phar.php) - Core with all components mentioned below
 
 Modules:
 * [Blogs 0.111.0+build-129](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Blogs_0.111.0+build-129.phar.php) - simple blogging functionality
@@ -10,7 +10,7 @@ Modules:
 * [Deferred tasks 0.5.1+build-12](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Deferred_tasks_0.5.1+build-12.phar.php) - deferred tasks allows other components to create tasks, that can be executed not immediately, but little bit later
 * [Disqus 1.3.0+build-7](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Disqus_1.3.0+build-7.phar.php) - integration of Disqus commenting service, adds comments functionality to other modules
 * [Feedback 0.010+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Feedback_0.010+build-10.phar.php) - simple feedback module, sends message to admin's email
-* [HttpServer 0.7.1+build-10](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Http_server_0.7.1+build-10.phar.php) - Http server based on [React](https://github.com/reactphp/react), potentially consumes less memory and works much faster that mod-php5 and php-fpm (and even pure HHVM too)
+* [HttpServer 0.7.2+build-11](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_Http_server_0.7.2+build-11.phar.php) - Http server based on [React](https://github.com/reactphp/react), potentially consumes less memory and works much faster that mod-php5 and php-fpm (and even pure HHVM too)
 * [HybridAuth 2.2.2+git-cs17](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_HybridAuth_2.2.2+git-cs17.phar.php) - module wrapper for [HybridAuth](https://github.com/hybridauth/hybridauth) library for integration with social networks and other services - authentication and contacts detection
 * [OAuth2 1.6.0+build-58](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/module_OAuth2_1.6.0+build-58.phar.php) - provides realization of OAuth 2 authorization protocol (server side)
 * [Photo gallery 0.040.0+build-54](https://dl.dropboxusercontent.com/u/62195352/CleverStyle%20CMS/module_Photo_gallery_0.040.0+build-54.phar.php) - simple photo gallery module, powered by Fotorama, Plupload and SimpleImage components

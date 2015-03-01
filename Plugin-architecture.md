@@ -86,7 +86,7 @@ Main description file of plugin. This file is required for plugin building, in o
 }
 ```
 Some properties are not obvious:
-* provide - allows to specify a set of features, provided by this plugin. If other plugin with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
+* provide - allows to specify a set of features, provided by this plugin. If other plugin or module with such feature already installed - system will not allow to install another one in order to eliminate conflicts of functionality.
 * multilingual - just hint, which level of multilingual capabilities is supported by plugin. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
@@ -96,20 +96,17 @@ If this file exists it should have at least next properties:
 * description - short plugin description in few words
 * author - author of the plugin
 * license - license of plugin
+* provide - what functionality plugin provides, might be an array
 
-The most complex plugins may have more flexible interaction with other components than just providing of some functionality. In such cases two additional properties are used:
-* conflict
+Other possible properties are:
+* website
+* multilingual
+* languages
 * require
-
-Also sometimes dependencies are not required, but may extend plugin functionality - in such cases there is possibility to specify additional non-required dependencies with property:
 * optional
+* conflict
 
-##### conflict
-Specify plugins and/or modules, that conflicts with this plugin.
-
-Format:
-* `"Plugin_name=>1.1"` - means, that plugin conflicts with component *Plugin_name* with version => 1.1
-* `["Plugin_name=>1.1", "Some_module"]` - conflicts with *Plugin_name* with version => 1.1 and any version of *Some_module*
+[Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 
 ##### require
 Specifies plugins and/or modules, that are needed for plugin workability. Format of parameter the same as for *conflict*.

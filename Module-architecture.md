@@ -274,34 +274,29 @@ Main description file of module. A little bit extended in comparison with the sa
 ```
 
 Some properties are not obvious:
-* provide - allows to specify a set of features, provided by this module. If other module with such features is installed before - system will not allow to install another one in order to eliminate conflicts of functionality.
+* provide - allows to specify a set of features, provided by this module. If other plugin or module with such feature already installed - system will not allow to install another one in order to eliminate conflicts of functionality.
 * multilingual - just hint, which level of multilingual capabilities is supported by module. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
 * package - package name
 * category - always *modules* for modules
 * version - package version in order to distinguish different versions of the same module
-* update_from_version - allows to limit minimal version, that may be updated by this package
 * description - short module description in few words
 * author - author of the module
 * license - license of module
+* provide - what functionality module provides, might be an array
 
-The most complex modules may have more flexible interaction with other components than just providing of some functionality. In such cases two additional properties are used:
-* conflict
+Other possible properties are:
+* website
+* db_support
+* storage_support
+* multilingual
+* languages
 * require
-
-Also sometimes dependencies are not required, but may extend module functionality - in such cases there is possibility to specify additional non-required dependencies with property:
 * optional
+* conflict
 
-##### conflict
-Specify plugins and/or modules, that conflicts with this plugin.
-
-Format:
-* `"Plugin_name=>1.1"` - means, that module conflicts with component *Plugin_name* with version => 1.1
-* `["Plugin_name=>1.1", "Some_module"]` - conflicts with *Plugin_name* with version => 1.1 and any version of *Some_module*
-
-##### require
-Specifies plugins and/or modules, that are needed for module workability. Format of parameter the same as for *conflict*.
+[Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 
 #### readme.html / readme.txt
 Readme file with extended description of module and some other additional information.

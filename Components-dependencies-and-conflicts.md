@@ -71,7 +71,7 @@ It is possible to declare dependency on specific version of component. In exampl
 You can use operators `>`, `<`, `=`, `>=` (also as synonym `=>` is supported) and `<=` here, but only one at a time.
 
 ### Multiple dependencies
-If you need to depend or conflict with multiple packages - just specify them as array:
+If you need to require or conflict with multiple packages - just specify them as array:
 ```json
 {
     "require" : [

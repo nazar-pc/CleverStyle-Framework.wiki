@@ -41,7 +41,7 @@ Conflicts are simpler: each component can conflict directly with `conflict` para
 
 Dependencies are more complex:
 * dependencies that are mandatory for component operation may be specified in `require` parameter in `meta.json`, it is possible to specify both exact components names and provided functionality in `provide` parameter of `meta.json`
-* optional dependencies may be specified with `optional` parameter of `meta.json`
+* optional dependencies may be specified with `optional` parameter of `meta.json`, syntax the same as for `require`
 * there can be reverse dependencies using `provide` parameter in `meta.json` (see below)
 
 ### Reverse dependencies
@@ -68,7 +68,27 @@ Also, you can extend not only by component name, but also by functionality, just
 
 ### Dependency on specific version
 It is possible to declare dependency on specific version of component. In example above you can see that component depends on `System` with version that is greater or equal than `0.589`.
-You can use operators `>`, `<`, `=`, `>=` and `<=` here, but only one at a time.
+You can use operators `>`, `<`, `=`, `>=` (also as synonym `=>` is supported) and `<=` here, but only one at a time.
+
+### Multiple dependencies
+If you need to depend or conflict with multiple packages - just specify them as array:
+```json
+{
+    "require" : [
+        "System>=1.50",
+        "composer"
+    }
+}
+```
+or even limit version of packages from lower and upper sides:
+```json
+{
+    "require" : [
+        "System>=1.50",
+        "System<2.0"
+    }
+}
+```
 
 ### Updating
 While there is an update feature, sometimes component might be unable to update from very old version to current directly (though, you might be able to achieve this with incremental updates).

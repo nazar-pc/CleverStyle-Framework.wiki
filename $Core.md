@@ -14,7 +14,6 @@ Object provides loading of base system configuration, API requests sending.
 `$Core` object has next public methods:
 * get()
 * set()
-* api_request()
 
 #### bool|string get($item : string)
 Getting of base configuration parameter (which are defined in configuration file).
@@ -34,14 +33,6 @@ Setting of base configuration parameter (available only at object construction, 
 $Core			= \cs\Core::instance();
 $Core->set('parameter', 'value');
 $Core->parameter	= 'value';
-```
-
-#### array api_request($path : string, $data : mixed)
-Is used for api requests. Such requests will be called for every physical mirror (excluding current).
-```php
-<?php
-$Core	= \cs\Core::instance();
-$Core->api_request('System/admin/cache/clean_pcache/api');
 ```
 
 <a name="constants" />

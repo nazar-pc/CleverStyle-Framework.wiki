@@ -19,7 +19,6 @@ $User	= \cs\User::instance();
 * user()
 * guest()
 * bot()
-* system()
 * get_id()
 * avatar()
 * username()
@@ -100,9 +99,6 @@ Is guest
 
 #### bool bot()
 Is bot
-
-#### bool system()
-Is system
 
 #### bool|int get_id($login_hash : string)
 Get user id by login or email hash (sha224) (hash from lowercase string)

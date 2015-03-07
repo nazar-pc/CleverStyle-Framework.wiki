@@ -50,6 +50,11 @@ server {
 			add_header Cache-Control "max-age=2592000, public";
 		}
 	}
+	# Some headers to improve security when dealing with downloaded content
+	location /storage/public {
+		add_header X-Frame-Options DENY;
+		add_header Content-Type application/octet-stream;
+	}
 	# Exclude files inside temp directory from next rule
 	location ~ ^/storage/temp/.*\.php$ {}
 	# Deny access to all *.php files

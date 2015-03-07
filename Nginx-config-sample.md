@@ -55,8 +55,8 @@ server {
 		add_header X-Frame-Options DENY;
 		add_header Content-Type application/octet-stream;
 	}
-	# Exclude files inside temp directory from next rule
-	location ~ ^/storage/temp/.*\.php$ {}
+	# Exclude files inside temp directory and directory for public uploads from next rule
+	location ~ ^/storage/(temp|public)/.*\.php$ {}
 	# Deny access to all *.php files
 	location ~ \.php$ {
 		error_page 404 = /index.php;

@@ -22,26 +22,26 @@ This type of routing is very simple.
 
 Independently on path `working_dir/index.php` file will be included if exists. If page url doesn't have any `path` - this will be the only file included.
 
-If `path` is present then additionally `working_directory/path.php` file will be included (may not exist if there is `sub_path` in `index.json` ([about index.json](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture#adminindexjson)).
+If `path` is present then additionally `working_dir/path.php` file will be included (may not exist if there is `sub_path` in `index.json` ([about index.json](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture#adminindexjson)).
 
-If `sub_path` is present then additionally `working_directory/path/sub_path.php` file will be included.
+If `sub_path` is present then additionally `working_dir/path/sub_path.php` file will be included.
 
 #### File-based routing for API
 There are some additional rules for API to improve routing for RESTful API.
 
 First of all, in addition to:
 * `working_dir/index.php`
-* `working_directory/path.php`
-* `working_directory/path/sub_path.php`
+* `working_dir/path.php`
+* `working_dir/path/sub_path.php`
 
 files that all become optional next files will be checked and included:
 * `working_dir/index_{request_method_lowercase}.php`
-* `working_directory/path_{request_method_lowercase}.php`
-* `working_directory/path/sub_path_{request_method_lowercase}.php`
+* `working_dir/path_{request_method_lowercase}.php`
+* `working_dir/path/sub_path_{request_method_lowercase}.php`
 
 So, all regular files names will be suffixed by underscore and request method.
 
-Also routes processing is more strict. In case when neither `working_directory/path/sub_path.php` nor `working_directory/path/sub_path_{request_method_lowercase}.php` file exists (and similarly for situations when there is no `sub_path` or `path`) then `404 Not Found` response will be generated (in non-API calls it would result in page without content).
+Also routes processing is more strict. In case when neither `working_dir/path/sub_path.php` nor `working_dir/path/sub_path_{request_method_lowercase}.php` file exists (and similarly for situations when there is no `sub_path` or `path`) then `404 Not Found` response will be generated (in non-API calls it would result in page without content).
 
 And the last - if there is second level of routing in `index.json` - `sub_path` is required to be specified (alternatively module may change this behavior with trigger `System/Config/pre_routing_replace` or `System/Config/routing_replace`), but system will not do that).
 

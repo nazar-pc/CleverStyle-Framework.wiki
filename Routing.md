@@ -61,15 +61,15 @@ Rules about methods existence similar to files, controllers classes are differen
 * `\cs\modules\Module_name\admin\Controller`
 * `\cs\modules\Module_name\api\Controller`
 
-Also, please, note that `\cs\Index::$route_ids` and `\cs\Index::$route_paths` are passed as arguments into methods for convenience (next section for details).
+Also, please, note that `\cs\Route::$ids` and `\cs\Route::$paths` are passed as arguments into methods for convenience (next section for details).
 
-### `\cs\Config::$route`, `\cs\Index::$route_ids` and `\cs\Index::$route_paths`
-`\cs\Config::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
+### `\cs\Route::$route`, `\cs\Route::$ids` and `\cs\Route::$paths`
+`\cs\Route::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
 
 Later before actual including of files or calling on controller methods this array is separated on two:
-* `\cs\Index::$route_ids` - contains only parts that are integers
-* `\cs\Index::$route_paths` - contains non-integers parts that are used for, basically, routing
+* `\cs\Route::$ids` - contains only parts that are integers
+* `\cs\Route::$paths` - contains non-integers parts that are used for, basically, routing
 
 This is done for convenience, because usually integers represent some kind of id or page number and it is very useful to have them separately from the rest.
 
-This means, that `api/Module_name/items/10/comments/5` will be mapped to file `working_dir/items/comments.php` and `\cs\Index::$route_ids` will contain `[10, 5]`.
+This means, that `api/Module_name/items/10/comments/5` will be mapped to file `working_dir/items/comments.php` and `\cs\Route::$ids` will contain `[10, 5]`.

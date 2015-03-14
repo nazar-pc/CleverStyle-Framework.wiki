@@ -22,6 +22,7 @@
 | \cs\Menu                     | menu class is used in administration for generating second and third level of menu                                     |
 | \cs\Page                     | resulting page generation                                                                                              |
 | \cs\Permission               | all work with permissions                                                                                              |
+| \cs\Route                    | route processing                                                                                                       |
 | \cs\Storage                  | files storing interface                                                                                                |
 | \cs\Text                     | multilingual user content                                                                                              |
 | \cs\User                     | all work with users                                                                                                    |

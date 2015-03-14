@@ -30,6 +30,7 @@ After this manipulation `$_SERVER` becomes an object with set of useful properti
 | request_uri       | Request uri                                                                                       |
 | request_method    | Request method                                                                                    |
 | secure            | Is requested with HTTPS                                                                           |
+| protocol          | `http` or `https`                                                                                 |
 | user_agent        | User agent                                                                                        |
 
 

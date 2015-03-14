@@ -53,8 +53,6 @@ Is called automatically before destruction, runs execution of modules, plugins, 
 * apply_button
 * cancel_button_back
 * custom_buttons
-* route_path
-* route_ids
 
 #### Content
 String with main page content, which may be added with `$Index->content()` method.
@@ -87,12 +85,6 @@ Boolean, changes behavior of cancel button to work as "back" button, `false` by 
 
 #### custom_buttons
 String, allows to add custom buttons after save/apply/cancel/reset button.
-
-#### route_path
-Like Config::$route property, but excludes numerical items
-
-#### route_ids
-Like Config::$route property, but only includes numerical items (opposite to route_path property)
 
 <a name="triggers" />
 ###[Up](#) Triggers

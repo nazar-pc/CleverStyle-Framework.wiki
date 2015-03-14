@@ -13,13 +13,13 @@ This object allow to get configuration of any module/plugin/block, and also gene
 `$Config` object has next public methods:
 * base_url()
 * core_url()
-* process_route()
 * apply()
 * cancel()
 * save()
 * reload_languages()
 * reload_themes()
 * module()
+* can_be_admin()
 
 #### string base_url()
 Method returns string with base url of current mirror. For example:
@@ -31,22 +31,6 @@ Usually, is used to generate full, non-relative url to some page of site.
 
 #### string core_url()
 Similar to base_url(), but returns url of main mirror, not current.
-
-#### bool|string[] process_route($raw_relative_address : string)
-As result returns current route in system in form of array, corrected page address, detects MODULE, that responsible for processing this url,
-whether this is API call, ADMIN page, or HOME page
-
-Example of returned data:
-```json
-{
-	"route"			: ["general"],
-	"relative_address"	: "admin\/System\/general",
-	"ADMIN"			: true,
-	"API"			: false,
-	"MODULE"		: "System",
-	"HOME"			: false
-}
-```
 
 #### bool apply()
 Is used for applying of system configuration without its saving. This is helpful sometimes, because in case, if changes broke your system - you can clean cache even manually, and restore site workability.
@@ -66,6 +50,9 @@ Is used by system module, updates list of installed themes.
 #### \cs\Config\Module_Properties module($module_name : string)
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class `\cs\Config\Module_Properties`.
 
+#### can_be_admin
+Is used by system, if `false` - user can't be admin, because it is restricted by configuration (by IP or in some other way).
+
 <a name="properties" />
 ###[Up](#) Properties
 
@@ -77,9 +64,6 @@ One of the most useful methods. Allows to store configuration of specified modul
 * components *
 * replace *
 * routing *
-* route
-* server
-* can_be_admin
 
 \* these properties are writable for administrators and read-only for others
 
@@ -372,41 +356,6 @@ Property store routs replacing rules, they are applied to current rule on every 
 	]
 }
 ```
-#### route
-Property contains array of current page url paths. For page *admin/System/general/system* (JSON only for presentation, property returns regular php array):
-```json
-[
-	"general",
-	"system"
-]
-```
-Module name and prefix *admin/api* is not accounted.
-
-#### server
-Property contains array with information about type of protocol (http/https), host, url of page without modifications (JSON only for presentation, property returns regular php array):
-```json
-{
-	"raw_relative_address": "admin\/System\/general\/system",
-	"host": "cscms.org",
-	"relative_address": "admin\/System\/general\/system",
-	"protocol": "http",
-	"mirrors": {
-	"count": 1,
-	"http": [
-		"cscms.org"
-	],
-	"https": [
-
-	]
-	},
-	"mirror_index": 0
-}
-```
-
-*mirror_index* - index in system configuration, not in `$Config->server['mirrors']`.
-
-#### can_be_admin
-Property is used by system, if false - user can't be admin, because it is restricted by configuration (by IP or in some other way).
 
 <a name="triggers" />
 ###[Up](#) Triggers

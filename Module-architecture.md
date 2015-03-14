@@ -90,12 +90,12 @@ Describes module routing for administration pages. May have:
 	}
 	```
 
-For example, if module name is *System* (real example), then url's will look as following:
+For example, if module name is *System* (real example), then urls will look as following:
 * System/admin/general/site_info
 * System/admin/general/system
 * System/admin/components/plugins
 
-If some part of url is not specified, the first element of corresponding level will be taken. Next url's will open the same page:
+If some part of url is not specified, the first element of corresponding level will be taken. Next urls will open the same page:
 * System/admin
 * System/admin/general
 * System/admin/general/site_info
@@ -104,7 +104,7 @@ Similarly:
 * System/components
 * System/components/modules
 
-Route may be accessed and read/changed through `$Config->route`. This property contains array of route parts without module name and `admin/api` prefix.
+Route may be accessed and read/changed through `$Route->route`. This property contains array of route parts without module name and `admin/api` prefix.
 
 If parts are specified, system will try to find corresponding files for each part.
 For example, for route

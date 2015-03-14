@@ -49,26 +49,26 @@ And the last - if there is second level of routing in `index.json` - `sub_path` 
 Controller-based routing is similar to files-based, so, read about it first, please.
 
 Difference here is that instead of files static methods are used like follows:
-* `\cs\modules\Module_name\Controller::index($route_ids, $route_paths)`
-* `\cs\modules\Module_name\Controller::path($route_ids, $route_paths)`
-* `\cs\modules\Module_name\Controller::path_sub_path($route_ids, $route_paths)`
-* `\cs\modules\Module_name\api\Controller::index_{request_method_lowercase}($route_ids, $route_paths)`
-* `\cs\modules\Module_name\api\Controller::path_{request_method_lowercase}($route_ids, $route_paths)`
-* `\cs\modules\Module_name\api\Controller::path_sub_path_{request_method_lowercase}($route_ids, $route_paths)`
+* `\cs\modules\Module_name\Controller::index($ids, $path)`
+* `\cs\modules\Module_name\Controller::path($ids, $path)`
+* `\cs\modules\Module_name\Controller::path_sub_path($ids, $path)`
+* `\cs\modules\Module_name\api\Controller::index_{request_method_lowercase}($ids, $path)`
+* `\cs\modules\Module_name\api\Controller::path_{request_method_lowercase}($ids, $path)`
+* `\cs\modules\Module_name\api\Controller::path_sub_path_{request_method_lowercase}($ids, $path)`
 
 Rules about methods existence similar to files, controllers classes are different for regular pages, `admin` pages and `api`, just like files:
 * `\cs\modules\Module_name\Controller`
 * `\cs\modules\Module_name\admin\Controller`
 * `\cs\modules\Module_name\api\Controller`
 
-Also, please, note that `\cs\Route::$ids` and `\cs\Route::$paths` are passed as arguments into methods for convenience (next section for details).
+Also, please, note that `\cs\Route::$ids` and `\cs\Route::$path` are passed as arguments into methods for convenience (next section for details).
 
-### `\cs\Route::$route`, `\cs\Route::$ids` and `\cs\Route::$paths`
+### `\cs\Route::$route`, `\cs\Route::$ids` and `\cs\Route::$path`
 `\cs\Route::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
 
 Later before actual including of files or calling on controller methods this array is separated on two:
 * `\cs\Route::$ids` - contains only parts that are integers
-* `\cs\Route::$paths` - contains non-integers parts that are used for, basically, routing
+* `\cs\Route::$path` - contains non-integers parts that are used for, basically, routing
 
 This is done for convenience, because usually integers represent some kind of id or page number and it is very useful to have them separately from the rest.
 

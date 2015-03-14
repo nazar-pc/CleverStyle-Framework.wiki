@@ -32,7 +32,7 @@ Example of returned data:
 <a name="properties" />
 ###[Up](#) Properties
 
-`$Config` object has next public properties (they are not defined directly, but accessed through magic methods):
+`$Route` object has next public properties (they are not defined directly, but accessed through magic methods):
 
 * mirror_index
 * raw_relative_address

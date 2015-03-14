@@ -414,8 +414,8 @@ Property is used by system, if false - user can't be admin, because it is restri
 *$Config* object supports next triggers:
 * System/Config/before_init
 * System/Config/after_init
-* System/Config/routing_replace
-* System/Config/pre_routing_replace
+* System/Route/routing_replace
+* System/Route/pre_routing_replace
 
 #### System/Config/before_init
 This trigger is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
@@ -423,14 +423,14 @@ This trigger is called right after loading of system configuration, but before s
 #### System/Config/after_init
 This trigger is called right after system initialization (calling `cs\Config::init()` method)
 
-#### System/Config/routing_replace
+#### System/Route/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
 
 Real example, allows to open module by localized module name in url:
 ```php
 <?php
-\cs\Trigger::instance()->register(
-	'System/Config/routing_replace',
+\cs\Event::instance()->register(
+	'System/Route/routing_replace',
 	function ($data) {
 		$L	= \cs\Language::instance();
 		$module	= basename(__DIR__);
@@ -442,8 +442,8 @@ Real example, allows to open module by localized module name in url:
 	}
 );
 ```
-#### System/Config/pre_routing_replace
-Completely similar to *System/Config/routing_replace*, but executes earlier, and is used for special cases with highest priority.
+#### System/Route/pre_routing_replace
+Completely similar to *System/Route/routing_replace*, but executes earlier, and is used for special cases with highest priority.
 
 <a name="module-properties-class" />
 ###[Up](#) \cs\Config\Module_Properties class

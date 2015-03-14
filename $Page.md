@@ -191,7 +191,7 @@ Is used for integration of external login ways (for example, through social netw
 
 `&$list` parameter contains html code, that will be added to the end of login form. Example from HybridAuth module:
 ```php
-\cs\Trigger::instance()->register(
+\cs\Event::instance()->register(
 	'System/Page/external_sign_in_list',
 	function ($data) {
 		$Config			= Config::instance();

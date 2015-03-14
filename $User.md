@@ -300,10 +300,10 @@ Status of not activated user
 * System/User/del_all_sessions
 
 #### System/User/construct/before
-Trigger is running at the beginning of constructor
+Event is running at the beginning of constructor
 
 #### System/User/construct/after
-Trigger is running at the end of constructor
+Event is running at the end of constructor
 
 #### System/User/registration/before
 Is running before registration, `return false` stops and cancels registration process. Parameters array:
@@ -362,7 +362,7 @@ Is running after successful bot addition. Parameters array:
 ```
 
 #### System/User/get_contacts
-Trigger is used by modules in order to determine contacts (friends) of specified user. Parameters array:
+Event is used by modules in order to determine contacts (friends) of specified user. Parameters array:
 ```
 [
 	'id'		=> user_id,
@@ -373,7 +373,7 @@ Trigger is used by modules in order to determine contacts (friends) of specified
 `&$contacts` parameter contains list of unique users ids.
 
 #### System/User/del_session/before
-Trigger is running before session deletion
+Event is running before session deletion
 ```
 [
 	'id'	=> session_id
@@ -381,7 +381,7 @@ Trigger is running before session deletion
 ```
 
 #### System/User/del_session/after
-Trigger is running after session deletion
+Event is running after session deletion
 ```
 [
 	'id'	=> session_id
@@ -389,7 +389,7 @@ Trigger is running after session deletion
 ```
 
 #### System/User/del_all_sessions
-Trigger is running before deleting of all sessions. Parameters array:
+Event is running before deleting of all sessions. Parameters array:
 ```
 [
 	'id'	=> user_id

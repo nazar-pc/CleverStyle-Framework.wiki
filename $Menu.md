@@ -46,4 +46,4 @@ $Menu->add_item('System', 'Optimization', "admin/System/general/optimization");
 `$Menu` object supports next trigger:
 * admin/System/Menu
 
-Trigger is called from `get_menu()` methods when it is necessary to generate menu, no arguments passed into callback.
+Event is called from `get_menu()` methods when it is necessary to generate menu, no arguments passed into callback.

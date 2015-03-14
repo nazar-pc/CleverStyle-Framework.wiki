@@ -31,7 +31,7 @@ The idea here is to keep tracking on all files, that is why if file is kept if o
 First trigger is `System/upload_files/add_tag`, usage:
 ```php
 <?php
-\cs\Trigger::instance()->run(
+\cs\Event::instance()->run(
 	'System/upload_files/add_tag',
 	[
 		'tag'	=> "Items/10",
@@ -47,7 +47,7 @@ Both `tag` and `url` are required.
 Second trigger is `System/upload_files/del_tag`, usage:
 ```php
 <?php
-\cs\Trigger::instance()->run(
+\cs\Event::instance()->run(
 	'System/upload_files/del_tag',
 	[
 		'tag'	=> "Items/10",

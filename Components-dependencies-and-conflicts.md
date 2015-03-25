@@ -37,8 +37,19 @@ Components dependencies are specified in `meta.json` file of [module](https://gi
 
 There are two main types of connections between components: dependencies and conflicts.
 
-Conflicts are simpler: each component can conflict directly with `conflict` parameter in `meta.json` or with any other component that provides the same features with `provide` parameter in `meta.json`.
+## Conflicts
+Conflicts are rather simple: each component can conflict dy component name directly using `conflict` parameter in `meta.json` or with any component that provides the same features with `provide` parameter in `meta.json`.
+Reduced example:
+```json
+{
+    "package"  : "Main_module",
+    "provide"  : "super_feature",
+    "conflict" : "Other_module<=3.0"
+}
+```
+In this example `Main_module` will conflict with any component that provides `super_feature` or with `Other_module` that have version less or equal to `3.0`.
 
+## Dependencies
 Dependencies are more complex:
 * dependencies that are mandatory for component operation may be specified in `require` parameter in `meta.json`, it is possible to specify both exact components names and provided functionality in `provide` parameter of `meta.json`
 * optional dependencies may be specified with `optional` parameter of `meta.json`, syntax the same as for `require`

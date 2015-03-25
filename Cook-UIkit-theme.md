@@ -18,3 +18,7 @@ If you think so too - just remove manually inclusion of all font formats except 
 
 ### LESS files
 Also it is good idea to bundle LESS file with theme configuration inside theme itself because for newer versions of UIkit you'll need to regenerate CSS file using this configuration.
+
+### uk-active support for dropdown items
+As of UIkit 2.17 this feature [become broken](https://github.com/uikit/uikit/issues/699) and UIkit developers do not want to fix it, so we need to do this also:
+in minified css file replace `.uk-nav-dropdown>li>a:focus` with `.uk-nav-dropdown>li>a:focus,.uk-nav-dropdown>li.uk-active>a`

@@ -23,6 +23,7 @@
 | \cs\Page                     | resulting page generation                                                                                              |
 | \cs\Permission               | all work with permissions                                                                                              |
 | \cs\Route                    | route processing                                                                                                       |
+| \cs\Session                  | responsible for current user session                                                                                   |
 | \cs\Storage                  | files storing interface                                                                                                |
 | \cs\Text                     | multilingual user content                                                                                              |
 | \cs\User                     | all work with users                                                                                                    |

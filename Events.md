@@ -140,8 +140,8 @@ if (!\cs\Event::instance()->fire(
 * admin/System/Menu
 * System/profile/info
 * System/profile/settings
-* System/Config/before_init
-* System/Config/after_init
+* System/Config/init/before
+* System/Config/init/after
 * System/Route/pre_routing_replace
 * System/Route/routing_replace
 * System/Index/block_render

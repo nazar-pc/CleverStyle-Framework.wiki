@@ -361,15 +361,15 @@ Property store routs replacing rules, they are applied to current rule on every 
 ###[Up](#) Triggers
 
 *$Config* object supports next triggers:
-* System/Config/before_init
-* System/Config/after_init
+* System/Config/init/before
+* System/Config/init/after
 * System/Route/routing_replace
 * System/Route/pre_routing_replace
 
-#### System/Config/before_init
+#### System/Config/init/before
 This trigger is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
 
-#### System/Config/after_init
+#### System/Config/init/after
 This trigger is called right after system initialization (calling `cs\Config::init()` method)
 
 #### System/Route/routing_replace

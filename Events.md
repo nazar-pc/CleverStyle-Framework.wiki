@@ -153,9 +153,13 @@ if (!\cs\Event::instance()->fire(
 * System/Page/display
 * System/Page/rebuild_cache
 * System/Page/external_sign_in_list
+* System/Session/init/before
+* System/Session/init/before
+* System/Session/del_session/before
+* System/Session/del_session/after
+* System/Session/del_all_sessions
 * System/User/construct/before
 * System/User/construct/after
-* System/User/del_all_sessions
 * System/User/registration/before
 * System/User/registration/after
 * System/User/registration/confirmation/before
@@ -167,7 +171,5 @@ if (!\cs\Event::instance()->fire(
 * System/User/Group/del/before
 * System/User/Group/del/after
 * System/User/get_contacts
-* System/User/del_session/before
-* System/User/del_session/after
 
 For more details look corresponding classes and source files. It is easy to find any of these events by name.

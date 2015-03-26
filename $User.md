@@ -33,14 +33,6 @@ $User	= \cs\User::instance();
 * get_groups()
 * set_groups()
 * del_groups()
-* get_session()
-* get_session_user()
-* add_session()
-* del_session()
-* del_all_sessions()
-* get_session_data()
-* set_session_data()
-* del_session_data()
 * login_attempts()
 * login_result()
 * registration()
@@ -143,30 +135,6 @@ Set user's groups
 
 #### bool del_groups($group : int|int[], $user = false : bool|int)
 Delete user's groups
-
-#### bool|string get_session()
-Returns current session id
-
-#### int get_session_user($session_id : null|string)
-Find the session by id as applies it, and return id of owner (user), updates last_login, last_ip and last_online information
-
-#### bool add_session($user = false : bool|int, $delete_current_session = true : bool)
-Create the session for the user with specified id
-
-#### bool del_session($session_id = null : null|string)
-Destroying of the session
-
-#### bool del_all_sessions($user = false : bool|int)
-Deletion of all user sessions
-
-#### bool|mixed get_session_data($item : string, $session_id = null : null|string)
-Get data, stored with session
-
-#### bool set_session_data($item : string, $value : mixed, $session_id = null : null|string)
-Store data with session
-
-#### bool del_session_data($item : string, $session_id = null : null|string)
-Delete data, stored with session
 
 #### int login_attempts($login_hash = false : bool|string)
 Check number of login attempts (is used by system)
@@ -295,9 +263,6 @@ Status of not activated user
 * System/User/del/after
 * System/User/add_bot
 * System/User/get_contacts
-* System/User/del_session/before
-* System/User/del_session/after
-* System/User/del_all_sessions
 
 #### System/User/construct/before
 Event is running at the beginning of constructor
@@ -371,30 +336,6 @@ Event is used by modules in order to determine contacts (friends) of specified u
 ```
 
 `&$contacts` parameter contains list of unique users ids.
-
-#### System/User/del_session/before
-Event is running before session deletion
-```
-[
-	'id'	=> session_id
-]
-```
-
-#### System/User/del_session/after
-Event is running after session deletion
-```
-[
-	'id'	=> session_id
-]
-```
-
-#### System/User/del_all_sessions
-Event is running before deleting of all sessions. Parameters array:
-```
-[
-	'id'	=> user_id
-]
-```
 
 <a name="properties-class" />
 ###[Up](#) \cs\User\Properties class

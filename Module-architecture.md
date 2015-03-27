@@ -269,7 +269,8 @@ Main description file of module. A little bit extended in comparison with the sa
 	"languages"		: [
 		"English",
 		"Русский"
-	]
+	],
+	"hide_in_menu"		: 1
 }
 ```
 
@@ -285,6 +286,7 @@ If this file exists it should have at least next properties:
 * author - author of the module
 * license - license of module
 * provide - what functionality module provides, might be an array
+* hide_in_menu - usually if `index.php`, `index.html` or `index.json` is present - module will be shown in main menu - this option allows suppress such behavior
 
 Other possible properties are:
 * website

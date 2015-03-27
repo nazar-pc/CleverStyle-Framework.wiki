@@ -279,12 +279,12 @@ Some properties are not obvious:
 * multilingual - just hint, which level of multilingual capabilities is supported by module. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
-* package - package name
+* package - package name, should be the same as module directory name
 * category - always *modules* for modules
 * version - package version in order to distinguish different versions of the same module
 * description - short module description in few words
-* author - author of the module
-* license - license of module
+* author - module author
+* license - module license
 * provide - what functionality module provides, might be an array
 * hide_in_menu - usually if `index.php`, `index.html` or `index.json` is present - module will be shown in main menu - this option allows suppress such behavior
 

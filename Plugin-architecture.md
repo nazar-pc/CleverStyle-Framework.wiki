@@ -90,12 +90,12 @@ Some properties are not obvious:
 * multilingual - just hint, which level of multilingual capabilities is supported by plugin. Just interface translations, or event multilingual content support.
 
 If this file exists it should have at least next properties:
-* package - package name
+* package - package name, should be the same as plugin directory name
 * category - always *plugins* for plugins
 * version - package version in order to distinguish different versions of the same plugin
 * description - short plugin description in few words
-* author - author of the plugin
-* license - license of plugin
+* author - plugin author
+* license - plugin license
 * provide - what functionality plugin provides, might be an array
 
 Other possible properties are:

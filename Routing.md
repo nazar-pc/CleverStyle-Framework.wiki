@@ -5,7 +5,7 @@ There are two possible types of routing in CleverStyle CMS (while only one of th
 ### In general
 There are some general rules how system core processes routes for different pages.
 
-In generic form page url looks like: `admin|api/Module_name/path/sub_path/more`, while all parts except `Module_name` are optional.
+In generic form page URL looks like `admin|api/Module_name/path/sub_path/more`, while all parts except `Module_name` are optional.
 
 Working directory (`working_dir` hereinafter) for files and controller searching depends on prefix before module name:
 * no prefix - `/components/modules/Module_name`
@@ -20,7 +20,7 @@ Before any type of routing `working_dir/prepare.php` file will be included if pr
 ### Files-based routing
 This type of routing is very simple.
 
-Independently on path `working_dir/index.php` file will be included if exists. If page url doesn't have any `path` - this will be the only file included.
+Independently on path `working_dir/index.php` file will be included if exists. If page URL doesn't have any `path` - this will be the only file included.
 
 If `path` is present then additionally `working_dir/path.php` file will be included (may not exist if there is `sub_path` in `index.json` ([about index.json](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture#adminindexjson)).
 
@@ -64,7 +64,7 @@ Rules about methods existence similar to files, controllers classes are differen
 Also, please, note that `\cs\Route::$ids` and `\cs\Route::$path` are passed as arguments into methods for convenience (next section for details).
 
 ### `\cs\Route::$route`, `\cs\Route::$ids` and `\cs\Route::$path`
-`\cs\Route::$route` is primary and contains whole page url after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
+`\cs\Route::$route` is primary and contains whole page URL after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
 
 Later before actual including of files or calling on controller methods this array is separated on two:
 * `\cs\Route::$ids` - contains only parts that are integers

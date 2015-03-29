@@ -49,7 +49,7 @@ Display warning message on the top of page.
 Is used to display error page, and stop further execution, if error code was given with `error_code()` function - that value will be used as HTTP error code, otherwise *500* assumed.
 
 #### cs\Page canonical_url($url : string)
-Is used for manual specifying of canonical url of page.
+Is used for manual specifying of canonical URL of page.
 
 #### cs\Page json($add : mixed)
 Is used mainly in API, shows specified data (array/string/number) in json format.

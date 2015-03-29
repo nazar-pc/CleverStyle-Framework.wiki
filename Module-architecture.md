@@ -95,7 +95,7 @@ For example, if module name is *System* (real example), then urls will look as f
 * System/admin/general/system
 * System/admin/components/plugins
 
-If some part of url is not specified, the first element of corresponding level will be taken. Next urls will open the same page:
+If some part of URL is not specified, the first element of corresponding level will be taken. Next urls will open the same page:
 * System/admin
 * System/admin/general
 * System/admin/general/site_info

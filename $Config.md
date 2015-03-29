@@ -22,15 +22,15 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * can_be_admin()
 
 #### string base_url()
-Method returns string with base url of current mirror. For example:
+Method returns string with base URL of current mirror. For example:
 * http://website.com
 * https://website.com
 * https://www.website.com
 
-Usually, is used to generate full, non-relative url to some page of site.
+Usually, is used to generate full, non-relative URL to some page of site.
 
 #### string core_url()
-Similar to base_url(), but returns url of main mirror, not current.
+Similar to base_url(), but returns URL of main mirror, not current.
 
 #### bool apply()
 Is used for applying of system configuration without its saving. This is helpful sometimes, because in case, if changes broke your system - you can clean cache even manually, and restore site workability.
@@ -375,7 +375,7 @@ This trigger is called right after system initialization (calling `cs\Config::in
 #### System/Route/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
 
-Real example, allows to open module by localized module name in url:
+Real example, allows to open module by localized module name in URL:
 ```php
 <?php
 \cs\Event::instance()->register(

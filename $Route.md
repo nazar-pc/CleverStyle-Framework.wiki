@@ -14,7 +14,7 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * process_route()
 
 #### bool|string[] process_route($raw_relative_address : string)
-As result returns current route in system in form of array, corrected page address, detects MODULE, that responsible for processing this url,
+As result returns current route in system in form of array, corrected page address, detects MODULE, that responsible for processing this URL,
 whether this is API call, ADMIN page, or HOME page
 
 Example of returned data:
@@ -51,7 +51,7 @@ Relative address as it came from URL
 Normalized processed representation of relative address, may differ from raw, should be used in most cases
 
 #### route
-Property contains array of current page url paths. For page *admin/System/general/system* (JSON only for presentation, property returns regular php array):
+Property contains array of current page URL paths. For page *admin/System/general/system* (JSON only for presentation, property returns regular php array):
 ```json
 [
 	"general",
@@ -76,7 +76,7 @@ Like `route` property, but only includes numerical items (opposite to route_path
 #### System/Route/routing_replace
 This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
 
-Real example, allows to open module by localized module name in url:
+Real example, allows to open module by localized module name in URL:
 ```php
 <?php
 \cs\Event::instance()->register(

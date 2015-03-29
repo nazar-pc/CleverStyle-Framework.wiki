@@ -65,7 +65,7 @@ This class has next public methods:
 Connection state
 
 #### string base_url()
-Base url for files in this storage
+Base URL for files in this storage
 
 
 All other methods works completely similar to system functions, but pay attention, paths to files should be relative (not absolute).

@@ -53,11 +53,12 @@ Here you can find all useful information:
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#backend)
 * [Routing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Routing)
 * [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
-* [Cook UIkit theme](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cook-UIkit-theme)
+* [Permissions](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Permissions)
 
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#frontend)
+* [Cook UIkit theme](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cook-UIkit-theme)
 
 ### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.

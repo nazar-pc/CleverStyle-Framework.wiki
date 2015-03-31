@@ -24,5 +24,5 @@ Unsubscribing from event. [More details, and example of use](https://github.com/
 #### bool once($event : string, $callback : callable)
 Subscribing for event for single execution. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 
-#### bool fire($event : string, $callback : callable)
+#### bool fire($event : string, $param1 = null : mixed|null, $_ = null : mixed|null)
 Dispatching of event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-dispatching)

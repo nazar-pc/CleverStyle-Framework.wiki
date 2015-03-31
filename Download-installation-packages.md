@@ -1,3 +1,6 @@
+### [Nightly builds](https://sourceforge.net/projects/cleverstyle-cms/files/nightly/)
+Nightly builds represent bleeding edge state of system and components, is updated after each commit.
+
 [CleverStyle CMS 1.88.4+build-938 Core](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.88.4+build-938_Core.phar.php) - Core without built-in components
 
 [CleverStyle CMS 1.88.4+build-938 Full](https://dl.dropbox.com/u/62195352/CleverStyle%20CMS/CleverStyle_CMS_1.88.4+build-938_Full.phar.php) - Core with all components mentioned below

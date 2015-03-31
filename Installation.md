@@ -38,7 +38,7 @@ But please, make sure you have supported version: HHVM 3.3.2+ LTS / HHVM 3.4.1+
 
 ### TROUBLESHOOTING:
 
-If after successful installation you go to website and get *Internal Server Error* - most likely you have disabled "rewrite" module in Apache2 web-server.
+#### If after successful installation you go to website and get *Internal Server Error* - most likely you have disabled "rewrite" module in Apache2 web-server.
 
 On Ubuntu you can enable it by typing in terminal:
 ```bash
@@ -46,7 +46,7 @@ sudo a2enmod rewrite
 ```
 If you are using shared hosting - ask support to enable `rewrite` module.
 
-If after installation you see page without styles and JavaScript not working (page looks broken and sign in doesn't work) most likely you are using Apache2 and have in virtual host such line:
+#### If after installation you see page without styles and JavaScript not working (page looks broken and sign in doesn't work) most likely you are using Apache2 and have in virtual host such line:
 ```
 AllowOverride None
 ```
@@ -54,3 +54,9 @@ To get system working allow CleverStyle CMS override some parameter by changing 
 ```
 AllowOverride All
 ```
+
+#### If you get error like
+     
+Parse error: syntax error, unexpected '~' in ../../CleverStyle_CMS.phar.php on line 123
+
+This means you have too old version of PHP, please upgrade at least to 5.4 or better to 5.6.

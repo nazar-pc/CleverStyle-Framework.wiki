@@ -14,7 +14,6 @@ Every described below element is optional, even empty directory in **components/
 * meta.json
 * readme.html / readme.txt
 * events.php
-* versions.json
 
 #### includes/css includes/html includes/js
 CSS/Web Components (Polymer elements)/JS files in these directories will be automatically included on necessary pages of website (including dependencies between components), and compressed (if was chosen in configuration)
@@ -42,12 +41,12 @@ There is no need to mention `css`, `html` and `js` directories because files loc
 Please, note, that also there is no need to mention css and JS files in `html` directory that are used by Web Components (Polymer elements), since they will be included automatically.
 
 #### meta/update
-Contains php files with names, that corresponds to versions of plugin from *versions.json* (see at the end of this article). These files are executed during updating process.
+Contains php files with names, that corresponds to versions of plugin from `update_versions` property of `meta.json` (see at the end of this article). These files are executed during updating process.
 
 Example of files structure:
 * meta/update/1.0.2.php
 
-Where 1.0.2 - plugin version from *versions.json* file.
+Where 1.0.2 - plugin version from `update_versions` property of `meta.json` file.
 
 #### fs.json
 This file contains paths of all files of plugin. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
@@ -105,6 +104,7 @@ Other possible properties are:
 * require
 * optional
 * conflict
+* update_versions - list of key versions where there was significant changes and running special PHP files needed during update process
 
 [Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 
@@ -116,6 +116,3 @@ Readme file with extended description of plugin and some other additional inform
 
 #### events.php
 This file is included on every page, even when plugin is not enabled. It is used mainly for [events subscribing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing), but also may be used for other purposes.
-
-#### versions.json
-Contains array of plugin versions, is used during update process.

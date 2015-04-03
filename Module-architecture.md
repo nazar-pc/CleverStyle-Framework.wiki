@@ -20,8 +20,6 @@ Every described below element is optional, even empty directory in `components/m
 * meta
 	* install_db
 	* uninstall_db
-	* db.json
-	* storage.json
 	* update
 	* update_db
 * Controller.php
@@ -32,7 +30,6 @@ Every described below element is optional, even empty directory in `components/m
 * meta.json
 * readme.html / readme.txt
 * events.php
-* versions.json
 
 #### admin/Controller.php
 Controller with static methods that is used in controller-based routing.
@@ -172,7 +169,7 @@ There is no need to mention `css`, `html` and `js` directories because files loc
 Please, note, that also there is no need to mention css and JS files in `html` directory that are used by Web Components (Polymer elements), since they will be included automatically.
 
 #### meta/install_db
-This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in `meta/db.json` file (see below). Files are called correspondingly to the names of database engines, supported by module with extension \*.sql, for example:
+This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in `db` parameter of `meta.json` file (see below). Files are called correspondingly to the names of database engines, supported by module with extension \*.sql, for example:
 * meta/install_db/posts/MySQLi.sql
 
 Files, that corresponds to configured database type, will be called at module installation. It is useful when module works with database, just put SQL with queries, separated by `;` that will initialize tables structure, needed for module operation. It is enough in most cases.
@@ -180,54 +177,21 @@ Files, that corresponds to configured database type, will be called at module in
 #### meta/uninstall_db
 By analogy to `meta/install_db`, but is used to delete database structure of module at its uninstallation.
 
-#### meta/db.json
-Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
-
-Format of file is simple:
-```json
-	[
-		"keys",
-		"users",
-		"texts"
-	]
-```
-Index of configured database may be obtained from global object `$Config`. Example for module *System*:
-```php
-<?php
-$Config		= \cs\Config::instance();
-$db		= \cs\DB::instance();
-$users_db_id	= $Config->module('System')->db('users');
-$result		= $db->$users_db_id->q(
-	"SELECT `login`
-	FROM `[prefix]users`"
-);
-```
-#### meta/storage.json
-Contains array with identifiers for storage, similarly to `meta/db.json`. This allows to use different storages for different data.
-
-Index of configured storage may be obtained from system object `$Config`. Example for module *System*:
-```php
-<?php
-$Config			= \cs\Config::instance();
-$Storage		= \cs\Storage::instance();
-$users_storage_id	= $Config->module('System')->storage('images');
-$result			= $Storage->$users_storage_id->file_put_contents('test', 123);
-```
 #### meta/update
-Contains php files with names, that corresponds to versions of module from `versions.json` (see at the end of this article). These files are executed during updating process.
+Contains php files with names, that corresponds to versions of module from `update_versions` property of `meta.json` (see at the end of this article). These files are executed during updating process.
 
 Example of files structure:
 * meta/update/1.0.2.php
 
-Where 1.0.2 - module version from `versions.json` file.
+Where 1.0.2 - module version from `update_versions` property of `meta.json` file.
 
 #### meta/update_db
-Contains sql files with names, that corresponds to versions of module from `versions.json` (see at the end of this article). Queries from these files are executed during updating process after php files.
+Contains sql files with names, that corresponds to versions of module from `update_versions` property of `meta.json` (see at the end of this article). Queries from these files are executed during updating process after php files.
 
 Example of files structure:
 * meta/update_db/posts/1.0.2/MySQLi.sql
 
-Where 1.0.2 - module version from `versions.json` file.
+Where 1.0.2 - module version from `update_versions` property of `meta.json` file.
 
 #### api/Controller.php
 The same as `admin/Controller.php`.
@@ -256,6 +220,11 @@ Main description file of module. A little bit extended in comparison with the sa
 	"author"		: "Nazar Mokrynskyi",
 	"website"		: "cleverstyle.org/cms",
 	"license"		: "MIT License",
+	"db"			: [
+		"keys",
+		"users",
+		"texts"
+	],
 	"db_support"		: [
 		"MySQLi"
 	],
@@ -290,21 +259,47 @@ If this file exists it should have at least next properties:
 
 Other possible properties are:
 * website
+* db
 * db_support
+* storage
 * storage_support
 * multilingual
 * languages
 * require
 * optional
 * conflict
+* update_versions - list of key versions where there was significant changes and running DB migrations or special PHP files needed during update process
 
 [Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
+
+##### More about `db` property
+Contains array with identifiers for databases. If some tables of module can be completely separated, it may be useful to use different identifiers. In such case if you have several configured databases in system (physically separated, or even with different engines, which is more reliable for some data), every identifier may be connected with any existing configured database.
+Index of configured database may be obtained from global object `$Config`. Example for module *System*:
+```php
+<?php
+$Config		= \cs\Config::instance();
+$db		= \cs\DB::instance();
+$users_db_id	= $Config->module('System')->db('users');
+$result		= $db->$users_db_id->q(
+	"SELECT `login`
+	FROM `[prefix]users`"
+);
+```
+
+#### More about `storage` property
+Contains array with identifiers for storage, similarly to `db` property. This allows to use different storages for different data.
+
+Index of configured storage may be obtained from system object `$Config`. Example for module *System*:
+```php
+<?php
+$Config			= \cs\Config::instance();
+$Storage		= \cs\Storage::instance();
+$users_storage_id	= $Config->module('System')->storage('images');
+$result			= $Storage->$users_storage_id->file_put_contents('test', 123);
+```
 
 #### readme.html / readme.txt
 Readme file with extended description of module and some other additional information.
 
 #### events.php
 This file is included on every page, even when module is not installed or enabled. It is used mainly for [events subscribing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing), but also may be used for other purposes.
-
-#### versions.json
-Contains array of module versions, is used during update process.

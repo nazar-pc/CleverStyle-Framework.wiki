@@ -439,7 +439,7 @@ $module_conf->set(
 );
 ```
 #### int db($db_name : string)
-Is used to get database index by associated identifier, as it is described in *meta/db.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
+Is used to get database index by associated identifier, as it is described in *meta.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
 $Config		= \cs\Config::instance();
@@ -451,7 +451,7 @@ $result    	= $db->$users_db_id->q(
 );
 ```
 #### int storage($storage_name : string)
-Is used to get storage index by associated identifier, as it is described in *meta/storage.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
+Is used to get storage index by associated identifier, as it is described in *meta.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
 $Config			= \cs\Config::instance();

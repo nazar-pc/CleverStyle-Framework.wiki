@@ -15,8 +15,8 @@ Object provides encryption and decryption functionality.
 * encrypt()
 * decrypt()
 
-#### bool|string encrypt($data : string, $key : bool|string)
+#### false|string encrypt($data : string, $key : bool|string)
 Is used for encryption of data.
 
-#### bool|string decrypt($data : string, $key : bool|string)
+#### false|string decrypt($data : string, $key : bool|string)
 Is used for decryption of data.

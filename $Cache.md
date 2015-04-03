@@ -6,7 +6,7 @@ $Cache	= \cs\Cache::instance();
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
-### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\Prefix class](#prefix-class)
+### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\\_Abstract class](#abstract-class) [\cs\Cache\Prefix class](#prefix-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -29,7 +29,7 @@ Method returns boolean value, `true` if cache enabled, and `false` otherwise.
 #### disable()
 Disable cache for current session.
 
-#### bool|mixed get($item : string, $closure = null : Closure|null)
+#### false|mixed get($item : string, $closure = null : Closure|null)
 Get value of specified item from cache. Returns stored value, or boolean `false` otherwise.
 
 Also there is simplified way to get item - to get it as property of object. (see example)
@@ -114,6 +114,31 @@ $two			= $Cache->{'dir/item2'};
 $Cache->del('dir/item1');
 unset($Cache->dir);
 ```
+
+
+<a name="abstract-class" />
+###[Up](#) \cs\Cache\\_Abstract class
+
+This is abstract class is used as base for cache engine classes. It is described here because it shows major methods of cache abstraction.
+
+This class has next public methods:
+* false|mixed get($item : string)
+* bool set($item : string, $data : mixed)
+* bool del($item : string)
+* bool clean()
+
+#### false|mixed get($item : string)
+Get item from cache
+
+#### bool set($item : string, $data : mixed)
+Put or change data of cache item
+
+#### bool del($item : string)
+Delete item from cache
+
+#### bool clean()
+Clean cache by deleting all items
+
 
 <a name="prefix-class" />
 ###[Up](#) \cs\Cache\Prefix class

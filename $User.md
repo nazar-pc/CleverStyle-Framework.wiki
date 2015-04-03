@@ -51,7 +51,7 @@ $User	= \cs\User::instance();
 * get_contacts()
 * disable_memory_cache()
 
-#### bool|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : bool|int)
+#### false|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : bool|int)
 Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
 List of possible item may be found in [properties section](#properties).
 
@@ -71,7 +71,7 @@ $User		= \cs\User::instance();
 $User->about	= 'Some about info';
 ```
 
-#### bool|string|mixed[] get_data($item : string|string[], $user = false : bool|int)
+#### false|string|mixed[] get_data($item : string|string[], $user = false : bool|int)
 Getting additional data item(s) of specified user
 
 #### bool set_data($item : array|string, $value = null : mixed|null, $user = false : bool|int)
@@ -92,7 +92,7 @@ Is guest
 #### bool bot()
 Is bot
 
-#### bool|int get_id($login_hash : string)
+#### false|int get_id($login_hash : string)
 Get user id by login or email hash (sha224) (hash from lowercase string)
 
 #### string avatar($size = null : int|null, $user = false : bool|int)
@@ -101,7 +101,7 @@ Get user avatar, if no one present - uses Gravatar
 #### string username($user = false : bool|int)
 Get user name or login or email, depending on existing information
 
-#### int[]|bool search_users($search_phrase : string)
+#### false|int[] search_users($search_phrase : string)
 Search keyword in login, username and email
 
 #### bool get_permission($group : string, $label : string, $user = false : bool|int)
@@ -115,7 +115,7 @@ Set permission state for specified user.
 #### bool del_permission($group : string, $label : string, $user = false : bool|int)
 Delete permission state for specified user.
 
-#### array|bool get_permissions($user : false : bool|int)
+#### array|false get_permissions($user : false : bool|int)
 Get array of all permissions states for specified user
 
 #### bool set_permissions($data : array, $user = false : bool|int)
@@ -127,7 +127,7 @@ Delete all user's permissions
 #### bool add_groups($group : int|int[], $user = false : bool|int)
 Add user's groups
 
-#### bool|int[] get_groups($user = false : bool|int)
+#### false|int[] get_groups($user = false : bool|int)
 Get user's groups
 
 #### bool set_groups($data : array, $user : bool|int)
@@ -142,10 +142,10 @@ Check number of login attempts (is used by system)
 #### login_result ($result : bool, $login_hash = false : bool|string)
 Process login result (is used by system)
 
-#### array|bool|string registration($email : string, $confirmation = true : bool, $autologin = true : bool)
+#### array|false|string registration($email : string, $confirmation = true : bool, $autologin = true : bool)
 User registration
 
-#### array|bool registration_confirmation($reg_key : string)
+#### array|false registration_confirmation($reg_key : string)
 Confirmation of registration process
 
 #### registration_cancel()
@@ -157,16 +157,16 @@ Proper password setting without any need to deal with low-level implementation
 #### bool validate_password($new_password : string, $user = false : bool, $already_prepared = false : bool)
 Proper password validation without any need to deal with low-level implementation
 
-#### bool|string restore_password($user : int)
+#### false|string restore_password($user : int)
 Restoring of password
 
-#### array|bool restore_password_confirmation($key : string)
+#### array|false restore_password_confirmation($key : string)
 Confirmation of password restoring process
 
 #### del_user($user : int|int[])
 Delete specified user or array of users
 
-#### bool|int add_bot($name : string, $user_agent : string, $ip : string)
+#### false|int add_bot($name : string, $user_agent : string, $ip : string)
 Add bot
 
 #### bool set_bot($id : int, $name : string, $user_agent : string, $ip : string)

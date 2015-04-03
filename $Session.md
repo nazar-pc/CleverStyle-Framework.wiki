@@ -37,28 +37,28 @@ Is guest
 #### bool bot()
 Is bot
 
-#### bool|int get_id()
+#### false|int get_id()
 Returns id of current session
 
-#### bool|int get_user()
+#### false|int get_user()
 Returns user id of current session
 
-#### bool|array get($session_id : null|string)
+#### false|array get($session_id : null|string)
 Returns session details by session id
 
 #### int load($session_id = null : null|string)
 Load session by id and return id of session owner (user), updates last_sign_in, last_ip and last_online information
 
-#### bool add($user = false : bool|int, $delete_current_session = true : bool)
+#### bool add($user = false : false|int, $delete_current_session = true : bool)
 Create the session for the user with specified id
 
 #### bool del($session_id = null : null|string)
 Destroying of the session
 
-#### bool del_all_sessions($user = false : bool|int)
+#### bool del_all_sessions($user = false : false|int)
 Deletion of all user sessions
 
-#### bool|mixed get_data($item : string, $session_id = null : null|string)
+#### false|mixed get_data($item : string, $session_id = null : null|string)
 Get data, stored with session
 
 #### bool set_data($item : string, $value : mixed, $session_id = null : null|string)

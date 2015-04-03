@@ -16,10 +16,10 @@ $Permission	= \cs\Permission::instance();
 * del()
 * get_all()
 
-#### bool|int add($group : string, $label : string)
+#### false|int add($group : string, $label : string)
 Add permission
 
-#### array|bool get($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string)
+#### array|false get($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string)
 Get permission data
 
 #### bool set($id : int, $group : string, $label : string)

@@ -7,7 +7,7 @@
 | \cs\Cache\Prefix             | class is used for simplified work with cache, when using common prefix                                                 |
 | \cs\Config                   | routing, modules defining, and configuration getting/setting                                                           |
 | \cs\Config\Module_Properties | class for simplified access to properties of modules configuration                                                     |
-| \cs\Core                     | low level system configuration, provides encryption, sending API requests                                              |
+| \cs\Core                     | low level system configuration                                                                                         |
 | \cs\DB                       | Databases interface                                                                                                    |
 | \cs\DB\Accessor              | abstract class, is used for simplifying work with db                                                                   |
 | \cs\Encryption               | encryption functionality                                                                                               |

@@ -66,6 +66,7 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#methods)
  * [Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#engines)
  * [Examples](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#examples)
+ * [\cs\Cache\\_Abstract class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#abstract-class)
  * [\cs\Cache\Prefix class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#prefix-class)
 * [$Config](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#methods)
@@ -158,6 +159,7 @@ Some classes are used without objects creation, and contain static methods. Anyw
 * [CRUD](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#methods)
  * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#example)
+* [CRUD_helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD_helpers)
 
 [dev] - means for developers, not for regular users
 

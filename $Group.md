@@ -19,10 +19,10 @@ $Group	= \cs\Group::instance();
 * set_permissions()
 * del_permissions_all()
 
-#### bool|int add($title : string, $description : string)
+#### false|int add($title : string, $description : string)
 Add new group
 
-#### array|bool|mixed get($group : int, $item = false : bool|string)
+#### array|false|mixed get($group : int, $item = false : bool|string)
 Get group data
 
 #### bool set($data : array, $group : int)

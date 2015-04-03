@@ -95,7 +95,7 @@ This class has next public methods:
 * time()
 * connecting_time()
 
-#### bool|object|resource q($query : string|string[], $params = [] : string|string[], $param = null : string)
+#### false|object|resource q($query : string|string[], $params = [] : string|string[], $param = null : string)
 Query method. `$query` may be SQL string or array of strings. Strings may be formatted according to [sprintf()](http://www.php.net/manual/en/function.sprintf.php) PHP function. In this case `$params` argument may contain array of arguments for formatting of string, another way - to specify arguments as arguments of this method started from second argument.
 
 For example:
@@ -113,27 +113,27 @@ $query	= $db->q(
 ```
 Every parameter, passed in such way will have escaped special characters for use in an SQL statement.
 
-#### bool|object|resource aq($query : string|string[], $params = [] : string|string[], $param = null : string)
+#### false|object|resource aq($query : string|string[], $params = [] : string|string[], $param = null : string)
 Asynchronous query method. Is used in cases when it is not necessary to wait and get results of query.
 
 Similar to `q()` method.
 
-#### bool|int n($query_result : object|resource)
+#### false|int n($query_result : object|resource)
 Get number of selected rows.
 
-#### array|bool|string f($query_result : object|resource, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+#### array|false|string f($query_result : object|resource, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
 Fetch a result row
 
-#### array|bool|string fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
+#### array|false|string fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
 Similar to `f()` with `$array = true`
 
-#### array|bool fs ($query_result : object|resource, $array = false : bool, $indexed = false : bool)
+#### false|string fs ($query_result : object|resource, $array = false : bool, $indexed = false : bool)
 Similar to `f()` with `$single_column = true`
 
-#### array|bool fas ($query_result : object|resource, $indexed = false : bool)
+#### false|string[] fas ($query_result : object|resource, $indexed = false : bool)
 Similar to `f()` with `$array = true` and `$single_column = true`
 
-#### array|bool|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+#### array|false|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
 Combination of `q()` and `f()`. `$query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
 
 For example:
@@ -161,13 +161,13 @@ $query	= $db->qf(
 );
 ```
 
-#### array|bool|string qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
+#### array|false qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
 Combination of `q()` and `fa()`
 
-#### array|bool qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
+#### false|string qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
 Combination of `q()` and `fs()`
 
-#### array|bool qfas ($query : array|string, $indexed = false : bool)
+#### false|string[] qfas ($query : array|string, $indexed = false : bool)
 Combination of `q()` and `fas()`
 
 #### int id()
@@ -212,10 +212,10 @@ Returns number of row affected by last query
 #### bool free($query_result : object|resource)
 Free result memory
 
-#### array|bool columns($table : string, $like = false : bool|string)
+#### false|string[] columns($table : string, $like = false : bool|string)
 Get columns list of table
 
-#### array|bool tables($like = false : bool|string)
+#### false|string[] tables($like = false : bool|string)
 Get tables list
 
 #### string|string[] s($string : string|string[], $single_quotes_around = true : bool)

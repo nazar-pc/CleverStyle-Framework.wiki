@@ -4,7 +4,7 @@
 $Core	= \cs\Core::instance();
 ```
 
-Object provides loading of base system configuration, API requests sending.
+Object provides loading of base system configuration.
 
 ### [Methods](#methods) [Constants](#constants)
 
@@ -15,7 +15,7 @@ Object provides loading of base system configuration, API requests sending.
 * get()
 * set()
 
-#### bool|string get($item : string)
+#### false|string get($item : string)
 Getting of base configuration parameter (which are defined in configuration file).
 
 Also there is simplified way to get item - to get it as property of object:

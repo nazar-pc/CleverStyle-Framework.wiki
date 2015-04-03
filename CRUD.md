@@ -1,4 +1,4 @@
-CRUD - special system trait, that provides create/read/update/delete methods for faster development
+`\cs\CRUD` - special system trait, that provides create/read/update/delete methods for faster development
 
 ### [Methods](#methods) [Data model](#data-model) [Example](#example)
 
@@ -13,11 +13,11 @@ CRUD defines next 4 obvious methods and 4 additional as `protected`:
 * delete
 * create_simple, read_simple, update_simple, delete_simple
 
-#### bool|int create($table : string, $data_model : Closure[]|string[], $arguments : array)
+#### false|int create($table : string, $data_model : Closure[]|string[], $arguments : array)
 Method is for creation of new items. `$arguments` should contain all elements of `$data_model` except first one `id`.
 All items, that are now described in model will be skipped.
 
-#### array|bool read($table : string, $data_model : Closure[]|string[], $id : int|int[])
+#### array|false read($table : string, $data_model : Closure[]|string[], $id : int|int[])
 Method is for reading of items. `$arguments` should contain only one element `id`.
 
 #### bool update($table : string, $data_model : Closure[]|string[], $arguments : array)

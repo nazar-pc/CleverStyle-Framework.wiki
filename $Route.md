@@ -13,7 +13,7 @@ This object allow to get configuration of any module/plugin/block, and also gene
 `$Route` object has next public method:
 * process_route()
 
-#### bool|string[] process_route($raw_relative_address : string)
+#### false|string[] process_route($raw_relative_address : string)
 As result returns current route in system in form of array, corrected page address, detects MODULE, that responsible for processing this URL,
 whether this is API call, ADMIN page, or HOME page
 

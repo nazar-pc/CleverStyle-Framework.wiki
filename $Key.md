@@ -15,10 +15,10 @@ $Key	= \cs\Key::instance();
 * del()
 * generate()
 
-#### bool|string add($database : int|object, $key : bool|string, $data = null : null|mixed, $expire = 0 : int)
+#### false|string add($database : int|object, $key : bool|string, $data = null : null|mixed, $expire = 0 : int)
 Adding key into specified database
 
-#### bool|mixed get($database : int, $key : string, $get_data = false : bool)
+#### false|mixed get($database : int, $key : string, $get_data = false : bool)
 Check key existence and/or getting of data stored with key. After this key will be deleted automatically.
 
 #### bool del($database : int, $key : string)

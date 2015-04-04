@@ -209,7 +209,7 @@ $result	= $db->insert(
 #### int affected()
 Returns number of row affected by last query
 
-#### bool free($query_result : object|resource)
+#### free($query_result : object|resource)
 Free result memory
 
 #### false|string[] columns($table : string, $like = false : bool|string)

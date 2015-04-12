@@ -25,7 +25,7 @@ $query	= $db->q(
 	LIMIT 1"
 );
 ```
-#### cs\\DB\\_Abstract|False_class db($connection : int)
+#### cs\\DB\\_Abstract|False_class db($database_id : int)
 Method returns instance of class for database abstraction. This object guaranteed will have read access to database.
 
 Also there is simplified way to get instance - to get it as property of object:
@@ -34,7 +34,7 @@ Also there is simplified way to get instance - to get it as property of object:
 $db	= \cs\DB::instance();
 $cdb	= $db->{'0'};
 ```
-#### cs\\DB\\_Abstract|False_class db_prime($connection : int)
+#### cs\\DB\\_Abstract|False_class db_prime($database_id : int)
 Similar to `db()`, but guaranteed will have write access to database. These two methods were separated in order to balance load on DB when database replication is used.
 
 Also there is simplified way to get instance - to get it as result of calling of object function:

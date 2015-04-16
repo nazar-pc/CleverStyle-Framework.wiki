@@ -22,7 +22,7 @@ $Group	= \cs\Group::instance();
 #### false|int add($title : string, $description : string)
 Add new group
 
-#### array|false|mixed get($group : int, $item = false : bool|string)
+#### array|false|mixed get($group : int, $item = false : false|string)
 Get group data
 
 #### bool set($data : array, $group : int)

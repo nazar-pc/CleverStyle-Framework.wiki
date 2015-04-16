@@ -24,10 +24,10 @@ $L	= \cs\Language::instance();
 #### init()
 Method for initialization, is used by system.
 
-#### false|string url_language($url = false : bool|string)
+#### false|string url_language($url = false : false|string)
 Does URL have language prefix. If there is language prefix - language will be returned, `false` otherwise.
 
-#### string get($item : string, $language = false : bool|string)
+#### string get($item : string, $language = false : false|string)
 Get translation.
 ```php
 <?php

@@ -248,7 +248,7 @@ Last query information, has 2 properties:
 #### int time()
 Total working time (including connection, queries execution and other delays)
 
-#### int connecting_time()
+#### float connecting_time()
 Connecting time
 
 <a name="accessor-trait" />

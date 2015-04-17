@@ -49,7 +49,7 @@ Returns session details by session id
 #### int load($session_id = null : null|string)
 Load session by id and return id of session owner (user), updates last_sign_in, last_ip and last_online information
 
-#### bool add($user = false : false|int, $delete_current_session = true : bool)
+#### false|string add($user = false : false|int, $delete_current_session = true : bool)
 Create the session for the user with specified id
 
 #### bool del($session_id = null : null|string)

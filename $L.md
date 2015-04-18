@@ -27,7 +27,7 @@ Method for initialization, is used by system.
 #### false|string url_language($url = false : false|string)
 Does URL have language prefix. If there is language prefix - language will be returned, `false` otherwise.
 
-#### string get($item : string, $language = false : false|string)
+#### string get($item : bool|string, $language = false : false|string)
 Get translation.
 ```php
 <?php

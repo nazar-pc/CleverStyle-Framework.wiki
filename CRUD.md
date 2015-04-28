@@ -1,6 +1,6 @@
 `\cs\CRUD` - special system trait, that provides create/read/update/delete methods for faster development
 
-### [Methods](#methods) [Data model](#data-model) [Example](#example)
+### [Methods](#methods) [Properties](#properties) [Data model](#data-model) [Example](#example)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -11,6 +11,8 @@ CRUD defines next 4 obvious methods:
 * read
 * update
 * delete
+* find_urls
+* update_files_tags
 
 #### false|int|string create($arguments : array)
 Method is for creation of new items. `$arguments` should contain all elements of `$this->data_model` (except first one if it is autoincrement column in database).
@@ -23,6 +25,35 @@ Method is for updating of items. `$arguments` should contain all elements of `$t
 
 #### bool delete($id : int|int[]|string|string[])
 Method is for deletion of items. `$arguments` should contain only one element, `id` (which means first item in `$this->data_model`, might be array of `id`).
+
+#### string[] find_urls($data : string[])
+Takes array of strings and returns found URLs (might be string itself or found inside HTML code)
+
+#### update_files_tags($tag : string, $old_files : string[], $new_files : string[])
+Calculated difference between old and new files, drops files tags for old files and add files tags for new files. This allows easily add all necessary tags for uploaded files. 
+
+<a name="properties" />
+###[Up](#) Properties
+
+CRUD method supports such properties:
+
+* data_model (required)
+* table (required)
+* data_model_ml_group (optional)
+* data_model_files_tag_prefix (optional)
+
+#### data_model
+Described data model structure for CRUD operations, details in next section
+
+#### table
+String with table name that is used in conjunction with data model
+
+#### data_model_ml_group
+String with prefix for multilingual fields, needed for `ml:` prefix, details in next section
+
+#### data_model_files_tag_prefix
+Prefix for uploaded files. If present - all fields will be scanned using `::find_urls()` method and found URLs will be tagged using `::update_files_tags()` method.
+Just declaring this property will handle tagging of all uploaded files for you.
 
 <a name="data-model" />
 ###[Up](#) Data model
@@ -42,14 +73,15 @@ Items are keys of array, values are types of keys.
 }
 ```
 
-There are 6 types:
+There are 7 types and one prefix:
 * int
 * float
 * text
 * html
 * set
-* `ml:` prefix and `$this->data_model_ml_group`
+* json
 * callable
+* `ml:` prefix and `$this->data_model_ml_group`
 
 #### int, float
 These two types can have 3 forms of writing:
@@ -90,6 +122,21 @@ Syntax:
 
 If you'll try to pass `5` here, then as it doesn't match any of mentioned - `{first value}` will be taken as default.
 
+#### json
+This type converts field data on creation or update into JSON and converts back on reading.
+
+#### callable
+If `callable` was specified - it will be called with single parameter and must return processed value:
+
+```php
+<?php
+function ($string) {
+	return xap($string, false);
+}
+```
+
+This allows to provide custom, more complex processing of input data.
+
 #### `ml:` prefix and `$this->data_model_ml_group`
 It is possible to prefix `text` and `html` types with `ml:` to specify that this field is multilingual.
 
@@ -104,18 +151,6 @@ Multilingual group and label are composed in such way:
 All this multilingual operations works on all methods (creation, reading, updating and deletion) of this trait.
 
 `[prefix]texts` and `[prefix]texts_data` tables are assumed to be present in the same DB returned by `$this->cdb()` method (about `$this->cdb()` in [cs\DB\Accessor trait](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#accessor-trait)).
-
-#### callable
-If `callable` was specified - it will be called with single parameter and must return processed value:
-
-```php
-<?php
-function ($string) {
-	return xap($string, false);
-}
-```
-
-This allows to provide custom, more complex processing of input data.
 
 <a name="example" />
 ###[Up](#) Example

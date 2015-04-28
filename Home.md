@@ -158,6 +158,7 @@ Some classes are used without objects creation, and contain static methods. Anyw
  * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton#example)
 * [CRUD](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#properties)
  * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#example)
 * [CRUD_helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD_helpers)
 

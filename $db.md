@@ -164,10 +164,10 @@ $query	= $db->qf(
 #### array|false qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
 Combination of `q()` and `fa()`
 
-#### false|string qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
+#### false|int|string qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
 Combination of `q()` and `fs()`
 
-#### false|string[] qfas ($query : array|string, $indexed = false : bool)
+#### false|int[]|string[] qfas ($query : array|string, $indexed = false : bool)
 Combination of `q()` and `fas()`
 
 #### int id()

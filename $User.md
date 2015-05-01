@@ -51,7 +51,7 @@ $User	= \cs\User::instance();
 * get_contacts()
 * disable_memory_cache()
 
-#### false|int|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : false|int)
+#### false|int|mixed[]|string|cs\User\Properties get($item : string|string[], $user = false : false|int)
 Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
 List of possible item may be found in [properties section](#properties).
 

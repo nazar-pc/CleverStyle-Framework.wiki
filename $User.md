@@ -51,7 +51,7 @@ $User	= \cs\User::instance();
 * get_contacts()
 * disable_memory_cache()
 
-#### false|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : false|int)
+#### false|int|string|mixed[]|cs\User\Properties get($item : string|string[], $user = false : false|int)
 Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
 List of possible item may be found in [properties section](#properties).
 
@@ -62,7 +62,7 @@ $User	= \cs\User::instance();
 $login	= $User->login;
 ```
 
-#### bool set($item : array|string, $value = null : mixed|null, $user = false : false|int)
+#### bool set($item : array|string, $value = null : int|null|string, $user = false : false|int)
 Set data item of specified user, like get() also works with items as properties.
 List of possible items may be found in [properties section](#properties) (except `login_hash` and `email_hash` - they changes automatically with `login` and `email` respectively).
 ```php

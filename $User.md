@@ -136,10 +136,10 @@ Set user's groups
 #### bool del_groups($group : int|int[], $user = false : false|int)
 Delete user's groups
 
-#### int login_attempts($login_hash = false : bool|string)
+#### int login_attempts($login_hash : string)
 Check number of login attempts (is used by system)
 
-#### login_result ($result : bool, $login_hash = false : bool|string)
+#### login_result ($result : bool, $login_hash : string)
 Process login result (is used by system)
 
 #### array|false|string registration($email : string, $confirmation = true : bool, $autologin = true : bool)

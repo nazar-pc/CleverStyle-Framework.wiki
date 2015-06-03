@@ -27,7 +27,7 @@ Method is for updating of items. `$arguments` should contain all elements of `$t
 Method is for deletion of items. `$arguments` should contain only one element, `id` (which means first item in `$this->data_model`, might be array of `id`).
 
 #### string[] find_urls($data : string[])
-Takes array of strings and returns found URLs (might be string itself or found inside HTML code)
+Takes array (even multi-dimensional) and returns found URLs (might be string itself or found inside HTML code)
 
 #### update_files_tags($tag : string, $old_files : string[], $new_files : string[])
 Calculated difference between old and new files, drops files tags for old files and add files tags for new files. This allows easily add all necessary tags for uploaded files. 
@@ -73,7 +73,7 @@ Items are keys of array, values are types of keys.
 }
 ```
 
-There are 7 types and one prefix:
+There are 7 types, one prefix and special one case:
 * int
 * float
 * text
@@ -82,6 +82,7 @@ There are 7 types and one prefix:
 * json
 * callable
 * `ml:` prefix and `$this->data_model_ml_group`
+* joined tables
 
 #### int, float
 These two types can have 3 forms of writing:
@@ -152,6 +153,79 @@ All this multilingual operations works on all methods (creation, reading, updati
 
 `[prefix]texts` and `[prefix]texts_data` tables are assumed to be present in the same DB returned by `$this->cdb()` method (about `$this->cdb()` in [cs\DB\Accessor trait](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$db#accessor-trait)).
 
+#### Joined tables
+This is more difficult type, but much more powerful as well.
+Joined table is represented in form of array and describes table that is complementary to one from `$this->table` property.
+Let's look at example:
+```php
+<?php
+...
+	protected $data_model                  = [
+		'id'         => 'int',
+		'date'       => 'int',
+		'category'   => 'int',
+		'price'      => 'float',
+		'in_stock'   => 'int',
+		'soon'       => 'int:0..1',
+		'listed'     => 'int:0..1',
+		'attributes' => [
+			'data_model' => [
+				'id'            => 'int',
+				'attribute'     => 'int',
+				'numeric_value' => 'float',
+				'string_value'  => 'text',
+				'text_value'    => 'html',
+				'lang'          => 'text' // Some attributes are language-dependent, some aren't, so we'll handle that manually
+			]
+		],
+		'images'     => [
+			'data_model' => [
+				'id'    => 'int',
+				'image' => 'text'
+			]
+		],
+		'videos'     => [
+			'data_model' => [
+				'id'     => 'int',
+				'video'  => 'text',
+				'poster' => 'text',
+				'type'   => 'text'
+			]
+		],
+		'tags'       => [
+			'data_model'     => [
+				'id'  => 'int',
+				'tag' => 'html'
+			],
+			'language_field' => 'lang'
+		]
+	];
+	protected $table                       = '[prefix]shop_items';
+	protected $data_model_files_tag_prefix = 'Shop/items';
+...
+```
+In this case `attributes`, `images`, `videos` and `tags` are not fields of `[prefix]shop_items` table, but additional joined tables:
+* `[prefix]shop_items_attributes`
+* `[prefix]shop_items_images`
+* `[prefix]shop_items_videos`
+* `[prefix]shop_items_tags`
+
+So, joined tables are named like keys of `$this->data_model` array, but with main table name as prefix.
+Each joined table is represented as array with key `data_model` (required) and `language_field` (optional).
+
+##### Joined table `data_model`
+Data model of joined table is similar to main data model with few exceptions:
+* further joined tables are not supported
+* `ml:` prefix is not supported
+
+First key will be used for connection with main table, you do not need to pass it in during create or update, it will not be returned during read.
+
+If data model consists only from two keys (identifier and another field) - you can pass array of scalar values during create/update or even just scalar value in case of single item, also array of scalar items will be returned on read.
+
+##### Joined table `language_field`
+`language_field` is optional and should be used when joined table contains language-specific things (for instance, article tags, they might be different depending on language).
+`language_field` key should have field name in joined table as its value, also this field should not be present in `data_model` key, you do not need to pass it in during create or update, it will not be returned during read.
+
 <a name="example" />
 ###[Up](#) Example
 
@@ -171,7 +245,14 @@ class News {
 	protected $data_model = [
 		'id'      => 'int',
 		'title'   => 'text:255',
-		'content' => 'html'
+		'content' => 'html',
+		'tags'    => [ // [prefix]news_tags(id, tag, lang)
+			'data_model'     => [
+				'id'  => 'int',
+				'tag' => 'string'
+			],
+			'language_field' => 'lang'
+		]
 	];
 	/**
 	 * Table name
@@ -183,15 +264,40 @@ class News {
 	protected cdb () {
 		return Config::instance()->module('News')->db('news');
 	}
-	function add ($title, $content) {
-		return $this->create([$title, $content]);
+	/**
+	 * @param string   $title
+	 * @param string   $content
+	 * @param string[] $tags
+	 *
+	 * @return false|int
+	 */
+	function add ($title, $content, $tags) {
+		return $this->create([$title, $content, $tags]);
 	}
+	/**
+	 * @param int $id
+	 *
+	 * @return array
+	 */
 	function get ($id) {
 		return $this->read($id);
 	}
-	function set ($id, $title, $content) {
-		return $this->update([$id, $title, $content]);
+	/**
+	 * @param int      $id
+	 * @param string   $title
+	 * @param string   $content
+	 * @param string[] $tags
+	 *
+	 * @return bool
+	 */
+	function set ($id, $title, $content, $tags) {
+		return $this->update([$id, $title, $content, $tags]);
 	}
+	/**
+	 * @param int $id
+	 *
+	 * @return bool
+	 */
 	function del ($id) {
 		return $this->delete($id);
 	}

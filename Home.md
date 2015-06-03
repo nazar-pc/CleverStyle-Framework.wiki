@@ -161,6 +161,8 @@ Some classes are used without objects creation, and contain static methods. Anyw
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#properties)
  * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD#example)
 * [CRUD_helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD_helpers)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD_helpers#methods)
+ * [Example](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CRUD_helpers#example)
 
 [dev] - means for developers, not for regular users
 

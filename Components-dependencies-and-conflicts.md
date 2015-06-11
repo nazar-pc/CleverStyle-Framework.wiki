@@ -88,7 +88,7 @@ If you need to require or conflict with multiple packages - just specify them as
     "require" : [
         "System>=1.50",
         "composer"
-    }
+    ]
 }
 ```
 or even limit version of packages from lower and upper sides:
@@ -97,7 +97,7 @@ or even limit version of packages from lower and upper sides:
     "require" : [
         "System>=1.50",
         "System<2.0"
-    }
+    ]
 }
 ```
 

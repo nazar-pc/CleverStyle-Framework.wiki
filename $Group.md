@@ -22,13 +22,13 @@ $Group	= \cs\Group::instance();
 #### false|int add($title : string, $description : string)
 Add new group
 
-#### array|false|mixed get($group : int, $item = false : false|string)
+#### array|array[]|false|mixed get($group : int|int[], $item = false : false|string)
 Get group data
 
 #### bool set($data : array, $group : int)
 Set group data
 
-#### bool del($group : int)
+#### bool del($group : int|int[])
 Delete group
 
 #### array|bool get_all()

@@ -171,7 +171,6 @@ If *false* - page interface will not be displayed, just content (typical example
 * System/Page/pre_display
 * System/Page/display
 * System/Page/rebuild_cache
-* System/Page/external_sign_in_list
 
 #### System/Page/pre_display
 This trigger is used for adding scripts, styles and some modifications with content and executed before page generation. Usually is used by modules and plugins in order to add their styles and scripts.
@@ -181,88 +180,6 @@ This trigger is used for modifying final page right before output.
 
 #### System/Page/rebuild_cache
 Is used for rebuilding of JavaScript/CSS cache, executed after system cache generation.
-
-#### System/Page/external_sign_in_list
-Is used for integration of external login ways (for example, through social networks) into system login form, actually handled by theme itself. Parameters array:
-
-	[
-		'list'	=> &$list	//Reference to the list of external login systems
-	]
-
-`&$list` parameter contains html code, that will be added to the end of login form. Example from HybridAuth module:
-```php
-\cs\Event::instance()->register(
-	'System/Page/external_sign_in_list',
-	function ($data) {
-		$Config			= Config::instance();
-		$Page			= Page::instance();
-		$User			= User::instance();
-		if (!(
-			$Config->core['allow_user_registration'] &&
-			$Page->interface &&
-			$User->guest() &&
-			!$User->bot()
-		)) {
-			return;
-		}
-		$providers		= $Config->module('HybridAuth')->providers;
-		foreach ($providers as $provider => $pdata) {
-			if (!$pdata['enabled']) {
-				unset($providers[$provider]);
-			}
-		}
-		unset($provider, $pdata);
-		if (!count($providers)) {
-			return;
-		}
-		$L				= Language::instance();
-		$icon_mapper	= function ($provider) {
-			switch ($provider) {
-				case 'Facebook':
-					return 'facebook';
-				case 'Foursquare':
-					return 'foursquare';
-				case 'GitHub':
-					return 'github';
-				case 'Google':
-					return 'google-plus';
-				case 'Instagram':
-					return 'instagram';
-				case 'LinkedIn':
-					return 'linkedin';
-				case 'Tumblr':
-					return 'tumbrl';
-				case 'Twitter':
-					return 'twitter';
-				case 'Vkontakte':
-					return 'vk';
-				default:
-					return false;
-			}
-		};
-		$data['list']	= h::{'ul.cs-hybrid-auth-providers-list li'}(
-			[
-				$L->or_sign_in_with,
-				[
-					'class'	=> 'uk-nav-header'
-				]
-			],
-			array_map(
-				function ($provider) use ($L, $icon_mapper) {
-					return [
-						h::a(h::icon($icon_mapper($provider)).$L->$provider),
-						[
-							'data-provider'	=> $provider,
-							'class'			=> "cs-hybrid-auth-$provider"
-						]
-					];
-				},
-				array_keys($providers)
-			)
-		);
-	}
-);
-```
 
 <a name="includes-processing-class" />
 ###[Up](#) \cs\Page\Includes_processing class

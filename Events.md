@@ -152,7 +152,6 @@ if (!\cs\Event::instance()->fire(
 * System/Page/pre_display
 * System/Page/display
 * System/Page/rebuild_cache
-* System/Page/external_sign_in_list
 * System/Session/init/before
 * System/Session/init/before
 * System/Session/del_session/before

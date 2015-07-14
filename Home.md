@@ -11,6 +11,8 @@ Here you can find all useful information:
 
 ### [File system structure](https://github.com/nazar-pc/CleverStyle-CMS/wiki/File-system-structure) [Backend] [dev]
 
+### [Development environment and contribution](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Development-environment-and-contribution)
+
 ### Core [Backend] [dev]
 * [Classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes)
 * [Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Engines)

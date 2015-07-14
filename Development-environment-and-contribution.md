@@ -22,7 +22,7 @@ After this any editing of SCSS, CoffeeScript and HAML files will automatically c
 You are not forced to use these tools, but you'll need them when modifying system core (for your needs or as bug fixes).
 
 ### Development edition of CleverStyle CMS
-NOTE: this section in relevant for development of system core, you can install regular stable version otherwise
+NOTE: this section is relevant for development of system core, you can install regular stable version otherwise
 
 At first fork repository on GitHub to your own account.
 Then prepare virtual host for future website on your local machine.
@@ -46,12 +46,12 @@ git reset --hard HEAD
 Now you can open this directory in IDE.
 
 ### Update you system
-NOTE: this section in relevant for development of system core, you can make regular update to stable version through administration UI otherwise
+NOTE: this section is relevant for development of system core, you can make regular update to stable version through administration UI otherwise
 
 Generally development version is updated very often, so you need to compare `upstream/master` with you local branch, analyse changes, apply some manual changes if needed and checkout `upstream/master` as current local branch.
 
 ### Contributing back to system core
-NOTE: this section in relevant for development of system core
+NOTE: this section is relevant for development of system core
 
 Before making any changes create separate git branch from `upstream/master` (do not forget to fetch changes before) locally, give it name that can be easily associated with what you're planning to do.
 After you did some changes, make commit with short description that explains what you just did.

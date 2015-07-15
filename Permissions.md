@@ -23,7 +23,7 @@ It is always possible to restrict access to specific pages, moreover, module doe
 
 ### Permissions for specific actions
 Any module, however, may define its own permissions at installation or any other time, and use them explicitly to check access to specific actions using system object [$Permission](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Permission).
-In this case it is completely up to module author how to choose *group* and *label*, however, the same default access rules as for pages still applies (meaning if *group* starts with `admin/`, access will be denied by default).
+In this case it is completely up to module author how to choose *group* and *label*, however, the same default access rules as for pages still applies (meaning if *group* starts with `admin/` or `api/admin` access will be denied by default).
 
 ### Inheritance
 Permissions may be specified for groups and for specific users.

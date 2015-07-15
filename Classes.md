@@ -10,7 +10,6 @@
 | \cs\Core                     | low level system configuration                                                                                         |
 | \cs\DB                       | Databases interface                                                                                                    |
 | \cs\DB\Accessor              | abstract class, is used for simplifying work with db                                                                   |
-| \cs\Encryption               | encryption functionality                                                                                               |
 | \cs\Event                    | events subscribing and dispatching                                                                                     |
 | \cs\Group                    | all work with groups                                                                                                   |
 | h                            | interface for html generation (inherits everything from `h\Base` class)                                                |

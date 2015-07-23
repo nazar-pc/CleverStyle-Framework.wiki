@@ -34,7 +34,7 @@ Delete group
 #### array|bool get_all()
 Get list of all groups
 
-#### array get_permissions($group : int)
+#### int[]|false get_permissions($group : int)
 Get group permissions
 
 #### bool set_permissions($data : array, $group : int)

@@ -115,7 +115,7 @@ Set permission state for specified user.
 #### bool del_permission($group : string, $label : string, $user = false : false|int)
 Delete permission state for specified user.
 
-#### array|false get_permissions($user : false : bool|int)
+#### int[]|false get_permissions($user : false : bool|int)
 Get array of all permissions states for specified user
 
 #### bool set_permissions($data : array, $user = false : false|int)

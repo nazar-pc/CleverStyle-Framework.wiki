@@ -16,12 +16,14 @@ CRUD defines next 4 obvious methods:
 
 #### false|int|string create($arguments : array)
 Method is for creation of new items. `$arguments` should contain all elements of `$this->data_model` (except first one if it is autoincrement column in database).
+Arguments order in array should be the same as in data model or should be an associative array (in associative array order doesn't matter).
 
 #### array|false read($id : int|int[]|string|string[])
 Method is for reading of items. `$arguments` should contain only one element, `id` (which means first item in `$this->data_model`, might be array of `id`).
 
 #### bool update($arguments : array)
 Method is for updating of items. `$arguments` should contain all elements of `$this->data_model`.
+Arguments order in array should be the same as in data model or should be an associative array (in associative array order doesn't matter).
 
 #### bool delete($id : int|int[]|string|string[])
 Method is for deletion of items. `$arguments` should contain only one element, `id` (which means first item in `$this->data_model`, might be array of `id`).

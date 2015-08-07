@@ -73,6 +73,8 @@ Delete data, stored with session
 `$Session` object supports next triggers:
 * System/Session/init/before
 * System/Session/init/before
+* System/Session/load
+* System/Session/add
 * System/Session/del_session/before
 * System/Session/del_session/after
 * System/Session/del_all_sessions
@@ -83,8 +85,24 @@ Is triggered before initialization of user session (at object creation)
 #### System/Session/init/after
 Is triggered after initialization of user session (at object creation)
 
+#### System/Session/load
+Event is fired during session loading
+```
+[
+	'session_data' => $session_data
+]
+```
+
+#### System/Session/add
+Event is fired during session addition
+```
+[
+	'session_data' => $session_data
+]
+```
+
 #### System/Session/del/before
-Event is running before session deletion
+Event is fired before session deletion
 ```
 [
 	'id'	=> session_id
@@ -92,7 +110,7 @@ Event is running before session deletion
 ```
 
 #### System/Session/del/after
-Event is running after session deletion
+Event is fired after session deletion
 ```
 [
 	'id'	=> session_id
@@ -100,7 +118,7 @@ Event is running after session deletion
 ```
 
 #### System/Session/del_all
-Event is running before deleting of all sessions. Parameters array:
+Event is fired before deleting of all sessions. Parameters array:
 ```
 [
 	'id'	=> user_id

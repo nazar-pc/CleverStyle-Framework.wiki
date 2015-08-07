@@ -22,10 +22,10 @@ $Group	= \cs\Group::instance();
 #### false|int add($title : string, $description : string)
 Add new group
 
-#### array|array[]|false|mixed get($group : int|int[], $item = false : false|string)
+#### array|array[]|false get($id : int|int[])
 Get group data
 
-#### bool set($data : array, $group : int)
+#### bool set($group : int, $title :  string, $description : string)
 Set group data
 
 #### bool del($group : int|int[])
@@ -53,21 +53,24 @@ Delete all permissions of specified group
 
 #### System/Group/Group/add
 Is running after successful group addition. Parameters array:
-
-	[
-		'id'	=> group_id
-	]
+```
+[
+	'id'	=> group_id
+]
+```
 
 #### System/Group/Group/del/before
 Is running before group deletion. Parameters array:
-
-	[
-		'id'	=> group_id
-	]
+```
+[
+	'id'	=> group_id
+]
+```
 
 #### System/Group/Group/del/after
 Is running after group deletion. Parameters array:
-
-	[
-		'id'	=> group_id
-	]
+```
+[
+	'id'	=> group_id
+]
+```

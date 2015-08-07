@@ -265,10 +265,10 @@ Status of not activated user
 * System/User/get_contacts
 
 #### System/User/construct/before
-Event is running at the beginning of constructor
+Event is fired at the beginning of constructor
 
 #### System/User/construct/after
-Event is running at the end of constructor
+Event is fired at the end of constructor
 
 #### System/User/registration/before
 Is running before registration, `return false` stops and cancels registration process. Parameters array:

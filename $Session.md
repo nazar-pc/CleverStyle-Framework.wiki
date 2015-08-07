@@ -43,10 +43,10 @@ Returns id of current session
 #### false|int get_user()
 Returns user id of current session
 
-#### false|array get($session_id : null|string)
+#### false|array get($session_id : false|null|string)
 Returns session details by session id
 
-#### int load($session_id = null : null|string)
+#### int load($session_id = null : false|null|string)
 Load session by id and return id of session owner (user), updates last_sign_in, last_ip and last_online information
 
 #### false|string add($user = false : false|int, $delete_current_session = true : bool)

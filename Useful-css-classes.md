@@ -63,9 +63,3 @@ Convert element into tabs with [UIkit](http://getuikit.com). Requires such html 
 ```
 
 `ul` tag for tabs is not required, it can be any element, that contains children elements with tabs titles, and is followed with container of tabs contents.
-
-## Other
-* `[data-title]`
-
-#### [data-title]
-Is not class, but elements with `data-title` attribute will obtain tooltips. Tooltip content must be stored in `data-title` attribute.

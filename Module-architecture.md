@@ -168,6 +168,29 @@ There is no need to mention `css`, `html` and `js` directories because files loc
 
 Please, note, that also there is no need to mention css and JS files in `html` directory that are used by Web Components (Polymer elements), since they will be included automatically.
 
+Sometimes it might be necessary to include many files, so there is special wildcard syntax:
+```json
+{
+	"Fotorama" : "*"
+}
+```
+Example above will include all `css`, `html` and `js` files in their respective directories.
+
+It is also possible to specify part of path:
+```json
+{
+	"admin/Blogs" : [
+		"admin.css"
+	],
+	"Blogs"       : [
+		"general.*",
+		"cs-blogs-*"
+	]
+}
+```
+
+And last trick here: `*` is not required, it is used purely for readability purpose.
+
 #### meta/install_db
 This directory contains subdirectories with files. Subdirectories are called the same as databases are identified in `db` parameter of `meta.json` file (see below). Files are called correspondingly to the names of database engines, supported by module with extension \*.sql, for example:
 * meta/install_db/posts/MySQLi.sql

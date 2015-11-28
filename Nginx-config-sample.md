@@ -25,6 +25,7 @@ server {
 		proxy_http_version	1.1;
 		proxy_set_header	Upgrade $http_upgrade;
 		proxy_set_header	Connection	"upgrade";
+		proxy_buffering		off;
 	}
 	# For GUI installation with PHP-FPM, uncomment to allow installing (and comment back after installation!!!)
 	#location ~ (.*\.phar\.php) {

@@ -1,3 +1,4 @@
+TODO: update to Polymer 1.x examples.
 Before getting into details here, make sure you are familiar with [Web Components](http://webcomponents.org/) in general, [Polymer](https://www.polymer-project.org/) itself and with [extending other components](https://www.polymer-project.org/docs/polymer/polymer.html#extending-other-elements) in particular.
 
 Now you should now, that Web Components and well as Polymer elements have possibility to extend other existing elements (native or custom created previously).

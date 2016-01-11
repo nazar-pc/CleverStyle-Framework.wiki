@@ -10,15 +10,14 @@ All arguments are optional!
 
 * `button` - DOM element or jQuery object, clicking on which files selection dialog will appear
 * `success` - callback that will be called after successful uploading of all files, accepts one argument `files` with array of absolute urls of all uploaded files
-* `error` - callback that will be called if error occurred in Plupload, accepts one argument `error` with object `{code: numeric error code, message: string error message}`
-* `progress` - callback that will be called when file uploading progress changes, accepts 4 arguments `percent`, `size`, `uploaded_size`, `name` current progress in percents, total file size in bytes, size of uploaded part in bytes and file name
+* `error` - callback that will be called if error occurred in Plupload, accepts 3 arguments `error`, `jqXHR`, `file` with error text, jqXHR object and file object being uploaded
+* `progress` - callback that will be called when file uploading progress changes, accepts 9 arguments `percent`, `size`, `uploaded_size`, `name`, `total_percent`, `total_size`, `total_uploaded`, `current_file`, `total_files` current progress in percents, total file size, size of uploaded part, file name, total percents, size and uploaded size (useful when multiple files being uploaded) and currently uploading file number and total number of files to be uploaded
 * `multi` - allows to enable multiple files selection (defaults to `false`)
 * `drop_element` - if specified - it will be possible to drop files on that element for uploading (defaults to `button`, first argument)
 
-Method returns object, which can be used for some necessary actions:
+Method returns object, which can be used for some necessary actions using its methods:
 * `stop` - call it if you want to stop upload process at any time
-* `destroy` - call it if you want to destroy uploader instance
-* `browse` - call it if you want to manually event files selection dialog
+* `destroy` - call it to stop uploading and remove event listeners from `button` or `drop_element` elements
 
 This is basically all on frontend, you just specify where to click or where to drop file and get array of URLs to uploaded files in callback, however, that files will be removed soon if you do not finish uploading process on backend.
 

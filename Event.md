@@ -3,7 +3,7 @@
 Event	= window.cs.Event;
 ```
 
-Object is the same as [$Event](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Event) object on backend, only `\cs\Event::instance()->` should be replaced by `cs.Event.` in [examples](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events).
+Object is the similar to [$Event](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Event) object on backend, see [examples](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events).
 
 ### [Methods](#methods)
 
@@ -16,14 +16,18 @@ Object is the same as [$Event](https://github.com/nazar-pc/CleverStyle-CMS/wiki/
 * once()
 * fire()
 
-#### bool on(event : string, callback : function)
+#### cs.Event on(event : string, callback : function)
 Subscribing for event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
+Callback might either return boolean value or Promise object.
 
-#### bool off(event : string, callback : function)
+#### cs.Event off(event : string, callback : function)
 Unsubscribing from event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
+Callback might either return boolean value or Promise object.
 
-#### bool once(event : string, callback : function)
+#### cs.Event once(event : string, callback : function)
 Subscribing for event for single execution. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
+Callback might either return boolean value or Promise object.
 
-#### bool fire(event : string, callback : function)
+#### Promise fire(event : string, callback : function)
 Dispatching of event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-dispatching)
+Will return Promise object, since event handlers might be asynchronous.

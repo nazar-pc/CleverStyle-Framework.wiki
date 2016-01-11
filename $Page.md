@@ -187,10 +187,14 @@ Class includes few methods used for processing CSS and HTML files before putting
 
 This class has next public static methods:
 * css()
+* js()
 * html()
 
 #### string css($data : string, $file : string)
 Is used to process css files and embed css imports, images, fonts into one resulting css file. It is used to minimize number of requests to server, also, resulting file may be compressed with gzip.
+
+#### string css($data : string)
+Is used to process js files, provides simple minification by removing new lines and unnecessary spaces, but doesn't change code itself, so it works very fast.
 
 #### string html($data : string, $file : string, $base_filename : string, $destination : bool|string)
 Is used to process html files with Web Components and analyses file for scripts and styles, combines them into resulting files in order to optimize loading process.

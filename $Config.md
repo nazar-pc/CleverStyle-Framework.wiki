@@ -1,7 +1,7 @@
 `$Config` - is system object, that responses for system configuration, instance can be obtained in such way:
- ```php
- $Config	= \cs\Config::instance();
- ```
+```php
+$Config	= \cs\Config::instance();
+```
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
@@ -48,105 +48,80 @@ Whether configuration was applied (not saved) and can be canceled
 <a name="properties" />
 ###[Up](#) Properties
 
-`$Config` object has next public properties (they are not defined directly, but accessed through magic methods):
+`$Config` object has next public properties:
 
-* core *
-* db *
-* storage *
-* components *
+* core
+* db
+* storage
+* components
+* mirrors
 
-\* these properties are writable for administrators and read-only for others
-
-#### core
+#### core : array
 Property with most general configuration properties. Example for newly installed system (JSON only for presentation, property returns regular php array):
 ```json
 {
-	"name": "CleverStyle test",
-	"url": "http:\/\/cs.test",
-	"keywords": "CleverStyle, test",
-	"description": "CleverStyle test",
-	"admin_email": "admin@cs.test",
-	"admin_phone": "",
-	"closed_title": "Site closed",
-	"closed_text": "<p>Site closed for maintenance<\/p>",
-	"site_mode": "1",
-	"title_delimiter": "|",
-	"title_reverse": "0",
-	"show_db_queries": "1",
-	"show_cookies": "1",
-	"gzip_compression": "1",
-	"cache_compress_js_css": "1",
-	"put_js_after_body": "1",
-	"theme": "CleverStyle",
-	"allow_change_theme": "0",
-	"themes": [
-	"CleverStyle"
+	"name"                              : "CleverStyle test",
+	"url"                               : [
+		"http://cs.test"
 	],
-	"language": "English",
-	"multilingual": "0",
-	"db_balance": "0",
-	"maindb_for_write": "0",
-	"active_languages": [
+	"admin_email"                       : "admin@cscms.org",
+	"closed_title"                      : "Site closed",
+	"closed_text"                       : "<p>Site closed for maintenance<\/p>",
+	"site_mode"                         : 1,
+	"title_delimiter"                   : " | ",
+	"title_reverse"                     : 0,
+	"cache_compress_js_css"             : 0,
+	"theme"                             : "CleverStyle",
+	"language"                          : "English",
+	"allow_change_language"             : "0",
+	"multilingual"                      : 1,
+	"db_balance"                        : "0",
+	"db_mirror_mode"                    : "0",
+	"active_languages"                  : [
 		"English",
-		"Русский"
+		"Русский",
+		"Українська"
 	],
-	"cookie_domain": "cs.test",
-	"cookie_path": "\/",
-	"mirrors_url": [
-
+	"cookie_domain"                     : [
+		"cs.test"
 	],
-	"mirrors_cookie_domain": [
-
-	],
-	"mirrors_cookie_path": [
-
-	],
-	"languages": [
-		"English",
-		"Русский"
-	],
-	"inserts_limit": "1000",
-	"key_expire": "120",
-	"session_expire": "2592000",
-	"update_ratio": "75",
-	"login_attempts_block_count": "0",
-	"login_attempts_block_time": "5",
-	"cookie_prefix": "",
-	"timezone": "UTC",
-	"password_min_length": "4",
-	"password_min_strength": "0",
-	"smtp": "0",
-	"smtp_host": "",
-	"smtp_port": "",
-	"smtp_secure": "",
-	"smtp_auth": "0",
-	"smtp_user": "",
-	"smtp_password": "",
-	"mail_from_name": "Administrator of CleverStyle test",
-	"allow_user_registration": "1",
-	"require_registration_confirmation": "1",
-	"autologin_after_registration": "1",
-	"registration_confirmation_time": "1",
-	"mail_signature": "",
-	"mail_from": "admin@cs.test",
-	"rules": "<p>Site rules<\/p>",
-	"show_tooltips": "1",
-	"online_time": "300",
-	"remember_user_ip": "0",
-	"ip_black_list": [
-
-	],
-	"ip_admin_list_only": "0",
-	"ip_admin_list": [
-
-	],
-	"simple_admin_mode": "1",
-	"default_module": "System"
+	"inserts_limit"                     : 1000,
+	"key_expire"                        : 120,
+	"session_expire"                    : 2592000,
+	"update_ratio"                      : 75,
+	"sign_in_attempts_block_count"      : 0,
+	"sign_in_attempts_block_time"       : 30,
+	"cookie_prefix"                     : "",
+	"timezone"                          : "Europe/Kiev",
+	"password_min_length"               : 4,
+	"password_min_strength"             : 0,
+	"smtp"                              : "1",
+	"smtp_host"                         : "",
+	"smtp_port"                         : "465",
+	"smtp_secure"                       : "ssl",
+	"smtp_auth"                         : "1",
+	"smtp_user"                         : "",
+	"smtp_password"                     : "",
+	"mail_from_name"                    : "Administrator of CleverStyle test",
+	"allow_user_registration"           : 1,
+	"require_registration_confirmation" : 1,
+	"auto_sign_in_after_registration"   : 0,
+	"registration_confirmation_time"    : 1,
+	"mail_signature"                    : "",
+	"mail_from"                         : "admin@cs.test",
+	"rules"                             : "<p>Site rules<\/p>",
+	"show_tooltips"                     : 1,
+	"remember_user_ip"                  : 0,
+	"simple_admin_mode"                 : 0,
+	"default_module"                    : "System",
+	"put_js_after_body"                 : 1,
+	"vulcanization"                     : 1,
+	"gravatar_support"                  : 0
 }
 ```
 Most of properties should be understandable from names, some properties are used by system only.
 
-#### db
+#### db : array
 Property, that stores configuration of databases, except the main database, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
 ```json
 {
@@ -161,16 +136,12 @@ Property, that stores configuration of databases, except the main database, para
 				"user": "CleverStyle",
 				"password": "1111",
 				"charset": "utf8",
-				"mirrors": [
-
-				]
+				"mirrors": []
 			}
 		]
 	},
 	"2": {
-		"mirrors": [
-
-		],
+		"mirrors": [],
 		"host": "localhost",
 		"type": "MySQL",
 		"prefix": "prefix_",
@@ -191,9 +162,7 @@ Property, that stores configuration of databases, except the main database, para
 				"user": "CS2-mirror",
 				"password": "CS2-mirror",
 				"charset": "utf8",
-				"mirrors": [
-
-				]
+				"mirrors": []
 			},
 			{
 				"mirror": "3",
@@ -204,9 +173,7 @@ Property, that stores configuration of databases, except the main database, para
 				"user": "CS2-mirror2",
 				"password": "CS2-mirror2",
 				"charset": "utf8",
-				"mirrors": [
-
-				]
+				"mirrors": []
 			}
 		],
 		"host": "localhost",
@@ -219,7 +186,7 @@ Property, that stores configuration of databases, except the main database, para
 	}
 }
 ```
-#### storage
+#### storage : array
 Property, that stores configuration of storages, except the main storage, parameters of which are written in configuration file. Structure of this property is following (JSON only for presentation, property returns regular php array):
 ```json
 {
@@ -233,7 +200,7 @@ Property, that stores configuration of storages, except the main storage, parame
 	}
 }
 ```
-#### components
+#### components : array
 Internal structure of components parameters (JSON only for presentation, property returns regular php array):
 ```json
 {
@@ -319,6 +286,14 @@ Internal structure of components parameters (JSON only for presentation, propert
 }
 ```
 
+#### mirrors : array
+Array of all domains, which allowed to access the site.
+
+Contains keys:
+* count - Total count
+* http - Insecure (http) domains
+* https - Secure (https) domains
+
 <a name="events" />
 ###[Up](#) Events
 
@@ -357,7 +332,10 @@ This class has next public methods:
 * set()
 * db()
 * storage()
-* active()
+* enabled()
+* disabled()
+* installed()
+* uninstalled()
 
 #### bool|mixed|mixed[] get($item : string|string[])
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).
@@ -414,5 +392,14 @@ $Storage		= \cs\Storage::instance();
 $users_storage_id	= $Config->module('System')->storage('images');
 $result			= $db->$users_storage_id->file_put_contents('test', 123);
 ```
-#### bool active()
-Returns boolean `true` if module active, and `false` otherwise
+#### bool enabled()
+Returns boolean `true` if module is enabled, and `false` otherwise
+
+#### bool disabled()
+Returns boolean `true` if module is disabled, and `false` otherwise
+
+#### bool installed()
+Returns boolean `true` if module is installed, and `false` otherwise
+
+#### bool uninstalled()
+Returns boolean `true` if module is uninstalled, and `false` otherwise

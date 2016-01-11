@@ -168,6 +168,7 @@ is set as parameter for event, all necessary language and locale aspects are giv
 
 This class is used for simplified work with languages, when using common prefix.
 It includes methods for getting of translations just like `cs\Language` class, but automatically adds prefix specified in constructor to every item.
+In case of prefixed usage full keys are still available, but prefixed keys are preferred in case of conflict.
 Next methods are available:
 
 * get

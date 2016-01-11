@@ -141,7 +141,12 @@ Some global system objects in Frontend
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#properties)
 
-### [Useful css classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Useful-css-classes) [Frontend] [dev]
+TODO: frontend behaviors
+TODO: UI helper methods
+TODO: CleverStyle Widgets
+TODO: DOM modules
+TODO: WYSIWYG wrapper elements
+TODO: AJAX requests and errors processing
 
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.

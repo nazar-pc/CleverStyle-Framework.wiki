@@ -2,6 +2,11 @@
 ```javascript
 L	= window.cs.Language;
 ```
+Also there is possibility to simplify getting translations with common prefix:
+```javascript
+L	= window.cs.Language(prefix);
+```
+In case of prefixed usage full keys are still available, but prefixed keys are preferred in case of conflict.
 
 Object is similar to [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) object on backend, but have less number of methods.
 

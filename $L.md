@@ -6,7 +6,7 @@ $L	= \cs\Language::instance();
 
 `$L` is used only because it is short for frequent usage
 
-### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Triggers](#triggers) [\cs\Language\Prefix class](#prefix-class)
+### [Methods](#methods) [Properties](#properties) [Interfaces](#interfaces) [Events](#events) [\cs\Language\Prefix class](#prefix-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -27,7 +27,7 @@ Method for initialization, is used by system.
 #### false|string url_language($url = false : false|string)
 Does URL have language prefix. If there is language prefix - language will be returned, `false` otherwise.
 
-#### string get($item : bool|string, $language = false : false|string)
+#### string get($item : bool|string, $language = false : false|string, $prefix = '' : string)
 Get translation.
 ```php
 <?php
@@ -45,12 +45,14 @@ $module_name	= $L->module_name;
 #### set($item :array|string, $value = null : null|string)
 Method is used to set translation.
 
-#### string format($name : string, $arguments : string[])
+#### string format($name : string, $arguments : string[], $language = false : false|string, $prefix = '' : string)
 Method is used for formatted translation. Example:
 
 translation (in json file)
 
-	"hello":"Hello, %s!"
+```
+"hello":"Hello, %s!"
+```
 usage
 ```php
 <?php
@@ -144,14 +146,14 @@ Short format of time for `date()` PHP function
 #### JsonSerializable
 Object implements `JsonSerializable` interface and allows getting of all translations of current language in JSON format (it is used by system in order to have access to translations in JavaScript).
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-`$L` object supports only one trigger:
+`$L` object supports only one event:
 * System/general/languages/load
 
 #### System/general/languages/load
-This trigger is running at language changing to allow third-party components add their own translations. Array:
+This event is running at language changing to allow third-party components add their own translations. Array:
 
 	[
 		'clanguage'			=> clanguage
@@ -159,7 +161,7 @@ This trigger is running at language changing to allow third-party components add
 		'cregion'			=> cregion
 		'clanguage_en'		=> clanguage_en
 	]
-is set as parameter for trigger, all necessary language and locale aspects are given with trigger to determine exact translation.
+is set as parameter for event, all necessary language and locale aspects are given with event to determine exact translation.
 
 <a name="prefix-class" />
 ###[Up](#) \cs\Language\Prefix class

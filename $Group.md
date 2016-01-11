@@ -4,7 +4,7 @@
 $Group	= \cs\Group::instance();
 ```
 
-### [Methods](#methods) [Triggers](#triggers)
+### [Methods](#methods) [Events](#events)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -43,10 +43,10 @@ Set group permissions
 #### bool del_permissions_all($group : int)
 Delete all permissions of specified group
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-`$Group` object supports next triggers:
+`$Group` object supports next events:
 * System/Group/Group/add
 * System/Group/Group/del/before
 * System/Group/Group/del/after

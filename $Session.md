@@ -4,7 +4,7 @@
 $Session	= \cs\Session::instance();
 ```
 
-### [Methods](#methods) [Triggers](#triggers)
+### [Methods](#methods) [Events](#events)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -24,6 +24,7 @@ $Session	= \cs\Session::instance();
 * get_data()
 * set_data()
 * del_data()
+* is_session_owner()
 
 #### bool admin()
 Is admin
@@ -67,10 +68,12 @@ Store data with session
 #### bool del_data($item : string, $session_id = null : null|string)
 Delete data, stored with session
 
-<a name="triggers" />
-###[Up](#) Triggers
+#### bool is_session_owner($session_id : string, $user_agent : string, $remote_addr : string, $ip : string)
 
-`$Session` object supports next triggers:
+<a name="events" />
+###[Up](#) Events
+
+`$Session` object supports next events:
 * System/Session/init/before
 * System/Session/init/before
 * System/Session/load
@@ -80,10 +83,10 @@ Delete data, stored with session
 * System/Session/del_all_sessions
 
 #### System/Session/init/before
-Is triggered before initialization of user session (at object creation)
+Is fired before initialization of user session (at object creation)
 
 #### System/Session/init/after
-Is triggered after initialization of user session (at object creation)
+Is fired after initialization of user session (at object creation)
 
 #### System/Session/load
 Event is fired during session loading

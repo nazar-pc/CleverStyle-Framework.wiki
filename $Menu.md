@@ -4,7 +4,7 @@
 $Menu	= \cs\Menu::instance();
 ```
 
-### [Methods](#methods) [Triggers](#triggers)
+### [Methods](#methods) [Events](#events)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -40,10 +40,10 @@ $Menu->add_item('System', 'Optimization', "admin/System/general/optimization");
 ```
 
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-`$Menu` object supports next trigger:
+`$Menu` object supports next event:
 * admin/System/Menu
 
 Event is called from `get_menu()` methods when it is necessary to generate menu, no arguments passed into callback.

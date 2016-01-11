@@ -4,7 +4,7 @@
 $User	= \cs\User::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Triggers](#triggers) [\cs\User\Properties class](#properties-class)
+### [Methods](#methods) [Properties](#properties) [Constants](#constants) [Events](#events) [\cs\User\Properties class](#properties-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -249,10 +249,10 @@ Status of inactive user
 #### STATUS_NOT_ACTIVATED
 Status of not activated user
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-`$User` object supports next triggers:
+`$User` object supports next events:
 * System/User/construct/before
 * System/User/construct/after
 * System/User/registration/before

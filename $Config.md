@@ -5,7 +5,7 @@
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\Config\Module_Properties class](#module-properties-class)
+### [Methods](#methods) [Properties](#properties) [Events](#events) [\cs\Config\Module_Properties class](#module-properties-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -16,10 +16,8 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * apply()
 * cancel()
 * save()
-* reload_languages()
-* reload_themes()
 * module()
-* can_be_admin()
+* cancel_available()
 
 #### string base_url()
 Method returns string with base URL of current mirror. For example:
@@ -41,17 +39,11 @@ Is used in pair with apply() to cancel applied changes.
 #### bool save()
 Is used for saving changes in configuration.
 
-#### reload_languages()
-Is used by system module, updates list of installed languages.
-
-#### reload_themes()
-Is used by system module, updates list of installed themes.
-
 #### \cs\Config\Module_Properties module($module_name : string)
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class `\cs\Config\Module_Properties`.
 
-#### can_be_admin
-Is used by system, if `false` - user can't be admin, because it is restricted by configuration (by IP or in some other way).
+### bool cancel_available()
+Whether configuration was applied (not saved) and can be canceled
 
 <a name="properties" />
 ###[Up](#) Properties
@@ -62,8 +54,6 @@ Is used by system, if `false` - user can't be admin, because it is restricted by
 * db *
 * storage *
 * components *
-* replace *
-* routing *
 
 \* these properties are writable for administrators and read-only for others
 
@@ -328,52 +318,19 @@ Internal structure of components parameters (JSON only for presentation, propert
 	]
 }
 ```
-#### replace
-Property stores replacing rules, that are used to replace text on pages (JSON only for presentation, property returns regular php array):
-```json
-{
-	"in": [
-		"Test",
-		"Hello"
-	],
-	"out": [
-		"Text",
-		"Goodbye"
-	]
-}
-```
-#### routing
-Property store routs replacing rules, they are applied to current rule on every pages once (JSON only for presentation, property returns regular php array):
-```json
-{
-	"in": [
-		"Administration",
-		"sys"
-	],
-	"out": [
-		"admin",
-		"System"
-	]
-}
-```
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-*$Config* object supports next triggers:
+*$Config* object supports next events:
 * System/Config/init/before
 * System/Config/init/after
-* System/Route/routing_replace
-* System/Route/pre_routing_replace
 
 #### System/Config/init/before
-This trigger is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
+This event is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
 
 #### System/Config/init/after
-This trigger is called right after system initialization (calling `cs\Config::init()` method)
-
-#### System/Route/routing_replace
-This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
+This event is called right after system initialization (calling `cs\Config::init()` method)
 
 Real example, allows to open module by localized module name in URL:
 ```php
@@ -391,8 +348,6 @@ Real example, allows to open module by localized module name in URL:
 	}
 );
 ```
-#### System/Route/pre_routing_replace
-Completely similar to *System/Route/routing_replace*, but executes earlier, and is used for special cases with highest priority.
 
 <a name="module-properties-class" />
 ###[Up](#) \cs\Config\Module_Properties class

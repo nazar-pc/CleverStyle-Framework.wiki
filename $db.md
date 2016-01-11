@@ -13,7 +13,6 @@ $db	= \cs\DB::instance();
 * db()
 * db_prime()
 * get_connections_list()
-* test()
 
 Also if there is only one configured database it is possible to call methods of `\cs\DB\\_Abstract` class directly from this object:
 ```php
@@ -45,9 +44,6 @@ $cdb	= $db->{'0'}();
 ```
 #### array|null get_connections_list($status = null : bool|null|string)
 Is used for getting of successful, failed and mirror connections.
-
-#### bool test($data : array|string)
-Is used for testing of connections.
 
 <a name="properties" />
 ###[Up](#) Properties
@@ -121,19 +117,19 @@ Similar to `q()` method.
 #### false|int n($query_result : object|resource)
 Get number of selected rows.
 
-#### array|false|string f($query_result : object|resource, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+#### array[]|false|int|int[]|string|string[] f($query_result : object|resource, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
 Fetch a result row
 
-#### array|false|string fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
+#### array[]|false fa ($query_result : object|resource, $single_column = false : bool, $indexed = false : bool)
 Similar to `f()` with `$array = true`
 
-#### false|string fs ($query_result : object|resource, $array = false : bool, $indexed = false : bool)
+#### false|int|int[]|string|string[] fs ($query_result : object|resource, $array = false : bool)
 Similar to `f()` with `$single_column = true`
 
-#### false|string[] fas ($query_result : object|resource, $indexed = false : bool)
+#### false|int[]|string[] fas ($query_result : object|resource)
 Similar to `f()` with `$array = true` and `$single_column = true`
 
-#### array|false|string qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
+#### array[]|false|int|int[]|string|string[] qf ($query : array|string, $single_column = false : bool, $array = false : bool, $indexed = false : bool)
 Combination of `q()` and `f()`. `$query` may be string, array (first parameter string or array of strings, other arguments for string formatting, as it is for `q()` method)
 
 For example:
@@ -161,13 +157,13 @@ $query	= $db->qf(
 );
 ```
 
-#### array|false qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
+#### array[]|false qfa ($query : array|string, $single_column = false : bool, $indexed = false : bool)
 Combination of `q()` and `fa()`
 
-#### false|int|string qfs ($query : array|string, $array = false : bool, $indexed = false : bool)
+#### false|int|int[]|string|string[] qfs ($query : array|string, $array = false : bool)
 Combination of `q()` and `fs()`
 
-#### false|int[]|string[] qfas ($query : array|string, $indexed = false : bool)
+#### false|int[]|string[] qfas ($query : array|string)
 Combination of `q()` and `fas()`
 
 #### int id()

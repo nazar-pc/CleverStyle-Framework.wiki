@@ -18,17 +18,17 @@ All arguments are optional!
 Method returns object, which can be used for some necessary actions:
 * `stop` - call it if you want to stop upload process at any time
 * `destroy` - call it if you want to destroy uploader instance
-* `browse` - call it if you want to manually trigger files selection dialog
+* `browse` - call it if you want to manually event files selection dialog
 
 This is basically all on frontend, you just specify where to click or where to drop file and get array of URLs to uploaded files in callback, however, that files will be removed soon if you do not finish uploading process on backend.
 
 <a name="backend" />
 ### Backend
-On backend side there are 2 triggers that are used to associate uploaded file with some tag.
+On backend side there are 2 events that are used to associate uploaded file with some tag.
 
 The idea here is to keep tracking on all files, that is why if file is kept if only associated with at least one tag.
 
-First trigger is `System/upload_files/add_tag`, usage:
+First event is `System/upload_files/add_tag`, usage:
 ```php
 <?php
 \cs\Event::instance()->run(
@@ -44,7 +44,7 @@ Where usually `tag` starts with module name which uploaded file and some identif
 
 Both `tag` and `url` are required.
 
-Second trigger is `System/upload_files/del_tag`, usage:
+Second event is `System/upload_files/del_tag`, usage:
 ```php
 <?php
 \cs\Event::instance()->run(
@@ -67,4 +67,4 @@ For searching files in any HTML code next RegExp usually is used:
 preg_match_all('/"(http[s]?:\/\/.*)"/Uims', $some_text, $found_files);
 ```
 
-It will work fine, because mentioned triggers will ignore all URLs which are not actually uploaded files registered in system.
+It will work fine, because mentioned events will ignore all URLs which are not actually uploaded files registered in system.

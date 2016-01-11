@@ -17,7 +17,7 @@ Renders icon with `span` tag from set of UIkit icons:
 h::icon(
 	'plus',
 	[
-		'data-title'	=> 'Plus'
+		'tooltip'	=> 'Plus'
 	]
 )
 ```
@@ -41,12 +41,3 @@ results
 </span>
 ```
 Where *Section path* from `$L->section_path` and *Section path info* from `$L->section_path_info`.
-
-<a name="constants" />
-###[Up](#) Constants
-
-h class doesn't defines global constants by itself, but uses some optional constants that impacts on its behavior. As for now there is only one constant, that is used there:
-* XHTML_TAGS_STYLE
-
-#### XHTML_TAGS_STYLE
-If this constant can be set in `config/main.php`If this constant can be set in `config/main.php` file.

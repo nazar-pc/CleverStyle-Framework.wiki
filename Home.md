@@ -60,7 +60,6 @@ Here you can find all useful information:
 ### Advanced [Frontend] [dev]
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#frontend)
-* [Cook UIkit theme](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cook-UIkit-theme)
 
 ### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
@@ -73,7 +72,7 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$Config](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#properties)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#events)
  * [\cs\Config\Module_Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Config#module-properties-class)
 * [$Core](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Core)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Core#methods)
@@ -87,27 +86,27 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Event#methods)
 * [$Group](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group#methods)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group#events)
 * [$Index](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#properties)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#events)
 * [$Key](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Key)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#methods)
 * [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) (from Language)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#properties)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#events)
  * [\cs\Language\Prefix class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#prefix-class)
 * [$Mail](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Mail)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Mail#methods)
 * [$Menu](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Menu)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Menu#methods)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Menu#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Menu#events)
 * [$Page](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#properties)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#events)
  * [\cs\Page\Includes_processing class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#includes-processing-class)
  * [\cs\Page\Meta class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Page#meta-class)
 * [$Permission](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Permission)
@@ -116,10 +115,10 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$Route](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#properties)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#events)
 * [$Session](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session#methods)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session#events)
 * [$Storage](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Storage)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Storage#methods)
  * [\cs\Storage\\_Abstract class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Storage#abstract-class)
@@ -131,7 +130,7 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#properties)
  * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#constants)
- * [Triggers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#triggers)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#events)
  * [\cs\User\Properties class](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$User#properties-class)
 
 ### System objects [Frontend] [dev]
@@ -144,13 +143,10 @@ Some global system objects in Frontend
 
 ### [Useful css classes](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Useful-css-classes) [Frontend] [dev]
 
-### [JavaScript helpers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/JavaScript-helpers) [Frontend] [dev]
-
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.
 * [h](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h)
  * [Pseudo-tags](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#pseudo-tags)
- * [Constants](https://github.com/nazar-pc/CleverStyle-CMS/wiki/h#constants)
 
 ### System traits [Backend] [dev]
 * [Singleton](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Singleton)

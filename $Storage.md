@@ -12,7 +12,6 @@ $Storage	= \cs\Storage::instance();
 *$Storage* object has next public methods:
 * storage()
 * get_connections_list()
-* test()
 
 Also if there is only one configured storage it is possible to call methods of \cs\Storage\\_Abstract class directly from this object:
 ```php
@@ -33,9 +32,6 @@ $storage	= $Storage->{'0'};
 
 #### array|null get_connections_list($status = null : bool|null|string)
 Is used for getting of successful and failed connections.
-
-#### bool test($data : array|string)
-Is used for testing of connections.
 
 <a name="abstract-class" />
 ###[Up](#) \cs\Storage\\_Abstract class

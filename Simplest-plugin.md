@@ -8,4 +8,4 @@ Steps to create the simplest plugin:
 6. Plugin will start to work on page refreshing or opening any another page
 7. That's it! You have created plugin for CleverStyle CMS
 
-Usually, plugins are used to subscribe to some system triggers, but you can use them, for example, to collect statistics of visitors. Usage is not limited in any way.
+Usually, plugins are used to subscribe to some system events, but you can use them, for example, to collect statistics of visitors. Usage is not limited in any way.

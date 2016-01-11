@@ -5,7 +5,7 @@
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers)
+### [Methods](#methods) [Properties](#properties) [Events](#events)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -66,15 +66,14 @@ Like `route` property, but excludes numerical items
 #### ids
 Like `route` property, but only includes numerical items (opposite to route_path property)
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-*$Route* object supports next triggers:
+*$Route* object supports next events:
 * System/Route/routing_replace
-* System/Route/pre_routing_replace
 
 #### System/Route/routing_replace
-This trigger is used by components in order to change current route. Array with one element *rc* is set as parameter for trigger, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
+This event is used by components in order to change current route. Array with one element *rc* is set as parameter for event, is contains reference to string of current route. It may be changed by components, for example, to catch request to some page, that actually doesn't exists, and to make some replacements here.
 
 Real example, allows to open module by localized module name in URL:
 ```php
@@ -92,5 +91,3 @@ Real example, allows to open module by localized module name in URL:
 	}
 );
 ```
-#### System/Route/pre_routing_replace
-Completely similar to *System/Route/routing_replace*, but executes earlier, and is used for special cases with highest priority.

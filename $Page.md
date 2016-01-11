@@ -4,7 +4,7 @@
 $Page	= \cs\Page::instance();
 ```
 
-### [Methods](#methods) [Properties](#properties) [Triggers](#triggers) [\cs\Page\Includes_processing class](#includes-processing-class) [\cs\Page\Meta class](#meta-class)
+### [Methods](#methods) [Properties](#properties) [Events](#events) [\cs\Page\Includes_processing class](#includes-processing-class) [\cs\Page\Meta class](#meta-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -164,19 +164,19 @@ Values may be redefined if it is needed.
 #### interface
 If *false* - page interface will not be displayed, just content (typical example - API responses).
 
-<a name="triggers" />
-###[Up](#) Triggers
+<a name="events" />
+###[Up](#) Events
 
-`$Page` object supports next triggers:
-* System/Page/pre_display
-* System/Page/display
+`$Page` object supports next events:
+* System/Page/display/before
+* System/Page/display/after
 * System/Page/rebuild_cache
 
-#### System/Page/pre_display
-This trigger is used for adding scripts, styles and some modifications with content and executed before page generation. Usually is used by modules and plugins in order to add their styles and scripts.
+#### System/Page/display/before
+This event is used for adding scripts, styles and some modifications with content and executed before page generation. Usually is used by modules and plugins in order to add their styles and scripts.
 
-#### System/Page/display
-This trigger is used for modifying final page right before output.
+#### System/Page/display/after
+This event is used for modifying final page right before output.
 
 #### System/Page/rebuild_cache
 Is used for rebuilding of JavaScript/CSS cache, executed after system cache generation.

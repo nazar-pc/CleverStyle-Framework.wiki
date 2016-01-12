@@ -41,6 +41,9 @@ Here you can find all useful information:
 * [Page title and content](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-title-and-content)
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
 * [$_SERVER](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$_SERVER)
+* [XHR (AJAX)](https://github.com/nazar-pc/CleverStyle-CMS/wiki/XHR)
+* [CleverStyle Widgets](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CleverStyle-Widgets)
+* [UI helper methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/UI-helper-methods)
 
 ### CleverStyle CMS-specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
@@ -58,6 +61,7 @@ Here you can find all useful information:
 * [Permissions](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Permissions)
 
 ### Advanced [Frontend] [dev]
+* [Polymer behaviors](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-behaviors)
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#frontend)
 
@@ -142,12 +146,8 @@ Some global system objects in Frontend
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#properties)
 
-TODO: frontend behaviors
-TODO: UI helper methods
-TODO: CleverStyle Widgets
 TODO: DOM modules
 TODO: WYSIWYG wrapper elements
-TODO: AJAX requests and errors processing
 
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.

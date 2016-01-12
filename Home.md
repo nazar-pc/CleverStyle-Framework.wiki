@@ -44,6 +44,8 @@ Here you can find all useful information:
 * [XHR (AJAX)](https://github.com/nazar-pc/CleverStyle-CMS/wiki/XHR)
 * [CleverStyle Widgets](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CleverStyle-Widgets)
 * [UI helper methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/UI-helper-methods)
+* [Shared styles](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Shared-styles)
+* [WYSIWYG wrapper elements](https://github.com/nazar-pc/CleverStyle-CMS/wiki/WYSIWYG-wrapper-elements)
 
 ### CleverStyle CMS-specific features [Backend] [Frontend] [dev]
 * [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
@@ -145,9 +147,6 @@ Some global system objects in Frontend
 * [L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L) (from Language)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/L#properties)
-
-TODO: DOM modules
-TODO: WYSIWYG wrapper elements
 
 ### System classes [Backend] [dev]
 Some classes are used without objects creation, and contain static methods. Anyway, they also are also  widely used.

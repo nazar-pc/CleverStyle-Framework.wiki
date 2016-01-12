@@ -5,7 +5,7 @@ $Config	= \cs\Config::instance();
 
 This object allow to get configuration of any module/plugin/block, and also general system parameters, configured databases/storages and others.
 
-### [Methods](#methods) [Properties](#properties) [Events](#events) [\cs\Config\Module_Properties class](#module-properties-class)
+### [Methods](#methods) [Properties](#properties) [Events](#events) [Constants](#constants) [\cs\Config\Module_Properties class](#module-properties-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -323,6 +323,18 @@ Real example, allows to open module by localized module name in URL:
 	}
 );
 ```
+
+<a name="constants" />
+###[Up](#) Constants
+`\cs\Config` class have few constants:
+* SYSTEM_MODULE
+* SYSTEM_THEME
+
+#### SYSTEM_MODULE
+System module name (used by system itself)
+
+#### SYSTEM_THEME
+System theme name (used by system itself, used in administration interface regardless of system settings)
 
 <a name="module-properties-class" />
 ###[Up](#) \cs\Config\Module_Properties class

@@ -61,6 +61,7 @@ Here you can find all useful information:
 * [Routing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Routing)
 * [Database](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Database)
 * [Permissions](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Permissions)
+* [Composer](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Composer)
 
 ### Advanced [Frontend] [dev]
 * [Polymer behaviors](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-behaviors)

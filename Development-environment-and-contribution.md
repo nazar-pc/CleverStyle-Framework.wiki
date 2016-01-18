@@ -17,8 +17,8 @@ The only DB supported out-of-the-box is MySQL/MariaDB, so you'll need it as well
 Primary development goes under Linux-based OS, Windows and OS X should work as well, but might have some limitation or weirdness (like non-latin translations files names under Windows).
 
 ### Other tools
-It is recommended to configure file watchers in PhpStorm (Tools->File Watchers) for SCSS, CoffeeScript and HAML files (obviously, you'll need those cli tools installed in your system).
-After this any editing of SCSS, CoffeeScript and HAML files will automatically compile them to regular CSS, JS and HTML files.
+It is recommended to configure file watchers in PhpStorm (Tools->File Watchers) for SCSS, LiveScript and Jade files (obviously, you'll need those cli tools installed in your system).
+After this any editing of SCSS, LiveScript and Jade files will automatically compile them to regular CSS, JS and HTML files.
 You are not forced to use these tools, but you'll need them when modifying system core (for your needs or as bug fixes).
 
 ### Development edition of CleverStyle CMS
@@ -36,6 +36,7 @@ git remote add upstream git@github.com:nazar-pc/CleverStyle-CMS.git
 ```
 
 [Now build distributive](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)
+
 [Now install system](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation) to the same directory
 
 Afterwards run:

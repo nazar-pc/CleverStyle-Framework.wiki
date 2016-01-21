@@ -1,4 +1,4 @@
-*h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 (and/or XHTML), and with useful syntax extensions for simpler usage.
+*h* class is used for HTML generation (mostly) in accordance with the standards of HTML5 and with useful syntax extensions for simpler usage.
 
 It is based on [BananaHTML](https://github.com/nazar-pc/BananaHTML), so you can refer to its documentation, only extensions for BananaHTML are described here.
 

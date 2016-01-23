@@ -10,6 +10,8 @@ It is based on [BananaHTML](https://github.com/nazar-pc/BananaHTML), so you can 
 Such tags in fact are shortcuts for more complicated specific structures:
 * icon
 * info
+* checkbox
+* radio
 
 #### icon
 Renders icon with `span` tag from set of UIkit icons:
@@ -21,11 +23,9 @@ h::icon(
 	]
 )
 ```
-results
+results in
 ```html
-<span class="ui-icon ui-icon-plus cs-info" data-title="Plus" style="display: inline-block; margin-bottom: -2px;">
-	&nbsp;
-</span>
+<cs-icon icon="plus" tooltip="Plus"></cs-icon>
 ```
 As you can see, it is possible to use other attributes here, for example, `data-title`.
 
@@ -34,10 +34,62 @@ Special pseudo-tag, is used by system. It uses translations as source of informa
 ```php
 h::info('section_path')
 ```
-results
+results in
 ```html
-<span class="cs-info" data-title="Section path info">
-	Section path
+<span tooltip="Section path info">
+	Section path<cs-tooltip></cs-tooltip>
 </span>
 ```
 Where *Section path* from `$L->section_path` and *Section path info* from `$L->section_path_info`.
+
+#### checkbox
+Convenient simplified interface for `label[is=cs-label-button] > input[radio]`:
+```php
+h::checkbox(
+	[
+		'name'    => 'active',
+		'checked' => 1,
+		'value'   => 1,
+		'in'      => 'Active'
+	]
+).
+h::checkbox(
+	[
+		'name'    => 'inactive',
+		'checked' => 0,
+		'value'   => 1,
+		'in'      => 'Inactive'
+	]
+)
+```
+results in:
+```html
+<label is="cs-label-switcher">
+	<input checked name="active" type="checkbox" value="1"> Active
+</label>
+<label is="cs-label-switcher">
+	<input name="inactive" type="checkbox" value="1"> Inactive
+</label>
+```
+
+#### radio
+Convenient simplified interface for `label[is=cs-label-button] > input[radio]`:
+```php
+h::radio(
+	[
+		'name'    => 'active',
+		'checked' => 1,
+		'value'   => [0, 1],
+		'in'      => ['Off', 'On']
+	]
+)
+```
+results in:
+```html
+<label is="cs-label-button">
+	<input name="active" tag="input" type="radio" value="0"> Off
+</label>
+<label is="cs-label-button">
+	<input checked name="active" tag="input" type="radio" value="1"> On
+</label>
+```

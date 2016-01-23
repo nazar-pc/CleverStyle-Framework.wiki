@@ -64,12 +64,10 @@ It is also possible to specify part of path:
 And last trick here: `*` is not required, it is used purely for readability purpose.
 
 #### meta/update
-Contains php files with names, that corresponds to versions of plugin from `update_versions` property of `meta.json` (see at the end of this article). These files are executed during updating process.
+Contains php files with names, that corresponds to versions of plugin. These files are executed during updating process.
 
 Example of files structure:
 * meta/update/1.0.2.php
-
-Where 1.0.2 - plugin version from `update_versions` property of `meta.json` file.
 
 #### fs.json
 This file contains paths of all files of plugin. All paths are relative, relatively to the plugin directory. This file is used during plugin updating in order to make this process correct. File is created automatically during plugin building process.
@@ -127,7 +125,6 @@ Other possible properties are:
 * require
 * optional
 * conflict
-* update_versions - list of key versions where there was significant changes and running special PHP files needed during update process
 
 [Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 

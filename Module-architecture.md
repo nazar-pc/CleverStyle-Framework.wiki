@@ -201,20 +201,16 @@ Files, that corresponds to configured database type, will be called at module in
 By analogy to `meta/install_db`, but is used to delete database structure of module at its uninstallation.
 
 #### meta/update
-Contains php files with names, that corresponds to versions of module from `update_versions` property of `meta.json` (see at the end of this article). These files are executed during updating process.
+Contains php files with names, that corresponds to versions of module. These files are executed during updating process.
 
 Example of files structure:
 * meta/update/1.0.2.php
 
-Where 1.0.2 - module version from `update_versions` property of `meta.json` file.
-
 #### meta/update_db
-Contains sql files with names, that corresponds to versions of module from `update_versions` property of `meta.json` (see at the end of this article). Queries from these files are executed during updating process after php files.
+Contains sql files with names, that corresponds to versions of module. Queries from these files are executed during updating process after php files.
 
 Example of files structure:
 * meta/update_db/posts/1.0.2/MySQLi.sql
-
-Where 1.0.2 - module version from `update_versions` property of `meta.json` file.
 
 #### api/Controller.php
 The same as `admin/Controller.php`.
@@ -291,7 +287,6 @@ Other possible properties are:
 * require
 * optional
 * conflict
-* update_versions - list of key versions where there was significant changes and running DB migrations or special PHP files needed during update process
 
 [Read about dependencies and conflicts](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Components-dependencies-and-conflicts)
 

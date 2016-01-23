@@ -6,7 +6,7 @@ $Cache	= \cs\Cache::instance();
 
 This object allow to get store/get/delete any number, string or array value in cache. Data may be lost or erased any time, so this is not permanent storage for data, it is used to store some frequently used data for fasted access.
 
-### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\\_Abstract class](#abstract-class) [\cs\Cache\Prefix class](#prefix-class)
+### [Methods](#methods) [Engines](#engines) [Examples](#examples) [\cs\Cache\\_Abstract class](#abstract-class) [\cs\Cache\\_Abstract_with_namespace class](#abstract-with-namespace-class) [\cs\Cache\Prefix class](#prefix-class)
 
 <a name="methods" />
 ###[Up](#) Methods
@@ -97,7 +97,6 @@ First uses APC (Alternative PHP Cache) as storage for cache values, actually it 
 
 FileSystem is fastest and most stable cache engine, and it is recommended for production usage as for now.
 
-
 <a name="examples" />
 ###[Up](#) Examples
 
@@ -115,11 +114,10 @@ $Cache->del('dir/item1');
 unset($Cache->dir);
 ```
 
-
 <a name="abstract-class" />
 ###[Up](#) \cs\Cache\\_Abstract class
 
-This is abstract class is used as base for cache engine classes. It is described here because it shows major methods of cache abstraction.
+This is an abstract class is used as base for cache engine classes. It is described here because it shows major methods of cache abstraction.
 
 This class has next public methods:
 * false|mixed get($item : string)
@@ -139,6 +137,38 @@ Delete item from cache
 #### bool clean()
 Clean cache by deleting all items
 
+<a name="abstract-with-namespace-class" />
+###[Up](#) \cs\Cache\\_Abstract_with_namespace class
+
+This is an abstract class that extends `\cs\Cache\_Abstract`. It exists to provide simplified integration of cache engines without native namespaces support (required by CleverStyle CMS), but which have incrementing support (currently APC and Memcached engines are using this class).
+
+Class implements methods `get()`, `set()`, `del()` and `clean()` from ``\cs\Cache\_Abstract`` and requires to implement following methods instead:
+* available_internal()
+* get_internal()
+* set_internal()
+* del_internal()
+* increment_internal()
+* clean_internal()
+
+Main benefit is that these methods in most cases are trivial proxy calls to respecting engine-specific methods without any additional checks, which makes engine implementation extremely simple.
+
+#### bool available_internal()
+Whether current cache engine is available (might be `false` if necessary extension is not installed or something similar)
+
+#### bool|mixed get_internal($item : string)
+Get item by key
+
+#### bool set_internal($item : string, $data : mixed)
+Set item by key with value that can be anything that can be encoded as JSON
+
+#### bool del_internal($item : string)
+Delete item by key
+
+#### bool increment_internal($item : string)
+Increment item by key
+
+#### bool clean_internal()
+Clean the whole cache
 
 <a name="prefix-class" />
 ###[Up](#) \cs\Cache\Prefix class

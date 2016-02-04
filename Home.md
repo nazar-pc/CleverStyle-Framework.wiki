@@ -4,6 +4,8 @@ Here you can find all useful information:
 * How to customize
 * How to write additional components
 
+### [Video tutorials for developers](https://www.youtube.com/watch?v=GVXHeCVbO_c&list=PLVUA3QJ02XIiKEzpD4dxoCENgzzJyNEnH)
+
 ### [Installation](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installation)
 * [Download installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Download-installation-packages)
 * [Creation of own installation packages](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Installer-builder)

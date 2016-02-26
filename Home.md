@@ -69,6 +69,8 @@ Here you can find all useful information:
 * [Polymer behaviors](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-behaviors)
 * [Polymer elements extension](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Polymer-elements-extension)
 * [Files uploading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Files-uploading#frontend)
+* [RequireJS](https://github.com/nazar-pc/CleverStyle-CMS/wiki/RequireJS)
+* [Bower & NPM](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Bower-and-NPM)
 
 ### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.

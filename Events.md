@@ -142,6 +142,7 @@ Backend events:
 * System/Page/display/before
 * System/Page/display/after
 * System/Page/rebuild_cache
+* System/Page/requirejs
 * System/Session/init/before
 * System/Session/init/before
 * System/Session/del_session/before

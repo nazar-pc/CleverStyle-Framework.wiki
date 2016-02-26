@@ -208,10 +208,10 @@ Returns number of row affected by last query
 #### free($query_result : object|resource)
 Free result memory
 
-#### false|string[] columns($table : string, $like = false : false|string)
+#### string[] columns($table : string, $like = false : false|string)
 Get columns list of table
 
-#### false|string[] tables($like = false : false|string)
+#### string[] tables($like = false : false|string)
 Get tables list
 
 #### string|string[] s($string : string|string[], $single_quotes_around = true : bool)

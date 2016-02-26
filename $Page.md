@@ -171,6 +171,7 @@ If *false* - page interface will not be displayed, just content (typical example
 * System/Page/display/before
 * System/Page/display/after
 * System/Page/rebuild_cache
+* System/Page/requirejs
 
 #### System/Page/display/before
 This event is used for adding scripts, styles and some modifications with content and executed before page generation. Usually is used by modules and plugins in order to add their styles and scripts.
@@ -180,6 +181,29 @@ This event is used for modifying final page right before output.
 
 #### System/Page/rebuild_cache
 Is used for rebuilding of JavaScript/CSS cache, executed after system cache generation.
+
+#### System/Page/requirejs
+Is used for supplying additional aliases for AMD modules and/or additional directories where to search for Bower/NPM packages.
+
+```
+System/Page/requirejs
+[
+  'paths'                 => &$paths,                // The same as `paths` in requirejs.config()
+  'directories_to_browse' => &$directories_to_browse // Where to look for AMD modules (typically bower_components and node_modules directories)
+]
+```
+
+Usage example (from Composer assets plugin):
+```php
+<?php
+\cs\Event::instance()->on(
+	'System/Page/requirejs',
+	function ($data) {
+		$data['directories_to_browse'][] = STORAGE.'/Composer/vendor/bower-asset';
+		$data['directories_to_browse'][] = STORAGE.'/Composer/vendor/npm-asset';
+	}
+);
+```
 
 <a name="includes-processing-class" />
 ###[Up](#) \cs\Page\Includes_processing class

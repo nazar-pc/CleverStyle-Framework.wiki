@@ -19,7 +19,7 @@ This object allow to get configuration of any module/plugin/block, and also gene
 * module()
 * cancel_available()
 
-#### string base_url()
+#### base_url() : string
 Method returns string with base URL of current mirror. For example:
 * http://website.com
 * https://website.com
@@ -27,19 +27,19 @@ Method returns string with base URL of current mirror. For example:
 
 Usually, is used to generate full, non-relative URL to some page of site.
 
-#### string core_url()
+#### core_url() : string
 Similar to base_url(), but returns URL of main mirror, not current.
 
-#### bool apply()
+#### apply() : bool
 Is used for applying of system configuration without its saving. This is helpful sometimes, because in case, if changes broke your system - you can clean cache even manually, and restore site workability.
 
-#### bool cancel()
+#### cancel() : bool
 Is used in pair with apply() to cancel applied changes.
 
-#### bool save()
+#### save() : bool
 Is used for saving changes in configuration.
 
-#### \cs\Config\Module_Properties module($module_name : string)
+#### module($module_name : string) : \cs\Config\Module_Properties
 One of the most useful methods. Allows to store configuration of specified module. Method returns object instance of class `\cs\Config\Module_Properties`.
 
 ### bool cancel_available()
@@ -300,29 +300,16 @@ Contains keys:
 *$Config* object supports next events:
 * System/Config/init/before
 * System/Config/init/after
+* System/Config/changed
 
 #### System/Config/init/before
-This event is called right after loading of system configuration, but before system initialization (calling `cs\Config::init()` method)
+This event is called right after loading of system configuration, but before system configuration loading and initialization
 
 #### System/Config/init/after
-This event is called right after system initialization (calling `cs\Config::init()` method)
+This event is called right after system configuration initialization
 
-Real example, allows to open module by localized module name in URL:
-```php
-<?php
-\cs\Event::instance()->register(
-	'System/Route/routing_replace',
-	function ($data) {
-		$L	= \cs\Language::instance();
-		$module	= basename(__DIR__);
-		$rc	= explode('/', $data['rc']);
-		if ($rc[0] == $L->$module) {
-			$rc[0]		= $module;
-			$data['rc']	= implode('/', $rc);
-		}
-	}
-);
-```
+#### System/Config/changed
+Fired when system configuration changes
 
 <a name="constants" />
 ###[Up](#) Constants
@@ -349,7 +336,7 @@ This class has next public methods:
 * installed()
 * uninstalled()
 
-#### bool|mixed|mixed[] get($item : string|string[])
+#### get($item : string|string[]) : bool|mixed|mixed[]
 Method returns value of stored configuration parameter. If array of parameters is given - associative array of values will be returned. If parameter not found - boolean false will be returned (in case of array - for corresponding parameter).
 
 Also there is simplified way to get single parameter - to get it as property of object:
@@ -362,7 +349,7 @@ $posts_per_page	= $module_conf->get('posts_per_page');
 // Next line makes the same as previous, but looks more natural
 $posts_per_page	= $module_conf->posts_per_page;
 ```
-#### bool set($item : array|string, $value = null : mixed|null)
+#### set($item : array|string, $value = null : mixed|null) : bool
 Available only for administrators, for other user will have no effect!
 
 Opposite to `::get()` method, is used to store parameters. If `$item` is string - `$value` should contain value of specified parameter. Also, `$item` may be associative array, as it is returned by `::get()` method, in this case `$value` should be omitted. You are free to store strings, numbers and arrays:
@@ -383,7 +370,7 @@ $module_conf->set(
 	'array_parameter'	=> [1, 2, 3]
 );
 ```
-#### int db($db_name : string)
+#### db($db_name : string) : int
 Is used to get database index by associated identifier, as it is described in *meta.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
@@ -395,7 +382,7 @@ $result    	= $db->$users_db_id->q(
 	FROM `[prefix]users`"
 );
 ```
-#### int storage($storage_name : string)
+#### storage($storage_name : string) : int
 Is used to get storage index by associated identifier, as it is described in *meta.json* section of [Module architecture](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Module-architecture).
 ```php
 <?php
@@ -404,14 +391,14 @@ $Storage		= \cs\Storage::instance();
 $users_storage_id	= $Config->module('System')->storage('images');
 $result			= $db->$users_storage_id->file_put_contents('test', 123);
 ```
-#### bool enabled()
+#### enabled() : bool
 Returns boolean `true` if module is enabled, and `false` otherwise
 
-#### bool disabled()
+#### disabled() : bool
 Returns boolean `true` if module is disabled, and `false` otherwise
 
-#### bool installed()
+#### installed() : bool
 Returns boolean `true` if module is installed, and `false` otherwise
 
-#### bool uninstalled()
+#### uninstalled() : bool
 Returns boolean `true` if module is uninstalled, and `false` otherwise

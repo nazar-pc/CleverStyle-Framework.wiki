@@ -16,18 +16,18 @@ Object is the similar to [$Event](https://github.com/nazar-pc/CleverStyle-CMS/wi
 * once()
 * fire()
 
-#### cs.Event on(event : string, callback : function)
+#### on(event : string, callback : function) : cs.Event
 Subscribing for event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 Callback might either return boolean value or Promise object.
 
-#### cs.Event off(event : string, callback : function)
+#### off(event : string, callback : function) : cs.Event
 Unsubscribing from event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 Callback might either return boolean value or Promise object.
 
-#### cs.Event once(event : string, callback : function)
+#### once(event : string, callback : function) : cs.Event
 Subscribing for event for single execution. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 Callback might either return boolean value or Promise object.
 
-#### Promise fire(event : string, callback : function)
+#### fire(event : string, callback : function) : Promise
 Dispatching of event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-dispatching)
 Will return Promise object, since event handlers might be asynchronous.

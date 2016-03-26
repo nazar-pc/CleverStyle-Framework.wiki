@@ -23,13 +23,13 @@ This object allow to get store/get/delete any number, string or array value in c
 #### init()
 Function for initialization, is used by system.
 
-#### bool cache_state()
+#### cache_state() : bool
 Method returns boolean value, `true` if cache enabled, and `false` otherwise.
 
 #### disable()
 Disable cache for current session.
 
-#### false|mixed get($item : string, $closure = null : Closure|null)
+#### get($item : string, $closure = null : Closure|null) : false|mixed
 Get value of specified item from cache. Returns stored value, or boolean `false` otherwise.
 
 Also there is simplified way to get item - to get it as property of object. (see example)
@@ -62,13 +62,13 @@ function foo () {
 }
 ```
 
-#### bool set($item : string, $data : mixed)
+#### set($item : string, $data : mixed) : bool
 Stores some data in cache, like get() also works with items as properties (see example).
 
-#### bool del($item : string)
+#### del($item : string) : bool
 Deletes specified item from cache if it exists, like get() also works with items as properties (see example)
 
-#### bool clean()
+#### clean() : bool
 Is used to clean all system cache.
 
 All items names looks like paths in file system, and are processed correspondingly. This means, that you can store such items:
@@ -125,16 +125,16 @@ This class has next public methods:
 * bool del($item : string)
 * bool clean()
 
-#### false|mixed get($item : string)
+#### get($item : string) : false|mixed
 Get item from cache
 
-#### bool set($item : string, $data : mixed)
+#### set($item : string, $data : mixed) : bool
 Put or change data of cache item
 
-#### bool del($item : string)
+#### del($item : string) : bool
 Delete item from cache
 
-#### bool clean()
+#### clean() : bool
 Clean cache by deleting all items
 
 <a name="abstract-with-namespace-class" />
@@ -152,22 +152,22 @@ Class implements methods `get()`, `set()`, `del()` and `clean()` from ``\cs\Cach
 
 Main benefit is that these methods in most cases are trivial proxy calls to respecting engine-specific methods without any additional checks, which makes engine implementation extremely simple.
 
-#### bool available_internal()
+#### available_internal() : bool
 Whether current cache engine is available (might be `false` if necessary extension is not installed or something similar)
 
-#### bool|mixed get_internal($item : string)
+#### get_internal($item : string) : bool|mixed
 Get item by key
 
-#### bool set_internal($item : string, $data : mixed)
+#### set_internal($item : string, $data : mixed) : bool
 Set item by key with value that can be anything that can be encoded as JSON
 
-#### bool del_internal($item : string)
+#### del_internal($item : string) : bool
 Delete item by key
 
-#### bool increment_internal($item : string)
+#### increment_internal($item : string) : bool
 Increment item by key
 
-#### bool clean_internal()
+#### clean_internal() : bool
 Clean the whole cache
 
 <a name="prefix-class" />

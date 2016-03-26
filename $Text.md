@@ -20,19 +20,19 @@ Each method accepts database id as first parameter. This database should contain
 
 Group - usually module name, or module name plus some section. Label - usually id of some item or section + id. Such structure is made for simpler managing of texts.
 
-#### false|string get($database : int, $group : string, $label : string, $id = null : int|null, $store_in_cache = false : bool)
+#### get($database : int, $group : string, $label : string, $id = null : int|null, $store_in_cache = false : bool) : false|string
 Get text by group and label or id. In most cases it is not needed because of `$Text->process()` method.
 
-#### array[]|false search($database : int, $group : string, $label : string, $text : string)
+#### search($database : int, $group : string, $label : string, $text : string) : array[]|false
 Search for text regardless language.
 
-#### false|string set($database : int, $group : string, $label : string, $text : string)
+#### set($database : int, $group : string, $label : string, $text : string) : false|string
 Set text for specified group and label.
 
-#### bool del($database : int, $group : string, $label : string)
+#### del($database : int, $group : string, $label : string) : bool
 Delete text for specified group and label.
 
-#### false|string|string[] process($database : int, $data : string|string[], $store_in_cache = false : bool)
+#### process($database : int, $data : string|string[], $store_in_cache = false : bool) : false|string|string[]
 Process text, and replace {¶([0-9]+)} on real text, is used before showing multilingual information.
 
 Example how it works:

@@ -31,7 +31,8 @@ Since CleverStyle CMS have high coupling level most of times you'll need some ba
 To get basic system environment (all the build-in constants, functions, classes autoloader) you just need to include `tests/custom_loader.php` file.
 
 It looks like system loader, but differs from default in few ways:
-* doesn't output anything at the exd of execution itself
+* configures superglobals like in `GET` request to home page
+* doesn't output anything at the end of execution itself
 * `cs\Singleton` trait is different, it allows to stub system objects and replace them with custom ones (for testing purposes), so, this doesn't cause overhead in production
 
 ### Hack system objects
@@ -59,27 +60,13 @@ Works similarly to `::instance_stub()`, but accepts as argument regular object t
 Resets instance that will be returned by `::instance()` on next call independently whether it was stub, replaced object or regular instance of system class.
 It is usable for running few tests during one script execution.
 
-### tests/_SERVER.php
-`tests/_SERVER.php` is file that fills `$_SERVER` in order to simulate regular request from web-browser (normally tests are executed from terminal).
-
-If you need to customize request and make it not to home page, but to some other - you can use this file as basis and then customize it.
-
-For example - sign in testing:
+### do_request()
+This is a convenient wrapper that allows to execute request, for instance:
 ```php
 <?php
 namespace cs;
 include __DIR__.'/../custom_loader.php';
-include __DIR__.'/../_SERVER.php';
-// Simulate regular initialization
-$_SERVER['REQUEST_URI']		= '/api/System/user/sign_in';
-$_SERVER['REQUEST_METHOD']	= 'POST';
-Event::instance()->register('System/User/construct/after', function () {
-	$_POST['login']		= hash('sha224', 'admin');
-	$_POST['password']	= hash('sha512', hash('sha512', 1111).Core::instance()->public_key);
-});
-Language::instance();
-Index::instance();
-shutdown_function(true);
+$_SERVER['REQUEST_URI'] = '/admin';
+do_request();
+echo Response::instance()->body;
 ```
-
-With `shutdown_function(true);` we simulated regular page rendering with all default output, otherwise default rendering will not be called.

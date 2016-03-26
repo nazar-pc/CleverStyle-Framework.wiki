@@ -24,10 +24,10 @@ $L	= \cs\Language::instance();
 #### init()
 Method for initialization, is used by system.
 
-#### false|string url_language($url = false : false|string)
+#### url_language($url = false : false|string) : false|string
 Does URL have language prefix. If there is language prefix - language will be returned, `false` otherwise.
 
-#### string get($item : bool|string, $language = false : false|string, $prefix = '' : string)
+#### get($item : bool|string, $language = false : false|string, $prefix = '' : string) : string
 Get translation.
 ```php
 <?php
@@ -45,7 +45,7 @@ $module_name	= $L->module_name;
 #### set($item :array|string, $value = null : null|string)
 Method is used to set translation.
 
-#### string format($name : string, $arguments : string[], $language = false : false|string, $prefix = '' : string)
+#### format($name : string, $arguments : string[], $language = false : false|string, $prefix = '' : string) : string
 Method is used for formatted translation. Example:
 
 translation (in json file)
@@ -71,15 +71,15 @@ $L->hello('my friend');
 
 This way is more natural. You can specify as much arguments as you need.
 
-#### string time($in : int, $type : string)
+#### time($in : int, $type : string) : string
 Is used to convert seconds to string representation of specified type.
 
 Of course, it works with string endings (to realize this properly, `$L->time` property is used).
 
-#### string to_locale($data : string|string[], $short_may = false : bool)
+#### to_locale($data : string|string[], $short_may = false : bool) : string
 Converts date (only date as for now) obtained with *date()* PHP function to locale translation (translates months names and days of week).
 
-#### bool change($language : string)
+#### change($language : string) : bool
 Method for language changing (usually is called by system automatically, and set language to user specific).
 
 <a name="properties" />

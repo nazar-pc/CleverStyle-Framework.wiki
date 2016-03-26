@@ -101,7 +101,7 @@ Similarly:
 * System/components
 * System/components/modules
 
-Route may be accessed and read/changed through `$Route->route`. This property contains array of route parts without module name and `admin/api` prefix.
+Route may be accessed and read/changed through `$Request->route`. This property contains array of route parts without module name and `admin|api` prefix.
 
 If parts are specified, system will try to find corresponding files for each part.
 For example, for route

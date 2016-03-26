@@ -13,7 +13,7 @@ Working directory (`working_dir` hereinafter) for files and controller searching
 * `api` prefix - `/components/modules/Module_name/api`
 
 `path` and `sub_path` are two levels of routing supported by system core, and they should be non-numeric (purely numeric elements are ignored here and next path element will be taken), everything else might be implemented by developer if needed.
- 
+
 ### Before routing
 Before any type of routing `working_dir/prepare.php` file will be included if present.
 
@@ -43,7 +43,7 @@ So, all regular files names will be suffixed by underscore and request method.
 
 Also routes processing is more strict. In case when neither `working_dir/path/sub_path.php` nor `working_dir/path/sub_path_{request_method_lowercase}.php` file exists (and similarly for situations when there is no `sub_path` or `path`) then `404 Not Found` response will be generated (in non-API calls it would result in page without content).
 
-And the last - if there is second level of routing in `index.json` - `sub_path` is required to be specified (alternatively module may change this behavior with event `System/Route/routing_replace`), but system will not do that).
+And the last - if there is second level of routing in `index.json` - `sub_path` is required to be specified (alternatively module may change this behavior with event `System/Request/routing_replace`), but system will not do that).
 
 ### Controller-based routing
 Controller-based routing is similar to files-based, so, read about it first, please.
@@ -61,15 +61,13 @@ Rules about methods existence similar to files, controllers classes are differen
 * `\cs\modules\Module_name\admin\Controller`
 * `\cs\modules\Module_name\api\Controller`
 
-Also, please, note that `\cs\Route::$ids` and `\cs\Route::$path` are passed as arguments into methods for convenience (next section for details).
+Also, please, note that `\cs\Request` and `\cs\Response` instances are passed as arguments into methods for convenience.
 
-### `\cs\Route::$route`, `\cs\Route::$ids` and `\cs\Route::$path`
-`\cs\Route::$route` is primary and contains whole page URL after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also).
-
-Later before actual including of files or calling on controller methods this array is separated on two:
-* `\cs\Route::$ids` - contains only parts that are integers
-* `\cs\Route::$path` - contains non-integers parts that are used for, basically, routing
+### `\cs\Request::$route`, `\cs\Request::$route_ids` and `\cs\Request::$route_path`
+* `\cs\Request::$route` is primary and contains whole page URL after `Module_name` dropped by `/` on elements (part after and including `?` is dropped from the end also)
+* `\cs\Request::$route_ids` - contains only parts that are integers
+* `\cs\Request::$route_path` - contains non-integers parts that are used for, basically, routing
 
 This is done for convenience, because usually integers represent some kind of id or page number and it is very useful to have them separately from the rest.
 
-This means, that `api/Module_name/items/10/comments/5` will be mapped to file `working_dir/items/comments.php` and `\cs\Route::$ids` will contain `[10, 5]`.
+This means, that `api/Module_name/items/10/comments/5` will be mapped to file `working_dir/items/comments.php` and `\cs\Request::$route_ids` will contain `[10, 5]`.

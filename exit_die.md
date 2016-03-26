@@ -29,7 +29,7 @@ throw new ExitException(
 );
 ```
 
-Last thing iis forcing JSON response for non-API requests:
+Last thing is forcing JSON response for non-API requests:
 ```php
 <?php
 $e = new ExitException(

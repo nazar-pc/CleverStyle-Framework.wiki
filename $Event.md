@@ -15,14 +15,14 @@ $Event	= \cs\Event::instance();
 * once()
 * fire()
 
-#### bool on($event : string, $callback : callable)
+#### on($event : string, $callback : callable) : bool
 Subscribing for event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 
-#### bool off($event : string, $callback : callable)
+#### off($event : string, $callback : callable) : bool
 Unsubscribing from event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 
-#### bool once($event : string, $callback : callable)
+#### once($event : string, $callback : callable) : bool
 Subscribing for event for single execution. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-subscribing)
 
-#### bool fire($event : string, $param1 = null : mixed|null, $_ = null : mixed|null)
+#### fire($event : string, $param1 = null : mixed|null, $_ = null : mixed|null) : bool
 Dispatching of event. [More details, and example of use](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Events#wiki-dispatching)

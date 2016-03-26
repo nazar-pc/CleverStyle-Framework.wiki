@@ -15,7 +15,7 @@ Object provides loading of base system configuration.
 * get()
 * set()
 
-#### false|string get($item : string)
+#### get($item : string) : false|string
 Getting of base configuration parameter (which are defined in configuration file).
 
 Also there is simplified way to get item - to get it as property of object:

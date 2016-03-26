@@ -19,28 +19,28 @@ $Group	= \cs\Group::instance();
 * set_permissions()
 * del_permissions_all()
 
-#### false|int add($title : string, $description : string)
+#### add($title : string, $description : string) : false|int
 Add new group
 
-#### array|array[]|false get($id : int|int[])
+#### get($id : int|int[]) : array|array[]|false
 Get group data
 
-#### bool set($group : int, $title :  string, $description : string)
+#### set($group : int, $title :  string, $description : string) : bool
 Set group data
 
-#### bool del($group : int|int[])
+#### del($group : int|int[]) : bool
 Delete group
 
-#### array|bool get_all()
+#### get_all() : array|bool
 Get list of all groups
 
-#### int[]|false get_permissions($group : int)
+#### get_permissions($group : int) : int[]|false
 Get group permissions
 
-#### bool set_permissions($data : array, $group : int)
+#### set_permissions($data : array, $group : int) : bool
 Set group permissions
 
-#### bool del_permissions_all($group : int)
+#### del_permissions_all($group : int) : bool
 Delete all permissions of specified group
 
 <a name="events" />

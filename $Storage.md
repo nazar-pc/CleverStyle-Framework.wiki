@@ -20,7 +20,7 @@ $Storage	= \cs\Storage::instance();
 $content	= $Storage->file_get_content('some_file');
 ```
 
-#### cs\\Storage\\_Abstract|False_class storage($connection : int)
+#### storage($connection : int) : cs\\Storage\\_Abstract|False_class
 Method returns instance of class for storage abstraction.
 
 Also there is simplified way to get instance - to get it as property of object:
@@ -30,7 +30,7 @@ $Storage	= \cs\Storage::instance();
 $storage	= $Storage->{'0'};
 ```
 
-#### array|null get_connections_list($status = null : bool|null|string)
+#### get_connections_list($status = null : bool|null|string) : array|null
 Is used for getting of successful and failed connections.
 
 <a name="abstract-class" />
@@ -57,10 +57,10 @@ This class has next public methods:
 * url_by_source()
 * source_by_url()
 
-#### bool connected()
+#### connected() : bool
 Connection state
 
-#### string base_url()
+#### base_url() : string
 Base URL for files in this storage
 
 

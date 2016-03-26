@@ -84,7 +84,7 @@ Event with parameter:
 ```php
 <?php
 \cs\Event::instance()->fire(
-	'System/Route/routing_replace',
+	'System/Request/routing_replace',
 	[
 		'rc'	=> &$rc
 	]
@@ -131,18 +131,18 @@ Backend events:
 * admin/System/components/plugins/update/before
 * admin/System/components/plugins/update/after
 * admin/System/Menu
-* System/Config/init/before
+* System/App/construct
+* System/App/render/before
+* System/App/render/after
+* System/App/block_render* System/Config/init/before
 * System/Config/init/after
-* System/Route/routing_replace
-* System/Index/block_render
-* System/Index/construct
-* System/Index/load/before
-* System/Index/load/after
+* System/Config/changed
 * System/general/languages/load
-* System/Page/display/before
-* System/Page/display/after
+* System/Page/render/before
+* System/Page/render/after
 * System/Page/rebuild_cache
 * System/Page/requirejs
+* System/Request/routing_replace
 * System/Session/init/before
 * System/Session/init/before
 * System/Session/del_session/before

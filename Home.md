@@ -42,18 +42,14 @@ Here you can find all useful information:
 * [Classes autoloading](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes-autoloading)
 * [Page title and content](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-title-and-content)
 * [Page layout](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Page-layout)
-* [$_SERVER](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$_SERVER)
 * [XHR (AJAX)](https://github.com/nazar-pc/CleverStyle-CMS/wiki/XHR)
 * [CleverStyle Widgets](https://github.com/nazar-pc/CleverStyle-CMS/wiki/CleverStyle-Widgets)
 * [UI helper methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/UI-helper-methods)
 * [Shared styles](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Shared-styles)
 * [WYSIWYG wrapper elements](https://github.com/nazar-pc/CleverStyle-CMS/wiki/WYSIWYG-wrapper-elements)
 
-### CleverStyle CMS-specific features [Backend] [Frontend] [dev]
-* [Cookies](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Cookies)
-* [Superglobals](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Superglobals)
+### CleverStyle CMS-specific features [Backend] [dev]
 * [exit/die](https://github.com/nazar-pc/CleverStyle-CMS/wiki/exit_die)
-* [Headers](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Headers)
 
 ### Advanced [Backend] [dev]
 * [Testing](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Testing)
@@ -74,6 +70,10 @@ Here you can find all useful information:
 
 ### System objects [Backend] [dev]
 Global system objects provides almost all functionality of CleverStyle CMS. Shortly they were described in [classes section](https://github.com/nazar-pc/CleverStyle-CMS/wiki/Classes). Here you can see, how to use them in practice.
+* [$App](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$App)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$App#methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$App#properties)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$App#events)
 * [$Cache](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#methods)
  * [Engines](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Cache#engines)
@@ -100,12 +100,8 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$Group](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group#methods)
  * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Group#events)
-* [$Index](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index)
- * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#methods)
- * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#properties)
- * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#events)
 * [$Key](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Key)
- * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Index#methods)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Key#methods)
 * [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) (from Language)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#methods)
  * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L#properties)
@@ -125,10 +121,13 @@ Global system objects provides almost all functionality of CleverStyle CMS. Shor
 * [$Permission](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Permission)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Permission#methods)
  * [\cs\Permission\All trait](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Permission#all-trait)
-* [$Route](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route)
- * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#methods)
- * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#properties)
- * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Route#events)
+* [$Request](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Request)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Request#methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Request#properties)
+ * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Request#events)
+* [$Response](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Response)
+ * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Response#methods)
+ * [Properties](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Response#properties)
 * [$Session](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session)
  * [Methods](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session#methods)
  * [Events](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$Session#events)

@@ -16,19 +16,19 @@ $Permission	= \cs\Permission::instance();
 * del()
 * get_all()
 
-#### false|int add($group : string, $label : string)
+#### add($group : string, $label : string) : false|int
 Add permission
 
-#### array|false get($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string)
+#### get($id = null : int|null, $group = null : null|string, $label = null : null|string, $condition = 'and' : string) : array|false
 Get permission data
 
-#### bool set($id : int, $group : string, $label : string)
+#### set($id : int, $group : string, $label : string) : bool
 Set permission
 
-#### bool del($id : int|int[])
+#### del($id : int|int[]) : bool
 Deletion of permission or array of permissions
 
-#### array get_all()
+#### get_all() : array
 Returns array of all permissions grouped by permissions groups
 
 <a name="all-trait" />

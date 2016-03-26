@@ -21,7 +21,7 @@ Object is similar to [$L](https://github.com/nazar-pc/CleverStyle-CMS/wiki/$L) o
 * get()
 * format()
 
-#### string get(item : string)
+#### get(item : string) : string
 Get translation.
 ```javascript
 L	= cs.Language;
@@ -34,7 +34,7 @@ L	= cs.Language;
 L.module_name;
 ```
 
-#### string format(name : string, arguments : string[])
+#### format(name : string, arguments : string[]) : string
 Method is used for formatted translation. Example:
 
 translation (in json file)

@@ -10,7 +10,5 @@ Page content may be added in few ways:
 * using method `$Page->content()`
 * using method `$Page->json()` (is used for API, it is possible to call method specifying array, and page will output JSON representation)
 * manually editing `$Page->Content` property
-* using method `$Index->content()`
-
-When using `$Index` for content addition content may be automatically wrapped by form if `$Index->form` is `true` (by default is `true` on administration pages).
-Also using `$Index->buttons`, `$Index->action` and other properties it is possible to adjust form buttons and other elements.
+* manually editing `$Reponse->body` property (not really recommended)
+* writing to stream `$Reponse->body_stream` (for large amounts of data)

@@ -46,7 +46,7 @@ sudo a2enmod rewrite
 ```
 If you are using shared hosting - ask support to enable `rewrite` module.
 
-#### If after installation you see page without styles and JavaScript not working (page looks broken and sign in doesn't work) most likely you are using Apache2 and have in virtual host such line:
+#### after installation you see page without styles and JavaScript not working (page looks broken and sign in doesn't work) : If most likely you are using Apache2 and have in virtual host such line:
 ```
 AllowOverride None
 ```
@@ -56,7 +56,7 @@ AllowOverride All
 ```
 
 #### If you get error like
-     
+
 > Parse error: syntax error, unexpected '~' in ../../CleverStyle_CMS.phar.php on line 123
 
 This means you have too old version of PHP, please upgrade at least to 5.5 (minimum supported at the moment by CleverStyle CMS) or better to 5.6.

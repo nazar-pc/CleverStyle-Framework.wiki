@@ -51,7 +51,7 @@ $User	= \cs\User::instance();
 * get_contacts()
 * disable_memory_cache()
 
-#### false|int|mixed[]|string|cs\User\Properties get($item : string|string[], $user = false : false|int)
+#### get($item : string|string[], $user = false : false|int) : false|int|mixed[]|string|cs\User\Properties
 Get data item of specified user. If `$item` is integer - instance of `cs\User\Properties` will be returned.
 List of possible item may be found in [properties section](#properties).
 
@@ -62,7 +62,7 @@ $User	= \cs\User::instance();
 $login	= $User->login;
 ```
 
-#### bool set($item : array|string, $value = null : int|null|string, $user = false : false|int)
+#### set($item : array|string, $value = null : int|null|string, $user = false : false|int) : bool
 Set data item of specified user, like get() also works with items as properties.
 List of possible items may be found in [properties section](#properties) (except `login_hash` and `email_hash` - they changes automatically with `login` and `email` respectively).
 ```php
@@ -71,120 +71,120 @@ $User		= \cs\User::instance();
 $User->about	= 'Some about info';
 ```
 
-#### false|string|mixed[] get_data($item : string|string[], $user = false : false|int)
+#### get_data($item : string|string[], $user = false : false|int) : false|string|mixed[]
 Getting additional data item(s) of specified user
 
-#### bool set_data($item : array|string, $value = null : mixed|null, $user = false : false|int)
+#### set_data($item : array|string, $value = null : mixed|null, $user = false : false|int) : bool
 Setting additional data item(s) of specified user
 
-#### bool del_data($item : string|string[], $user = false : false|int)
+#### del_data($item : string|string[], $user = false : false|int) : bool
 Deletion of additional data item(s) of specified user
 
-#### bool admin()
+#### admin() : bool
 Is admin
 
-#### bool user()
+#### user() : bool
 Is user
 
-#### bool guest()
+#### guest() : bool
 Is guest
 
-#### bool bot()
+#### bot() : bool
 Is bot
 
-#### false|int get_id($login_hash : string)
+#### get_id($login_hash : string) : false|int
 Get user id by login or email hash (sha224) (hash from lowercase string)
 
-#### string avatar($size = null : int|null, $user = false : false|int)
+#### avatar($size = null : int|null, $user = false : false|int) : string
 Get user avatar, if no one present - uses Gravatar
 
-#### string username($user = false : false|int)
+#### username($user = false : false|int) : string
 Get user name or login or email, depending on existing information
 
-#### false|int[] search_users($search_phrase : string)
+#### search_users($search_phrase : string) : false|int[]
 Search keyword in login, username and email
 
-#### bool get_permission($group : string, $label : string, $user = false : false|int)
+#### get_permission($group : string, $label : string, $user = false : false|int) : bool
 Get permission state for specified user.
 
 Group - usually module name, or module name plus some section. Label - usually page route (without module), id of some item or section + id. Such structure is made for simpler managing of permissions.
 
-#### bool set_permission($group : string, $label : string, $value : int, $user = false : false|int)
+#### set_permission($group : string, $label : string, $value : int, $user = false : false|int) : bool
 Set permission state for specified user.
 
-#### bool del_permission($group : string, $label : string, $user = false : false|int)
+#### del_permission($group : string, $label : string, $user = false : false|int) : bool
 Delete permission state for specified user.
 
-#### int[]|false get_permissions($user : false : bool|int)
+#### get_permissions($user : false : bool|int) : int[]|false
 Get array of all permissions states for specified user
 
-#### bool set_permissions($data : array, $user = false : false|int)
+#### set_permissions($data : array, $user = false : false|int) : bool
 Set user's permissions according to the given array
 
-#### bool del_permissions_all($user = false : false|int)
+#### del_permissions_all($user = false : false|int) : bool
 Delete all user's permissions
 
-#### bool add_groups($group : int|int[], $user = false : false|int)
+#### add_groups($group : int|int[], $user = false : false|int) : bool
 Add user's groups
 
-#### false|int[] get_groups($user = false : false|int)
+#### get_groups($user = false : false|int) : false|int[]
 Get user's groups
 
-#### bool set_groups($data : array, $user : bool|int)
+#### set_groups($data : array, $user : bool|int) : bool
 Set user's groups
 
-#### bool del_groups($group : int|int[], $user = false : false|int)
+#### del_groups($group : int|int[], $user = false : false|int) : bool
 Delete user's groups
 
-#### int login_attempts($login_hash : string)
+#### login_attempts($login_hash : string) : int
 Check number of login attempts (is used by system)
 
-#### login_result ($result : bool, $login_hash : string)
+#### ($result : bool, $login_hash : string) : login_result
 Process login result (is used by system)
 
-#### array|false|string registration($email : string, $confirmation = true : bool, $autologin = true : bool)
+#### registration($email : string, $confirmation = true : bool, $autologin = true : bool) : array|false|string
 User registration
 
-#### array|false registration_confirmation($reg_key : string)
+#### registration_confirmation($reg_key : string) : array|false
 Confirmation of registration process
 
 #### registration_cancel()
 Canceling of bad/failed registration
 
-#### bool set_password($new_password : string, $user = false : false|int, $already_prepared = false : bool)
+#### set_password($new_password : string, $user = false : false|int, $already_prepared = false : bool) : bool
 Proper password setting without any need to deal with low-level implementation
 
-#### bool validate_password($new_password : string, $user = false : false|int, $already_prepared = false : bool)
+#### validate_password($new_password : string, $user = false : false|int, $already_prepared = false : bool) : bool
 Proper password validation without any need to deal with low-level implementation
 
-#### false|string restore_password($user : int)
+#### restore_password($user : int) : false|string
 Restoring of password
 
-#### array|false restore_password_confirmation($key : string)
+#### restore_password_confirmation($key : string) : array|false
 Confirmation of password restoring process
 
 #### del_user($user : int|int[])
 Delete specified user or array of users
 
-#### false|int add_bot($name : string, $user_agent : string, $ip : string)
+#### add_bot($name : string, $user_agent : string, $ip : string) : false|int
 Add bot
 
-#### bool set_bot($id : int, $name : string, $user_agent : string, $ip : string)
+#### set_bot($id : int, $name : string, $user_agent : string, $ip : string) : bool
 Set bot
 
 #### del_bot($bot : int|int[])
 Delete specified bot or array of bots
 
-#### array get_users_columns()
+#### get_users_columns() : array
 Returns array of users columns, available for getting of data
 
-#### bool dnt()
+#### dnt() : bool
 Do not track checking
 
-#### int[] get_contacts($user = false : false|int)
+#### get_contacts($user = false : false|int) : int[]
 Returns array of user id, that are associated as contacts
 
-#### disable_memory_cache ()
+#### () : disable_memory_cache
 Disable memory cache to decrease RAM usage when working with large number of users.
 
 <a name="properties" />

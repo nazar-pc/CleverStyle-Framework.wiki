@@ -15,14 +15,14 @@ $Key	= \cs\Key::instance();
 * del()
 * generate()
 
-#### false|string add($database : int|object, $key : bool|string, $data = null : null|mixed, $expire = 0 : int)
+#### add($database : int|\cs\DB\_Abstract, $key : bool|string, $data = null : null|mixed, $expire = 0 : int) : false|string
 Adding key into specified database
 
-#### false|mixed get($database : int, $key : string, $get_data = false : bool)
+#### get($database : int|\cs\DB\_Abstract, $key : string, $get_data = false : bool) : false|mixed
 Check key existence and/or getting of data stored with key. After this key will be deleted automatically.
 
-#### bool del($database : int, $key : string)
+#### del($database : int|\cs\DB\_Abstract, $key : string) : bool
 Key deletion from database
 
-#### string generate($database : int)
+#### generate($database : int|\cs\DB\_Abstract) : string
 Generates guaranteed unique key. Usually is not used, because key may become non-unique before actual usage, and it may be generated during key addition operation.

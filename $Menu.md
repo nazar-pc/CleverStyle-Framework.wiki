@@ -14,10 +14,10 @@ $Menu	= \cs\Menu::instance();
 * add_section_item()
 * add_item()
 
-#### string get_menu()
+#### get_menu() : string
 Just returns HTML code of generated menu, is called by system itself when needed
 
-#### string add_section_item ($module : string, $title : string, $href = false : bool|string, $attributes = [] : array)
+#### add_section_item ($module : string, $title : string, $href = false : bool|string, $attributes = [] : array) : string
 Add second-level item into menu.
 All third-level items which start with the same `$href` will be inside this second-level menu item.
 
@@ -28,7 +28,7 @@ $Menu	= \cs\Menu::instance();
 $Menu->add_section_item('System', 'General', "admin/System/general");
 ```
 
-#### string add_item ($module : string, $title : string, $href = false : bool|string, $attributes = [] : array)
+#### add_item ($module : string, $title : string, $href = false : bool|string, $attributes = [] : array) : string
 Add third-level item into menu (second-level when there is corresponding section items)
 
 Example of usage (together with second-level menu):

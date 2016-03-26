@@ -26,49 +26,49 @@ $Session	= \cs\Session::instance();
 * del_data()
 * is_session_owner()
 
-#### bool admin()
+#### admin() : bool
 Is admin
 
-#### bool user()
+#### user() : bool
 Is user
 
-#### bool guest()
+#### guest() : bool
 Is guest
 
-#### bool bot()
+#### bot() : bool
 Is bot
 
-#### false|int get_id()
+#### get_id() : false|int
 Returns id of current session
 
-#### false|int get_user()
+#### get_user() : false|int
 Returns user id of current session
 
-#### false|array get($session_id : false|null|string)
+#### get($session_id : false|null|string) : false|array
 Returns session details by session id
 
-#### int load($session_id = null : false|null|string)
+#### load($session_id = null : false|null|string) : int
 Load session by id and return id of session owner (user), updates last_sign_in, last_ip and last_online information
 
-#### false|string add($user = false : false|int, $delete_current_session = true : bool)
+#### add($user = false : false|int, $delete_current_session = true : bool) : false|string
 Create the session for the user with specified id
 
-#### bool del($session_id = null : null|string)
+#### del($session_id = null : null|string) : bool
 Destroying of the session
 
-#### bool del_all_sessions($user = false : false|int)
+#### del_all_sessions($user = false : false|int) : bool
 Deletion of all user sessions
 
-#### false|mixed get_data($item : string, $session_id = null : null|string)
+#### get_data($item : string, $session_id = null : null|string) : false|mixed
 Get data, stored with session
 
-#### bool set_data($item : string, $value : mixed, $session_id = null : null|string)
+#### set_data($item : string, $value : mixed, $session_id = null : null|string) : bool
 Store data with session
 
-#### bool del_data($item : string, $session_id = null : null|string)
+#### del_data($item : string, $session_id = null : null|string) : bool
 Delete data, stored with session
 
-#### bool is_session_owner($session_id : string, $user_agent : string, $remote_addr : string, $ip : string)
+#### is_session_owner($session_id : string, $user_agent : string, $remote_addr : string, $ip : string) : bool
 
 <a name="events" />
 ###[Up](#) Events

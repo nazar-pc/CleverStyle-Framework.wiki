@@ -28,33 +28,33 @@ $Page	= \cs\Page::instance();
 * init()
 * set_theme()
 * replace()
-* __finish()
+* render()
 
-#### cs\Page content($add : string, $level = false : bool|int)
+#### content($add : string, $level = false : bool|int) : cs\Page
 Is used to add content on page.
 
-#### cs\Page title($add : text, $replace = false : bool)
+#### title($add : text, $replace = false : bool) : cs\Page
 Is used to add (or replace) page title.
 
-#### cs\Page success($success_text : string)
+#### success($success_text : string) : cs\Page
 Display success message on the top of page.
 
-#### cs\Page notice($notice_text : string)
+#### notice($notice_text : string) : cs\Page
 Display notice message on the top of page.
 
-#### cs\Page warning($warning_text : string)
+#### warning($warning_text : string) : cs\Page
 Display warning message on the top of page.
 
 #### error($custom_text = null : null|string, $json = false : bool)
 Is used to display error page, and stop further execution, if error code was given with `error_code()` function - that value will be used as HTTP error code, otherwise *500* assumed.
 
-#### cs\Page canonical_url($url : string)
+#### canonical_url($url : string) : cs\Page
 Is used for manual specifying of canonical URL of page.
 
-#### cs\Page json($add : mixed)
+#### json($add : mixed) : cs\Page
 Is used mainly in API, shows specified data (array/string/number) in json format.
 
-#### cs\Page css($add : string|string[], $mode = 'file' : string)
+#### css($add : string|string[], $mode = 'file' : string) : cs\Page
 Is used to add css to page, can add links to css files and add inline css styles:
 ```php
 <?php
@@ -67,7 +67,7 @@ $Page->css(
 );
 ```
 
-#### cs\Page html($add : string|string[], $mode = 'file' : string)
+#### html($add : string|string[], $mode = 'file' : string) : cs\Page
 Is used to add Web Component (Polymer elements) to page, can add links to html files and add inline html code:
 ```php
 <?php
@@ -77,7 +77,7 @@ $Page->html(
 );
 ```
 
-#### cs\Page js($add : string|string[], $mode = 'file' : string)
+#### js($add : string|string[], $mode = 'file' : string) : cs\Page
 Is used to add js to page, can add links to js files and add inline js code:
 ```php
 <?php
@@ -90,7 +90,7 @@ $Page->js(
 );
 ```
 
-#### cs\Page config($config_structure : mixed, $target : string)
+#### config($config_structure : mixed, $target : string) : cs\Page
 Add config on page to make it available on frontend:
 ```php
 <?php
@@ -101,26 +101,26 @@ $Page->config([
 ], 'cs.plupload');
 ```
 
-#### cs\Page link($data : array)
+#### link($data : array) : cs\Page
 Is used for adding `<link>` tags.
 
-#### cs\Page atom($href : string, $title = 'Atom Feed' : string)
+#### atom($href : string, $title = 'Atom Feed' : string) : cs\Page
 Is used for simple adding of atom feed (actually, wrapper for `$Page->link()` method)
 
-#### cs\Page rss($href : string, $title = 'RSS Feed' : string)
+#### rss($href : string, $title = 'RSS Feed' : string) : cs\Page
 Is used for simple adding of rss feed (actually, wrapper for `$Page->link()` method)
 
-#### cs\Page init($title : string, $theme : string)
+#### init($title : string, $theme : string) : cs\Page
 Method for initialization (reinitialization), is used by system.
 
-#### cs\Page set_theme($theme : string)
+#### set_theme($theme : string) : cs\Page
 Is used for theme changing (in most cases there is no need to use this method directly).
 
-#### cs\Page replace($search : string|string[], $replace = '' : string|string[])
+#### replace($search : string|string[], $replace = '' : string|string[]) : cs\Page
 Is used for replacing anything in source code of finally generated page. Supports regular expressions.
 
-#### __finish($search : string|string[], $replace = '' : string|string[])
-Is called automatically before destruction, runs final page generation.
+#### render()
+Renders current page with interface (if needed), typically called by system
 
 <a name="properties" />
 ###[Up](#) Properties
@@ -168,8 +168,8 @@ If *false* - page interface will not be displayed, just content (typical example
 ###[Up](#) Events
 
 `$Page` object supports next events:
-* System/Page/display/before
-* System/Page/display/after
+* System/Page/render/before
+* System/Page/render/after
 * System/Page/rebuild_cache
 * System/Page/requirejs
 
@@ -214,13 +214,13 @@ This class has next public static methods:
 * js()
 * html()
 
-#### string css($data : string, $file : string)
+#### css($data : string, $file : string) : string
 Is used to process css files and embed css imports, images, fonts into one resulting css file. It is used to minimize number of requests to server, also, resulting file may be compressed with gzip.
 
-#### string css($data : string)
+#### css($data : string) : string
 Is used to process js files, provides simple minification by removing new lines and unnecessary spaces, but doesn't change code itself, so it works very fast.
 
-#### string html($data : string, $file : string, $base_filename : string, $destination : bool|string)
+#### html($data : string, $file : string, $base_filename : string, $destination : bool|string) : string
 Is used to process html files with Web Components and analyses file for scripts and styles, combines them into resulting files in order to optimize loading process.
 Optionally vulcanization can be used.
 
@@ -233,10 +233,10 @@ This class has next public methods:
 * __call()
 * render()
 
-#### cs\Page\Meta image($images : string|string[])
+#### image($images : string|string[]) : cs\Page\Meta
 Common wrapper to add all necessary meta tags with images
 
-#### cs\Page\Meta __call($type : string, $params : mixed[])
+#### __call($type : string, $params : mixed[]) : cs\Page\Meta
 Common wrapper for generation of various Open Graph protocol meta tags. Meta tags intended to be generated using magic methods:
 ```php
 <?php

@@ -12,7 +12,7 @@ $Mail	= \cs\Mail::instance();
 `$Mail` object has only one public method:
 * send_to()
 
-#### bool send_to($email : array|string|string[], $subject : string, $body : string, $body_text = null : string|null, $attachments = null : array|null|string, $reply_to = null : array|null|string|string[], $signature = true  : bool|string)
+#### send_to($email : array|string|string[], $subject : string, $body : string, $body_text = null : string|null, $attachments = null : array|null|string, $reply_to = null : array|null|string|string[], $signature = true  : bool|string) : bool
 This method allows to send message using system configuration (sender, if used - smtp settings, etc).
 
 Example:

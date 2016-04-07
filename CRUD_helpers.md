@@ -1,6 +1,6 @@
 `\cs\CRUD_helpers` - special system trait, it extends CRUD trait with other useful methods using existing data model
 
-### [Methods](#methods) [Data model](#data-model) [Example](#example)
+### [Methods](#methods) [Example](#example)
 
 <a name="methods" />
 ###[Up](#) Methods

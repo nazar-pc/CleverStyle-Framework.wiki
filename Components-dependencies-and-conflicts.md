@@ -79,7 +79,7 @@ Also, you can extend not only by component name, but also by functionality, just
 
 ### Dependency on specific version
 It is possible to declare dependency on specific version of component. In example above you can see that component depends on `System` with version that is greater or equal than `0.589`.
-You can use operators `>`, `<`, `=`, `>=` (also as synonym `=>` is supported) and `<=` here, but only one at a time.
+You can use operators `>`, `<`, `=`, `>=` and `<=` here, but only one at a time.
 
 ### Multiple dependencies
 If you need to require or conflict with multiple packages - just specify them as array:
@@ -118,4 +118,4 @@ In this example `Main_module` can be updated to version `3.0.0` from version `2.
 Components dependencies are only effective on installation/updating/deletion stages, but also for files inclusion.
 
 For example from **Reverse dependencies** section above at first JS/CSS/HTML files from `main_dependency` and `Main_module_patch` will be included, and only then ones of `Main_module` itself.
-This gives both flexibility and control over includes order in source code of generated HTML for current page. 
+This gives both flexibility and control over includes order in source code of generated HTML for current page.

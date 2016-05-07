@@ -1,11 +1,11 @@
 System classes extension can be done in two ways:
-* first allows complete replacement of original class by alternative realization, such operation can be done only once, and maybe used for creation of custom distributive
+* first allows complete replacement of original class by alternative implementation, such operation can be done only once, and maybe used for creation of custom distributive
 * second allows incremental patching of system class (or class from previous case) multiple times, this allows to patch system classes by third-party components and mostly avoid conflicts between different patches
 
 Limitation: this patching applies only for classes that implement `cs\Singleton` trait and are used as objects (so, you can patch even other components's classes). For static classes you can put file with alternative class definition in `custom` directory.
 
 ### Complete replacement
-In order to replace class with custom realization you need to declare the same class as original, but put it inside namespace `cs\custom` instead of `cs` where all system classes are.
+In order to replace class with custom implementation you need to declare the same class as original, but put it inside namespace `cs\custom` instead of `cs` where all system classes are.
 
 Practically, since namespaces are different, you can extend system class and modify it, if this suits, it is even better, because smooth upgrade process between versions.
 
